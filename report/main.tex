@@ -1,0 +1,608 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{RGB}{23,64,90}
+\hypersetup{pdftitle={Perturbation Analysis of Neural Multi-Agent Consensus: Parameter Sensitivity and Communication Topology}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{8pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\textcolor{ink}{\small NEURAL MULTI-AGENT CONSENSUS\quad / \quad Perturbation analysis}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\R}{\mathbb R}
+\newcommand{\norm}[1]{\lVert #1\rVert_2}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\plot}[4]{\begin{figure}[!ht]\centering
+\includegraphics[width=#1\linewidth]{figures/#2.pdf}
+\small\caption{#3}\label{#4}\end{figure}}
+\begin{document}
+\thispagestyle{plain}
+{\color{ink}\LARGE\bfseries\raggedright Perturbation Analysis of Neural\\Multi-Agent Consensus: Parameter Sensitivity\\and Communication Topology\par}
+\medskip
+\textit{[Author name]}\par
+\smallskip\hrule
+\section*{Abstract}
+A team of agents can agree closely while moving away from the value it was
+asked to compute. I studied this distinction in synchronous average consensus
+with ten agents, each trained to imitate a linear controller. I varied either
+the policy parameters or the communication graph and measured changes relative
+to paired, unmodified trajectories. On a path, perturbing every agent's
+parameters by 1\% produced a mean trajectory error 3,685 times as large for
+the original policies as for policies corrected to give zero action at
+agreement. Two additional training seeds gave ratios of 2,020 and 2,690.
+On two cliques with different initial means, deleting the only bridge produced
+411 times the mean normalized deviation of deleting one internal edge, despite
+equal Laplacian perturbation norms. These ratios describe specific sample
+means over 1,000 updates. First-order predictions were accurate for small
+continuous changes but substantially underestimated complete bridge deletion.
+
+\section{Introduction and research questions}
+Consensus isolates two influences on collective motion. A local rule determines
+how each agent reacts to information, and a graph determines what information
+arrives. Classical consensus provides a reference whose behavior can be
+derived directly from the graph spectrum \cite{consensus}. This makes it
+possible to ask two questions about a learned replacement.
+\begin{enumerate}
+\item How do fixed changes in an individual agent's weights and biases
+propagate through the team, and how does the effect change when all agents
+are perturbed?
+\item Which changes to communication produce a large collective response,
+and when can edits of the same size have different consequences?
+\end{enumerate}
+I use scalar average consensus as a representative multi-agent problem.
+The conclusions concern this task and these learned policies. In particular,
+the distinction between agreement and accuracy depends on there being a
+specified common target.
+
+\section{Problem formulation and assumptions}
+Let $G=(V,E)$ be a simple undirected graph on $n$ agents. The symmetric
+weight $w_{ij}\geq0$ is zero for absent edges and one for ordinary edges.
+All agents update simultaneously at integer times $t$ from a state
+$x_t\in\R^n$. Coordinates are dimensionless. Graphs are fixed during each
+run except for one scheduled edit. There are no delays or observation noise.
+
+\newpage
+\topic{Local signals and the agreement objective}
+Let $W=(w_{ij})$, $d_i=\sum_jw_{ij}$ and $L=\operatorname{diag}(d_i)-W$.
+With $\one$ the all-ones vector, $L\one=0$. Agent $i$ observes only
+\begin{equation}\label{signal}
+s_{i,t}=\sum_j w_{ij}(x_{j,t}-x_{i,t})=-(Lx_t)_i .
+\end{equation}
+Expanding the squares and using symmetry counts each undirected edge once:
+\begin{equation}\label{objective}
+ f(x)=\tfrac12 x^\top Lx
+ =\tfrac12\left(\sum_i d_i x_i^2-\sum_{i,j}w_{ij}x_ix_j\right)
+ =\tfrac12\sum_{\{i,j\}\in E}w_{ij}(x_i-x_j)^2 .
+\end{equation}
+Thus $L$ is positive semidefinite. Its nullspace consists of vectors constant
+on each positive-weight component. Write its eigenvalues in ascending order
+as $0=\lambda_1\leq\lambda_2\leq\cdots\leq\lambda_n$. Algebraic connectivity
+$\lambda_2$ is positive exactly when the graph is connected \cite{fiedler}.
+
+\section{Classical consensus as distributed optimization}
+Distributed optimization often combines local objectives and communication
+\cite{optimization}. Here the objective itself is an edge sum. Differentiating
+\eqref{objective} gives $\nabla f=(L+L^\top)x/2=Lx$. Each agent therefore
+implements its coordinate of gradient descent using \eqref{signal} alone:
+\begin{equation}\label{classical}
+ x_{t+1}=x_t-\alpha Lx_t=(I-\alpha L)x_t .
+\end{equation}
+Here $I$ is the identity and $\alpha>0$ is the step size. Since
+$\one^\top L=0$, the mean $\bar x_t=\one^\top x_t/n$ stays at $\bar x_0$.
+On a connected graph this invariant selects one point on the line of minimizers.
+
+For an orthonormal eigenvector $q_k$ with eigenvalue $\lambda_k$, projecting
+\eqref{classical} gives $q_k^\top x_{t+1}=(1-\alpha\lambda_k)q_k^\top x_t$.
+All modes perpendicular to $\one$ decay for every initial state exactly when
+\begin{equation}\label{stable}
+ \rho=\max_{2\leq k\leq n}|1-\alpha\lambda_k|<1
+ \quad\Longleftrightarrow\quad 0<\alpha<2/\lambda_n
+ \qquad\text{(connected graph).}
+\end{equation}
+At equality the highest mode alternates without decay. The criterion allows
+negative self-weights. On a disconnected graph additional unit modes preserve
+the component means. Under the upper step-size bound each component approaches
+its own initial mean, which can coincide with that of another component.
+
+\topic{Separating mean error from disagreement}
+Set $e=\one/\sqrt n$ and $P=I-ee^\top$. With $\|\cdot\|_2$ denoting Euclidean
+norm, define global disagreement $d_t=\norm{Px_t}/\sqrt n$ and absolute
+mean drift $m_t=|\bar x_t-\bar x_0|$. Orthogonality gives the target error
+\begin{equation}\label{split}
+ E_t^2=\tfrac1n\norm{x_t-\bar x_0\one}^2=d_t^2+m_t^2 .
+\end{equation}
+Within a component, disagreement uses only its members and their current mean.
+An isolated agent has zero within-component disagreement at any state.
+
+\newpage
+\topic{Classical reference and evaluation protocol}
+The five ten-agent graphs are a ring, a path, a star with hub 0, a complete
+graph and two five-node cliques linked by edge $(4,5)$. Node labels run from
+0 to 9. The largest $\lambda_n$ across these graphs is 10, so $\alpha=0.15$
+satisfies \eqref{stable} for all five. With one common standard normal draw
+(seed 42), first entry into $E_t\leq10^{-6}$ took 20, 85, 210, 263 and 818
+steps on the complete graph, star, ring, two cliques and path, respectively.
+Figure~\ref{base} shows why 1,000 updates were used for the main comparisons.
+\plot{.98}{baseline}{Classical reference, one shared initial state. The dotted
+horizontal line marks the target tolerance. Logarithmic axes show the early
+decay before roundoff dominates. Curves end at the displayed lower limits.
+The objective weights differences across edges, whereas target error weights
+agents equally.}{base}
+
+\section{Neural policy formulation and training}
+Agent $i$ has an independent multilayer perceptron $M_{\theta_i}$ with
+widths $1,32,32,1$, two hyperbolic tangent activations and a linear output.
+Its three affine layers have $64+1,056+33=1,153$ weights and biases combined.
+The raw policy $g_i$ and the corrected policy $h_i$ are
+\begin{equation}\label{policy}
+ g_i(s)=M_{\theta_i}(s/20),\qquad h_i(s)=g_i(s)-g_i(0).
+\end{equation}
+Scaling limits input saturation. The teacher uses the unscaled signal.
+For $N$ sampled state vectors with signals $s_i^{(k)}$, training minimizes
+\begin{equation}\label{loss}
+ \mathcal L(\Theta)=\sum_{i=0}^{n-1}\frac1N\sum_{k=1}^N
+ [g_i(s_i^{(k)})-0.15s_i^{(k)}]^2,\qquad
+ \Theta=(\theta_0,\ldots,\theta_{n-1}).
+\end{equation}
+For each graph, independent zero-mean Gaussian states have coordinate
+standard deviations $0.01,0.25,1,1.5$. Each scale contributes 512 training
+and 128 validation snapshots per graph. Seeds 101, 102 and 103 give 10,240
+training, 2,560 validation and 2,560 test signals per agent. The test split
+uses the same sampling scheme as validation.
+
+Adam \cite{adam} used batches of 128 and learning rates 0.003, 0.0003 and
+0.00003 for 2,000, 700 and 300 updates. Every 50 steps the mean validation
+loss across agents was checked. For seed 17 the selected update was 2,850.
+Training and validation mean squared errors were $2.04\times10^{-5}$ and
+$1.34\times10^{-5}$. Test action root mean square error (RMSE) was 0.00655.
+
+\newpage
+\topic{Why one-step imitation can miss the average}
+Let $T$ denote the number of updates. For either policy, let $\Pi_\Theta$ stack its scalar actions.
+The simultaneous update is $F(x,\Theta,L)=x+\Pi_\Theta(-Lx)$. Taking the
+mean and summing from time zero gives the exact identity
+\begin{equation}\label{balance}
+ \bar x_T-\bar x_0=\sum_{t=0}^{T-1}\frac{\one^\top\Pi_\Theta(-Lx_t)}{n}.
+\end{equation}
+All ten raw outputs at zero were nonzero for seed 17. Their mean was
+$1.8331\times10^{-5}$. Even at exact agreement, the next step changes the
+mean and creates disagreement because the actions differ. Subtracting
+$g_i(0)$ fixes every constant state. Away from agreement, $\one^\top s=0$
+does not imply $\sum_i h_i(s_i)=0$ for distinct or nonlinear policies.
+
+\plot{.795}{comparison}{Classical and raw neural trajectories averaged over
+ten matched initial states per graph, training seed 17. Columns show $d_t$,
+$E_t$ and $m_t$ on log scales with a display floor of $10^{-16}$. Dotted
+lines indicate $E_t=10^{-6}$. The neural mean continues to move after the
+spread levels off. Values near machine precision carry little comparative
+information.}{neural}
+
+Across the five graphs and ten standard normal initial states (seeds
+1000--1009), the classical controller reached the target tolerance in 50/50
+runs and the raw controller in 0/50. On the complete graph the final raw
+spread averaged 0.000152, yet target error averaged 0.01813. Equation
+\eqref{split} and Figure~\ref{neural} identify the source of the discrepancy.
+
+\newpage
+\section{Parameter perturbation analysis}
+\subsection{Paired design and sensitivity measures}
+Each affected agent receives a fixed perturbation to its flattened weights
+and biases. For independent standard Gaussian vectors $v_i$ and relative
+size $r$, define
+\begin{equation}\label{noise}
+ \epsilon_i=r\norm{\theta_i}\frac{v_i}{\norm{v_i}},\qquad
+ \hat\theta_i=\theta_i+\epsilon_i,\qquad
+ r\in\{0,10^{-4},10^{-3},0.01,0.05,0.1,0.2\}.
+\end{equation}
+Unaffected blocks are zero in the stacked change $\epsilon$. For trial
+$k=0,\ldots,9$, initial seed $1000+k$ is paired with direction seed $2000+k$.
+Directions are reused across magnitudes, topologies and controllers. There is
+no retraining during perturbation. The corrected policy subtracts its
+\emph{perturbed} zero-input output, cancelling the final additive bias exactly.
+
+Let $\hat x_t$ and $x_t$ denote modified and reference paths for the same
+controller. Let $S$ be the common set of agent labels, and $\Delta x_{S,t}$
+their matched difference. For horizon $T$, define trajectory RMSE
+\begin{equation}\label{rmse}
+ R=\left[\frac{\sum_{t=0}^{T}\norm{\Delta x_{S,t}}^2}{(T+1)|S|}\right]^{1/2}.
+\end{equation}
+Here $S=V$ and $T=1000$. Applying $P$ to the differences gives the
+disagreement-only RMSE $R_\perp$. Additional final mean drift is
+$|\bar{\hat x}_T-\bar x_T|$. All reported $\pm$ values are sample standard
+deviations across ten paired trials, with divisor nine, unless stated otherwise.
+
+\subsection{Differentiating the closed loop}
+Write $\pi_i$ for the selected policy. At the reference signal $s_{i,t}$
+define $D_t=\operatorname{diag}(\pi_i'(s_{i,t}))$. Both choices in
+\eqref{policy} give $\pi_i'(s)=M_{\theta_i}'(s/20)/20$ at fixed parameters.
+Since $ds=-L\,dx$, the chain rule yields the state Jacobian
+\begin{equation}\label{A}
+ A_t=J_xF=I-D_tL.
+\end{equation}
+Write $B_t=J_\Theta F$ and let $c=0$ for raw and $c=1$ for corrected.
+Policy independence gives the row blocks
+\begin{equation}\label{B}
+ (B_t)_{ij}=
+ \begin{cases}
+ \partial_{\theta_i}g_i(s_{i,t})-c\,\partial_{\theta_i}g_i(0),&j=i,\\
+ 0,&j\ne i.
+ \end{cases}
+\end{equation}
+At fixed state the first-order action change is $B_t\epsilon$. Expanding
+$F(x_t+\Delta x_t,\Theta+\epsilon,L)$ to first order and using the same
+initial state gives the trajectory prediction
+\begin{equation}\label{tangent}
+ y_0=0,\qquad y_{t+1}=A_ty_t+B_t\epsilon .
+\end{equation}
+Autodifferentiation evaluates the products on the reference path. Central
+finite differences checked the state, parameter and trajectory derivatives.
+
+\newpage
+\subsection{Neutral motion and a conditional bound}
+Let $Q$ have orthonormal columns spanning $e^\perp$, so $QQ^\top=P$.
+Since $Le=0$, equation~\eqref{A} gives $A_te=e$. Decompose the predicted
+change as $y_t=e a_t+Qz_t$. Multiplying \eqref{tangent} by $Q^\top$ and
+$e^\top$ respectively yields
+\begin{align}
+ z_{t+1}&=Q^\top A_tQz_t+Q^\top B_t\epsilon,\\
+ a_{t+1}&=a_t+e^\top A_tQz_t+e^\top B_t\epsilon .\label{neutral}
+\end{align}
+Mean displacement cannot drive disagreement through the first equation.
+The converse need not hold. Even a small net action can accumulate in
+\eqref{neutral}. For example, the mean peak spectral radius of $Q^\top A_tQ$
+on the raw path reference was 0.9853. This local statistic neither controls
+mean motion nor bounds products of changing, possibly nonnormal matrices.
+
+For a finite-horizon bound on the \emph{actual} deviation, suppose $F$ is
+differentiable with continuous derivatives and $\|J_xF\|_2\le M$,
+$\|J_\Theta F\|_2\le K$ in induced norm along every segment joining the
+paired state--parameter points through time $T$. Integrating the derivative
+along each segment and using the triangle inequality gives
+\begin{equation}\label{bound}
+ \norm{\Delta x_{t+1}}\le M\norm{\Delta x_t}+K\norm{\epsilon}
+ \quad\Longrightarrow\quad
+ \norm{\Delta x_T}\le K\norm{\epsilon}\sum_{j=0}^{T-1}M^j .
+\end{equation}
+The sum equals $T$ at $M=1$. For disagreement the same argument uses
+$Q^\top J_xFQ$ and $Q^\top J_\Theta F$, since the mean term vanishes under
+projection. A uniform projected norm bound $q<1$ would bound that sum by
+$1/(1-q)$. The simulations do not establish such a uniform bound.
+
+\plot{.93}{behavior}{All-agent perturbations, seed 17. Each point averages
+ten trials at positive $r$. The columns show $R$, $R_\perp$ and additional
+final mean drift on log scales. Several raw curves overlap in the outer
+panels. Removing mean motion exposes graph differences. The two rows use
+different vertical ranges.}{behavior}
+
+\newpage
+\subsection{Individual agents and the all-agent comparison}
+To test whether the most connected agent also produces the largest response,
+I perturbed one policy at a time. Table~\ref{individual} compares the star
+hub with a leaf, and a bridge endpoint with an interior agent in its clique.
+
+\begin{table}[!ht]\centering\small
+\caption{Single-agent changes at $r=0.01$, raw controller, training seed 17.
+Means and sample SD over ten trials. Each reference retains all ten agents.}
+\label{individual}
+\begin{tabular}{llcc}\toprule
+Graph & Perturbed agent & $R$ & $R_\perp$\\\midrule
+Star & Hub 0 & $0.345\pm0.237$ & $0.00120\pm0.00082$\\
+Star & Leaf 1 & $0.750\pm0.441$ & $0.02563\pm0.01507$\\
+Two cliques & Bridge endpoint 4 & $0.645\pm0.446$ & $0.01850\pm0.01279$\\
+Two cliques & Interior 1 & $0.751\pm0.441$ & $0.03042\pm0.01789$\\
+\bottomrule\end{tabular}\end{table}
+
+The selected leaf and interior agent produced larger sample means than the
+hub and bridge endpoint. The policies, directions and incident degrees differ
+between agents. These comparisons cannot isolate a causal effect of centrality.
+They also concern changing a policy while keeping its communication links.
+
+\topic{How much of the response is mean motion?}
+On the path at 1\% all-agent perturbation, raw $R$ averaged $1.921\pm1.306$
+and $R_\perp$ averaged $0.180\pm0.096$ (Figure~\ref{behavior}). Additional
+final mean drift was $3.297\pm2.279$. For each trial define the share of
+trajectory-change energy in the mean direction by
+\begin{equation}\label{share}
+ H=\frac{\sum_{t=0}^T(\bar{\hat x}_t-\bar x_t)^2}
+ {\sum_{t=0}^T\norm{\Delta x_t}^2/n}
+ =1-\frac{R_\perp^2}{R^2}\quad(R>0).
+\end{equation}
+Subtracting the two instances of \eqref{balance} predicts signed mean change
+from the accumulated differences in mean actions. The largest discrepancy
+at any update in the three-checkpoint path replay was $1.38\times10^{-14}$.
+This verifies the accounting identity without attributing all drift to biases.
+
+\begin{table}[!ht]\centering\small
+\caption{Path, all agents, $r=0.01$. Each training seed uses the same ten
+evaluation pairs. Ratios divide the unrounded sample means of $R$.
+The last column averages trial-level $H$ for the raw policies.}\label{seeds}
+\begin{tabular}{rcccc}\toprule
+Seed & Raw $R$ & Corrected $R$ ($\times10^{-3}$) & Ratio & Mean $H$\\\midrule
+17 & $1.921\pm1.306$ & $0.521\pm0.420$ & 3,684.81 & 96.55\%\\
+18 & $1.393\pm1.083$ & $0.689\pm0.510$ & 2,019.83 & 88.05\%\\
+19 & $1.272\pm0.637$ & $0.473\pm0.270$ & 2,689.62 & 91.47\%\\
+\bottomrule\end{tabular}\end{table}
+
+The additional fits changed initialization and minibatch sampling while
+retaining the data and selection rule. Mean motion dominated on average.
+For training seed 18 and initial seed 1002 it accounted for only
+\textbf{18.34\%}. In that trial disagreement changes dominated instead.
+
+\newpage
+\subsection{Range of the linear prediction}
+Define trajectory prediction error by replacing $\Delta x_t$ in
+\eqref{rmse} with $\Delta x_t-y_t$. The action residual compares the
+first action change with $B_0\epsilon$. Smooth activations and a fixed
+finite composition of updates give a Taylor remainder of order $r^2$ as
+$r\to0$ for fixed directions. The constant can depend on the horizon.
+
+\plot{.95}{sensitivity}{Parameter prediction, ten-trial means at training
+seed 17. The first column compares actual and predicted RMSE. The remaining
+columns show the RMSE of the residual vectors. Curves for different graphs
+nearly coincide in the raw case. Zero perturbation is omitted on log axes.}{sens}
+
+The log slope between $10^{-4}$ and $10^{-2}$ is the log ratio of mean
+errors divided by $\log 100$. Across both controllers and all five graphs
+the slopes were 1.99974--2.00099 for trajectories and 1.99964--2.00020
+for actions. On the raw path the trajectory residual grew from 0.0109 at
+$r=0.01$ to 4.47 at $r=0.2$. Figure~\ref{sens} supports a local approximation,
+with increasing absolute error at large changes.
+
+\section{Graph topology perturbation analysis}
+\subsection{Edge changes at fixed dimension}
+Let $\hat L=L+\Delta L$. For an edge $(i,j)$ with weight increment $b$,
+let $v=e_i-e_j$ where $e_i$ denotes a coordinate unit vector. By
+\eqref{objective} the change in $x^\top Lx$ is $b(x_i-x_j)^2$ for every
+$x$. Since the matrices are symmetric, equality of quadratic forms gives
+\begin{equation}\label{rank}
+ \Delta L=bvv^\top,\qquad \norm{\Delta L}=|b|\norm{v}^2=2|b|.
+\end{equation}
+For $b\ne0$ this matrix has rank one, with eigenvalue $2b$ along $v$.
+Adding or deleting a unit edge therefore gives the same norm. Applying
+Weyl's inequality for symmetric matrices \cite{matrix} gives
+\begin{equation}\label{weyl}
+ \lambda_{\min}(\Delta L)\le\lambda_k(\hat L)-\lambda_k(L)
+ \le\lambda_{\max}(\Delta L),\qquad
+ |\lambda_k(\hat L)-\lambda_k(L)|\le\norm{\Delta L}.
+\end{equation}
+The bound does not determine whether a given deletion destroys connectivity.
+
+\newpage
+\setlength{\parskip}{3pt}
+\setlength{\intextsep}{5pt}
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+\subsection{Exact classical response and local neural response}
+Let $\Delta x_t=\hat x_t-x_t$ for the fixed node set. Substituting the
+modified state into \eqref{classical} and subtracting the reference gives
+\begin{align}
+ \Delta x_{t+1}
+ &=(I-\alpha\hat L)(x_t+\Delta x_t)-(I-\alpha L)x_t \notag\\
+ &=(I-\alpha\hat L)\Delta x_t-\alpha\Delta Lx_t .\label{exact}
+\end{align}
+This is exact for arbitrary fixed-size edits. Across standard runs the
+largest recurrence RMSE was below $9\times10^{-15}$. The weighted stress
+test discussed below gave mean error $1.03\times10^{-12}$.
+
+For neural agents the exact input change is
+\begin{equation}
+ \Delta s_t=-(L+\Delta L)(x_t+\Delta x_t)+Lx_t
+ =-L\Delta x_t-\Delta Lx_t-\Delta L\Delta x_t .
+\end{equation}
+For a small weight change at fixed horizon, the last product is second
+order. Keeping the first derivatives of the policy on the unmodified
+trajectory gives the graph tangent $y_t^{G}$, zero at the edit time:
+\begin{equation}\label{graphpred}
+ y_{t+1}^{G}=A_t y_t^{G}-D_t\Delta Lx_t.
+\end{equation}
+Unlike \eqref{exact}, this recurrence propagates changes with the original
+Jacobian. To test it, I reduced the unit bridge weight by $10^{-4}$,
+$10^{-3}$ and $10^{-2}$ before considering larger reductions.
+
+\plot{.93}{prediction}{Two cliques with initial means $-1$ and $+1$,
+ten paired trials, seed 17. Solid curves show measured $R$ and dashed curves
+the RMSE of the tangent. Both controllers nearly overlap. At reduction 1
+the bridge disappears and the tangent substantially underestimates the
+measured response.}{pred}
+
+For the three small reductions the raw residuals averaged
+$5.00\times10^{-10}$, $5.01\times10^{-8}$ and $5.04\times10^{-6}$.
+The endpoint slopes were 2.00187 for both controllers. Full deletion
+gave raw predicted RMSE 0.0574 versus measured 1.0474
+(Figure~\ref{pred}). Deletion creates an additional neutral classical mode.
+
+\subsection{How much does one edge matter?}
+For each two-clique trial I subtracted each group's sample mean from its
+five Gaussian initial values and shifted the groups to $-1$ and $+1$.
+The global average was zero. This deliberately excites a difference that
+only intergroup communication can remove. Edits took effect at initialization
+unless a later time is specified. Graph seeds 3000--3009 were paired with
+the ten initial seeds for random edits. Controllers shared each edit.
+
+\newpage
+For graph comparisons let $\sigma_S$ be the initial population standard
+deviation of the common agents. I flag $R/\sigma_S\geq0.1$ as a large
+trajectory change, meaning at least one tenth of the starting spread.
+All trials had positive $\sigma_S$. This is a descriptive convention.
+It can flag beneficial changes too. Disconnection and loss of strict
+classical spectral contraction are assessed independently.
+
+\begin{table}[!ht]\centering\small
+\caption{Raw neural $R/\sigma_S$ after removing one of 21 edges.
+The ratio divides the bridge sample mean by the internal-edge sample mean
+before rounding. Each row uses ten paired trials.}\label{cuts}
+\begin{tabular}{rccc}\toprule
+Training seed & Bridge $(4,5)$ & Internal $(0,1)$ & Ratio\\\midrule
+17 & $0.76468\pm0.09623$ & $0.001862\pm0.001786$ & 410.60\\
+18 & $0.72073\pm0.09061$ & $0.001861\pm0.001787$ & 387.21\\
+19 & $0.70136\pm0.08830$ & $0.001860\pm0.001789$ & 377.15\\
+\bottomrule\end{tabular}\end{table}
+
+Each deletion removes 4.76\% of the edges and gives $\|\Delta L\|_2=2$.
+Removing $(0,1)$ leaves $\lambda_2=0.29844$ to the displayed precision.
+Removing $(4,5)$ gives two components and $\lambda_2=0$.
+Table~\ref{cuts} shows the effect of losing the only information path.
+For seed 17 the raw global spread after the cut averaged 1.1302, while the
+larger of the two within-component spreads averaged only 0.000294.
+
+\topic{Controls for initial state and edit time}
+For two equal-size internally stable classical components with starting
+means $\mu_A,\mu_B$, the limiting global mean is $(\mu_A+\mu_B)/2$.
+Each limiting component differs from it by $|\mu_A-\mu_B|/2$, so this
+quantity is also the limiting global spread. The distinct-means cut gave
+$d_{1000}=1$ for classical consensus. Repeating with both starting means
+zero gave mean $d_{1000}=4.53\times10^{-17}$. The corresponding equal-means
+values were 0.1302 for raw and 0.000268 for corrected policies. Separate
+components can acquire different means before internal agreement.
+
+Cutting the bridge after update 25 instead preserved the classical
+component means at that time. Final spread averaged $0.307\pm0.014$
+classically, $0.435\pm0.014$ for raw and $0.306\pm0.014$ for corrected
+policies. The final graph was identical to the immediate cut. The information
+exchanged before separation changed the outcome.
+
+\subsection{A weak link can delay agreement before it disappears}
+Let $w$ denote the weight of edge $(4,5)$. For topology experiments a hit is the first $d_t\leq10^{-6}$ at or after
+the edit. The earlier baseline comparison used $E_t$ instead. Neither
+criterion requires persistence. Misses are right-censored at the horizon
+and excluded from conditional times. The parameter study used continuous
+errors without a hit criterion.
+
+\plot{.97}{bridge}{Decreasing bridge weight from left to right. The horizontal
+scale is logarithmic down to 0.001 and linear to zero. The middle and right
+panels average ten paired trials at step 1,000 and over the whole trajectory,
+respectively. Classical and corrected curves nearly coincide. At zero the
+graph has two components.}{bridge}
+
+\newpage
+\begin{table}[!ht]\small\centering
+\caption{Bridge sweep, training seed 17. The three spread columns are mean
+$d_{1000}$. The last column counts raw neural trials for which
+$R/\sigma_S\geq0.1$. Values below $10^{-12}$ are grouped to avoid ranking
+numerical noise.}\label{weights}
+\begin{tabular}{rccccc}\toprule
+$w$ & $\lambda_2$ & Classical & Raw & Corrected & Flagged\\\midrule
+1 & 0.29844 & $<10^{-12}$ & 0.00315 & $<10^{-12}$ & 0/10\\
+0.5 & 0.17157 & $4.68\times10^{-12}$ & 0.00531 & $4.41\times10^{-12}$ & 0/10\\
+0.2 & 0.07512 & $1.19\times10^{-5}$ & 0.01181 & $1.16\times10^{-5}$ & 7/10\\
+0.1 & 0.03875 & 0.00293 & 0.02546 & 0.00289 & 10/10\\
+0.05 & 0.01968 & 0.05191 & 0.09359 & 0.05155 & 10/10\\
+0.01 & 0.00399 & 0.5496 & 0.6470 & 0.5488 & 10/10\\
+0.001 & 0.00040 & 0.9418 & 1.068 & 0.9414 & 10/10\\
+0 & 0 & 1.0000 & 1.1302 & 0.9998 & 10/10\\
+\bottomrule\end{tabular}\end{table}
+
+Classical first hits took $301.5\pm1.08$ steps at unit weight and
+$529.7\pm0.95$ at half weight (10/10 each). At 0.2 none hit by step 1,000.
+The graph was still connected and the classical contraction factor was
+0.9887. This is slow decay under \eqref{stable}. At 0.1 all ten trials
+for each controller crossed the descriptive deviation threshold
+(Figure~\ref{bridge}, Table~\ref{weights}).
+
+\topic{Random cuts versus a targeted cut}
+Each trial used nested prefixes of a shuffled edge ordering. One random cut
+disconnected 0/10 two-clique graphs, compared with 10/10 targeted bridge
+cuts. Three, ten and fifteen random cuts disconnected 3/10, 7/10 and 10/10.
+After ten cuts only 3/10 classical runs reached tolerance, taking
+$472.7\pm73.5$ steps among those three. On a star every single edge is a
+bridge. The removed fraction alone cannot identify which paths remain.
+
+\subsection{Adding communication and crossing the stability limit}
+Adding the unit edge $(0,9)$ between cliques raised $\lambda_2$ from
+0.29844 to 0.62772 and reduced the classical first-hit time to
+$139.7\pm0.48$ steps (10/10). Raw mean final spread fell from 0.00315 to
+0.00144. An added link can also increase $\lambda_n$, which controls
+the largest admissible classical step.
+
+For a simple unweighted ten-node graph, completing the graph adds a sum
+of positive semidefinite matrices by \eqref{rank}. Its largest eigenvalue
+therefore cannot exceed that of the complete graph, 10. To test a violation
+at fixed $\alpha=0.15$, I used a separate weighted example. In the star,
+the difference of leaf coordinates $v=e_1-e_2$ satisfies $Lv=v$. Adding
+weight 7 between the leaves gives $(L+7vv^\top)v=15v$. The gain
+$1-0.15(15)=-1.25$ amplifies this mode. After 40 steps, classical spread
+was $2710\pm1895$, versus $1.551\pm0.061$ for each neural variant to the
+reported precision. Bounded neural outputs limit one update, but the
+40-step observation gives no bound on cumulative motion.
+
+\subsection{Changing the number of agents}
+An added node gives an $(n+1)$-dimensional state and deletion gives
+$n-1$. I retained surviving policy identities, compared only common labels
+in \eqref{rmse} and did not subtract unequal-sized Laplacians. New agent
+10 starts at 2 with a separately stored copy of policy 1. For a pre-edit
+mean $\mu$, adding state $a$ or removing state $b$ changes the sum from
+$n\mu$ to $n\mu+a$ or $n\mu-b$. Dividing by the new count gives
+\begin{equation}\label{nodes}
+ \mu_+=\frac{n\mu+a}{n+1},\quad \mu_+-\mu=\frac{a-\mu}{n+1},
+ \qquad
+ \mu_-=\frac{n\mu-b}{n-1},\quad \mu_--\mu=\frac{\mu-b}{n-1}.
+\end{equation}
+These are the new classical targets when the edited graph is connected
+and stable. If disconnected, means must be computed within components.
+
+\newpage
+\begin{table}[!ht]\small\centering
+\caption{Node deletion at initialization. Raw neural deviations use the
+nine common agents. The star uses Gaussian states and the cliques start
+with distinct means.}\label{nodesres}
+\begin{tabular}{llcc}\toprule
+Graph & Deleted node & Components & Normalized RMSE\\\midrule
+Star & Hub 0 & 9 & $0.990\pm0.044$\\
+Star & Leaf 1 & 1 & $0.078\pm0.070$\\
+Two cliques & Articulation 4 & 2 & $0.785\pm0.11$\\
+Two cliques & Interior 1 & 1 & $0.134\pm0.086$\\
+\bottomrule\end{tabular}\end{table}
+
+Deleting the hub removes every link (Table~\ref{nodesres}). An isolated
+raw agent still acts at zero input. A corrected one stays fixed. Adding
+a connector attached to 0 and 9 shifts the classical target from zero to
+$2/11$. It reached agreement in 10/10 trials, yet all ten exceeded the
+deviation threshold. A changed target explains why deviation alone is an
+incomplete measure of performance.
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-8pt}{3pt}{\normalfont\Large\bfseries}}
+\makeatother
+\section{Discussion}
+The correction cancels the output bias, changing the effect of a fixed
+parameter norm. Table~\ref{seeds} measures sensitivity to this change,
+not target accuracy.
+Table~\ref{individual} shows a larger response to perturbing the selected
+leaf than the hub, whereas Table~\ref{nodesres} shows the reverse ordering
+for node deletion. A perturbed hub can still relay information. A deleted hub cannot.
+
+\section{Limitations}
+The baseline has ten agents. Edits cover two graph families. Trials vary both initial conditions and directions
+or random edits. Repeated magnitudes and nested cuts are dependent.
+The two additional fits share the training data and repeat only the two
+headline comparisons. The sample SD describes variation within each
+condition, not uncertainty across all possible networks.
+
+Ratios are sensitive to small denominators. For seed 17 the median paired
+ratios were 3,671 and 635, compared with ratios of sample means of 3,685
+and 411. The chosen 0.1 threshold depends on the initial spread and time
+horizon. Neither local Jacobians nor these finite runs establish global
+neural stability, worst-case sensitivity or a universal threshold.
+
+\section{Conclusion}
+Parameter changes often moved the mean more than the agents' relative
+positions. Zero-input correction reduced sensitivity across three fits
+without enforcing average preservation. Equal-norm edge cuts had different
+effects because only one removed the last route between groups. The
+consequences depended on their means at separation.
+
+\begingroup\small
+\let\originalbib\thebibliography
+\renewcommand{\thebibliography}[1]{\originalbib{#1}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\bibliographystyle{unsrt}
+\bibliography{bibliography}
+\endgroup
+\end{document}
