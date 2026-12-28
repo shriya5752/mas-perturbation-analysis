@@ -59,7 +59,14 @@ def main():
                 if key in ("gap","disconnected") and j:
                     continue
                 y = [stats[graph,c,mode][key][0] for c in cases]
-                ax.plot(labels,y, ["o-","s--","^:"][j],color=color,label=mode,ms=4)
+                ax.plot(np.asarray(labels, dtype=float),y, ["o-","s--","^:"][j],
+                        color=color,label=mode,ms=4)
+            if stem == "bridge":
+                ax.set_xscale("symlog", linthresh=.001)
+                ax.set_xlim(1.3, -.00015)
+                ax.set_xticks([1,.1,.01,.001,0], ["1","0.1","0.01","0.001","0"])
+            else:
+                ax.set_xticks([0,3,5,10,15,21])
             ax.set(title=title, xlabel="Bridge weight" if stem=="bridge" else "Edges removed")
             ax.grid(alpha=.2)
         axes[-1].legend(fontsize=8)

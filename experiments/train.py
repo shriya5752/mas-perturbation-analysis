@@ -21,10 +21,10 @@ def samples(seed, count):
     return torch.from_numpy(np.vstack(blocks))
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
+def main(seed=17, out=OUT):
+    out.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(1)
-    torch.manual_seed(17)
+    torch.manual_seed(seed)
     models = policies()
     train, valid = samples(101, 512), samples(102, 128)
     print("Training range", train.min().item(), train.max().item())
@@ -43,7 +43,7 @@ def main():
                                 *tr.tolist(), *va.tolist()])
                 if va.mean().item() < best:
                     best = va.mean().item()
-                    torch.save(models.state_dict(), OUT / "policies.pt")
+                    torch.save(models.state_dict(), out / "policies.pt")
         if step == 3000:
             break
         if step in (2000, 2700):
@@ -54,7 +54,7 @@ def main():
         optimizer.step()
 
     headers = [f"{split}_{i}" for split in ("train", "valid") for i in range(10)]
-    np.savetxt(OUT / "loss.csv", history, delimiter=",", comments="",
+    np.savetxt(out / "loss.csv", history, delimiter=",", comments="",
                header="step,train,valid," + ",".join(headers))
     print("Best step, training and validation MSE", min(history, key=lambda r: r[2])[:3])
 
