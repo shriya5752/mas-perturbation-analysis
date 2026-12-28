@@ -1,0 +1,2830 @@
+graph,case,mode,metric,count,mean,sd
+Two clusters,control,classical,edges,10,0.0,0.0
+Two clusters,control,classical,fraction,10,0.0,0.0
+Two clusters,control,classical,nodes,10,0.0,0.0
+Two clusters,control,classical,norm,10,0.0,0.0
+Two clusters,control,classical,gap,10,0.29843788128357573,0.0
+Two clusters,control,classical,largest,10,6.701562118716427,0.0
+Two clusters,control,classical,components,10,1.0,0.0
+Two clusters,control,classical,rho,10,0.9552343178074635,1.1702778228589004e-16
+Two clusters,control,classical,disconnected,10,0.0,0.0
+Two clusters,control,classical,unstable,10,0.0,0.0
+Two clusters,control,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,control,classical,final_d,10,1.2513289009047694e-20,5.6739047775772495e-22
+Two clusters,control,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,control,classical,drift,10,4.669914866405699e-17,3.0104476763989373e-17
+Two clusters,control,classical,target,10,4.669915469028562e-17,3.0104469272164544e-17
+Two clusters,control,classical,trajectory,10,0.0,0.0
+Two clusters,control,classical,normalized,10,0.0,0.0
+Two clusters,control,classical,drastic,10,0.0,0.0
+Two clusters,control,classical,hit,10,301.5,1.0801234497346435
+Two clusters,control,classical,success,10,1.0,0.0
+Two clusters,control,classical,within,10,1.2513289009047694e-20,5.6739047775772495e-22
+Two clusters,control,classical,prediction,10,0.0,0.0
+Two clusters,control,classical,error,10,0.0,0.0
+Two clusters,random_cut_1,classical,edges,10,1.0,0.0
+Two clusters,random_cut_1,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,random_cut_1,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_1,classical,norm,10,2.0,0.0
+Two clusters,random_cut_1,classical,gap,10,0.29034838190978574,0.008527081050560971
+Two clusters,random_cut_1,classical,largest,10,6.546953232173022,0.1629720759932353
+Two clusters,random_cut_1,classical,components,10,1.0,0.0
+Two clusters,random_cut_1,classical,rho,10,0.9564477427135321,0.0012790621575841513
+Two clusters,random_cut_1,classical,disconnected,10,0.0,0.0
+Two clusters,random_cut_1,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_1,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_1,classical,final_d,10,8.400595663009599e-20,7.540518545327619e-20
+Two clusters,random_cut_1,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_1,classical,drift,10,6.02159247063582e-17,3.3324443265791783e-17
+Two clusters,random_cut_1,classical,target,10,6.021607868453994e-17,3.33243370780961e-17
+Two clusters,random_cut_1,classical,trajectory,10,0.005059418144224507,0.0035167016465843825
+Two clusters,random_cut_1,classical,normalized,10,0.0035532485557010435,0.002351898286510226
+Two clusters,random_cut_1,classical,drastic,10,0.0,0.0
+Two clusters,random_cut_1,classical,hit,10,310.4,8.909420731886994
+Two clusters,random_cut_1,classical,success,10,1.0,0.0
+Two clusters,random_cut_1,classical,within,10,8.400595663009599e-20,7.540518545327619e-20
+Two clusters,random_cut_1,classical,prediction,10,0.005059418144224504,0.0035167016465843816
+Two clusters,random_cut_1,classical,error,10,5.338308705444409e-17,2.7379051493873266e-17
+Two clusters,random_cut_2,classical,edges,10,2.0,0.0
+Two clusters,random_cut_2,classical,fraction,10,0.09523809523809523,0.0
+Two clusters,random_cut_2,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_2,classical,norm,10,2.1,0.3162277660168378
+Two clusters,random_cut_2,classical,gap,10,0.2840156587830143,0.011399189284834226
+Two clusters,random_cut_2,classical,largest,10,6.403285485382066,0.2570438351198211
+Two clusters,random_cut_2,classical,components,10,1.0,0.0
+Two clusters,random_cut_2,classical,rho,10,0.9573976511825478,0.0017098783927251187
+Two clusters,random_cut_2,classical,disconnected,10,0.0,0.0
+Two clusters,random_cut_2,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_2,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_2,classical,final_d,10,3.675384758036743e-19,5.433658820102927e-19
+Two clusters,random_cut_2,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_2,classical,drift,10,7.031897073105404e-17,4.800561498120678e-17
+Two clusters,random_cut_2,classical,target,10,7.032744646080236e-17,4.7996456907359876e-17
+Two clusters,random_cut_2,classical,trajectory,10,0.009277543837675723,0.005307244996868112
+Two clusters,random_cut_2,classical,normalized,10,0.006478128106352367,0.003129819122468249
+Two clusters,random_cut_2,classical,drastic,10,0.0,0.0
+Two clusters,random_cut_2,classical,hit,10,317.6,12.58040804849615
+Two clusters,random_cut_2,classical,success,10,1.0,0.0
+Two clusters,random_cut_2,classical,within,10,3.675384758036743e-19,5.433658820102927e-19
+Two clusters,random_cut_2,classical,prediction,10,0.009277543837675721,0.005307244996868111
+Two clusters,random_cut_2,classical,error,10,7.735366440964502e-17,7.228334890559457e-17
+Two clusters,random_cut_3,classical,edges,10,3.0,0.0
+Two clusters,random_cut_3,classical,fraction,10,0.14285714285714285,0.0
+Two clusters,random_cut_3,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_3,classical,norm,10,2.682842712474619,0.608938812854246
+Two clusters,random_cut_3,classical,gap,10,0.19421312269109822,0.13484871672645668
+Two clusters,random_cut_3,classical,largest,10,5.924053469751623,0.6890976014456331
+Two clusters,random_cut_3,classical,components,10,1.3,0.4830458915396479
+Two clusters,random_cut_3,classical,rho,10,0.9708680315963351,0.020227307508968503
+Two clusters,random_cut_3,classical,disconnected,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_3,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_3,classical,final_d,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_3,classical,drift,10,5.2724896428291294e-17,3.9181097119709955e-17
+Two clusters,random_cut_3,classical,target,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,classical,trajectory,10,0.3047988783147708,0.468372336226617
+Two clusters,random_cut_3,classical,normalized,10,0.24543817795250983,0.3824786047702519
+Two clusters,random_cut_3,classical,drastic,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,classical,hit,7,325.57142857142856,22.314846648641367
+Two clusters,random_cut_3,classical,success,10,0.7,0.4830458915396479
+Two clusters,random_cut_3,classical,within,10,8.31809006182433e-18,1.7114436641282172e-17
+Two clusters,random_cut_3,classical,prediction,10,0.3047988783147707,0.4683723362266169
+Two clusters,random_cut_3,classical,error,10,2.086245550508457e-16,2.8759086979619053e-16
+Two clusters,random_cut_5,classical,edges,10,5.0,0.0
+Two clusters,random_cut_5,classical,fraction,10,0.23809523809523808,0.0
+Two clusters,random_cut_5,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_5,classical,norm,10,3.557109116635478,0.46079515729618126
+Two clusters,random_cut_5,classical,gap,10,0.18130848352239123,0.1259529723126287
+Two clusters,random_cut_5,classical,largest,10,5.712831149475816,0.547430210894828
+Two clusters,random_cut_5,classical,components,10,1.3,0.4830458915396479
+Two clusters,random_cut_5,classical,rho,10,0.9728037274716413,0.018892945846894348
+Two clusters,random_cut_5,classical,disconnected,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_5,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_5,classical,final_d,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_5,classical,drift,10,7.300851019468527e-17,4.9206473457052056e-17
+Two clusters,random_cut_5,classical,target,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,classical,trajectory,10,0.3099436701253893,0.46485545655285293
+Two clusters,random_cut_5,classical,normalized,10,0.24907546583264234,0.38001641551495147
+Two clusters,random_cut_5,classical,drastic,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,classical,hit,7,348.85714285714283,24.25852820094802
+Two clusters,random_cut_5,classical,success,10,0.7,0.4830458915396479
+Two clusters,random_cut_5,classical,within,10,8.804524780217247e-17,9.812401514270072e-17
+Two clusters,random_cut_5,classical,prediction,10,0.30994367012538915,0.4648554565528527
+Two clusters,random_cut_5,classical,error,10,3.042304812401399e-16,4.3003313821211863e-16
+Two clusters,random_cut_10,classical,edges,10,10.0,0.0
+Two clusters,random_cut_10,classical,fraction,10,0.47619047619047616,0.0
+Two clusters,random_cut_10,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_10,classical,norm,10,4.7919717193197195,0.41678408896596036
+Two clusters,random_cut_10,classical,gap,10,0.05836661966711572,0.09498749274363376
+Two clusters,random_cut_10,classical,largest,10,5.011526000435997,0.3222846583726857
+Two clusters,random_cut_10,classical,components,10,1.8,0.6324555320336759
+Two clusters,random_cut_10,classical,rho,10,0.9912450070499326,0.014248123911545042
+Two clusters,random_cut_10,classical,disconnected,10,0.7,0.48304589153964794
+Two clusters,random_cut_10,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_10,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_10,classical,final_d,10,0.5645303522288267,0.47596278976018985
+Two clusters,random_cut_10,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_10,classical,drift,10,1.7838522590413473e-16,1.450964798777142e-16
+Two clusters,random_cut_10,classical,target,10,0.5645303522288267,0.47596278976018985
+Two clusters,random_cut_10,classical,trajectory,10,0.5740965428392013,0.4461111869077892
+Two clusters,random_cut_10,classical,normalized,10,0.436728792205864,0.3594760779297404
+Two clusters,random_cut_10,classical,drastic,10,0.7,0.48304589153964794
+Two clusters,random_cut_10,classical,hit,3,472.6666666666667,73.51417096950311
+Two clusters,random_cut_10,classical,success,10,0.3,0.48304589153964794
+Two clusters,random_cut_10,classical,within,10,1.0405610523309424e-12,3.222452290952492e-12
+Two clusters,random_cut_10,classical,prediction,10,0.5740965428392009,0.446111186907789
+Two clusters,random_cut_10,classical,error,10,6.062106069620436e-16,5.243373337870186e-16
+Two clusters,random_cut_15,classical,edges,10,15.0,0.0
+Two clusters,random_cut_15,classical,fraction,10,0.7142857142857143,0.0
+Two clusters,random_cut_15,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_15,classical,norm,10,5.545137288068949,0.4411558137276147
+Two clusters,random_cut_15,classical,gap,10,0.0,0.0
+Two clusters,random_cut_15,classical,largest,10,3.9103549369862876,0.3907989442238027
+Two clusters,random_cut_15,classical,components,10,4.0,0.0
+Two clusters,random_cut_15,classical,rho,10,1.0,0.0
+Two clusters,random_cut_15,classical,disconnected,10,1.0,0.0
+Two clusters,random_cut_15,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_15,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_15,classical,final_d,10,0.990232419068796,0.19154349989818023
+Two clusters,random_cut_15,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_15,classical,drift,10,1.6819878823071123e-16,1.4126106522720893e-16
+Two clusters,random_cut_15,classical,target,10,0.990232419068796,0.19154349989818023
+Two clusters,random_cut_15,classical,trajectory,10,0.9779314376363745,0.18891797741281496
+Two clusters,random_cut_15,classical,normalized,10,0.7148230995174905,0.16417680662241224
+Two clusters,random_cut_15,classical,drastic,10,1.0,0.0
+Two clusters,random_cut_15,classical,hit,0,,
+Two clusters,random_cut_15,classical,success,10,0.0,0.0
+Two clusters,random_cut_15,classical,within,10,7.459962255642938e-16,3.2144577564941026e-16
+Two clusters,random_cut_15,classical,prediction,10,0.9779314376363744,0.1889179774128148
+Two clusters,random_cut_15,classical,error,10,9.638129964120137e-16,3.397439507620228e-16
+Two clusters,random_cut_20,classical,edges,10,20.0,0.0
+Two clusters,random_cut_20,classical,fraction,10,0.9523809523809523,0.0
+Two clusters,random_cut_20,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_20,classical,norm,10,6.546953232173024,0.16297207599323568
+Two clusters,random_cut_20,classical,gap,10,0.0,0.0
+Two clusters,random_cut_20,classical,largest,10,2.0,0.0
+Two clusters,random_cut_20,classical,components,10,9.0,0.0
+Two clusters,random_cut_20,classical,rho,10,1.0,0.0
+Two clusters,random_cut_20,classical,disconnected,10,1.0,0.0
+Two clusters,random_cut_20,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_20,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_20,classical,final_d,10,1.3616370007425247,0.1778368379716744
+Two clusters,random_cut_20,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_20,classical,drift,10,1.5577816814271728e-17,2.967834224304397e-17
+Two clusters,random_cut_20,classical,target,10,1.3616370007425247,0.1778368379716744
+Two clusters,random_cut_20,classical,trajectory,10,1.3492551123458894,0.17945707719713952
+Two clusters,random_cut_20,classical,normalized,10,0.9709115657757131,0.0319946032300795
+Two clusters,random_cut_20,classical,drastic,10,1.0,0.0
+Two clusters,random_cut_20,classical,hit,0,,
+Two clusters,random_cut_20,classical,success,10,0.0,0.0
+Two clusters,random_cut_20,classical,within,10,1.9918033629905283e-16,2.206060027732472e-16
+Two clusters,random_cut_20,classical,prediction,10,1.349255112345889,0.17945707719713927
+Two clusters,random_cut_20,classical,error,10,1.5273273728491571e-15,5.058458243952754e-16
+Two clusters,random_cut_21,classical,edges,10,21.0,0.0
+Two clusters,random_cut_21,classical,fraction,10,1.0,0.0
+Two clusters,random_cut_21,classical,nodes,10,0.0,0.0
+Two clusters,random_cut_21,classical,norm,10,6.701562118716427,0.0
+Two clusters,random_cut_21,classical,gap,10,0.0,0.0
+Two clusters,random_cut_21,classical,largest,10,0.0,0.0
+Two clusters,random_cut_21,classical,components,10,10.0,0.0
+Two clusters,random_cut_21,classical,rho,10,1.0,0.0
+Two clusters,random_cut_21,classical,disconnected,10,1.0,0.0
+Two clusters,random_cut_21,classical,unstable,10,0.0,0.0
+Two clusters,random_cut_21,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_21,classical,final_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_21,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_21,classical,drift,10,0.0,0.0
+Two clusters,random_cut_21,classical,target,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_21,classical,trajectory,10,1.377232776393646,0.1763027568092943
+Two clusters,random_cut_21,classical,normalized,10,0.9910330266921802,0.0023863135025056353
+Two clusters,random_cut_21,classical,drastic,10,1.0,0.0
+Two clusters,random_cut_21,classical,hit,0,,
+Two clusters,random_cut_21,classical,success,10,0.0,0.0
+Two clusters,random_cut_21,classical,within,10,0.0,0.0
+Two clusters,random_cut_21,classical,prediction,10,1.3772327763936454,0.17630275680929403
+Two clusters,random_cut_21,classical,error,10,1.565560668775788e-15,4.53457944895472e-16
+Two clusters,random_add,classical,edges,10,1.0,0.0
+Two clusters,random_add,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,random_add,classical,nodes,10,0.0,0.0
+Two clusters,random_add,classical,norm,10,2.0,0.0
+Two clusters,random_add,classical,gap,10,0.59099055998349,0.047415794833538395
+Two clusters,random_add,classical,largest,10,7.185640646055101,0.2396610435168646
+Two clusters,random_add,classical,components,10,1.0,0.0
+Two clusters,random_add,classical,rho,10,0.9113514160024764,0.007112369225030784
+Two clusters,random_add,classical,disconnected,10,0.0,0.0
+Two clusters,random_add,classical,unstable,10,0.0,0.0
+Two clusters,random_add,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_add,classical,final_d,10,2.535229619672052e-32,2.0863463694952787e-32
+Two clusters,random_add,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_add,classical,drift,10,3.930961075583345e-17,3.7072044831558407e-17
+Two clusters,random_add,classical,target,10,3.9309610755833457e-17,3.7072044831558407e-17
+Two clusters,random_add,classical,trajectory,10,0.04423987741463721,0.0053392636657022905
+Two clusters,random_add,classical,normalized,10,0.03252308187518371,0.0065907271198046265
+Two clusters,random_add,classical,drastic,10,0.0,0.0
+Two clusters,random_add,classical,hit,10,149.7,12.754519896012463
+Two clusters,random_add,classical,success,10,1.0,0.0
+Two clusters,random_add,classical,within,10,2.535229619672052e-32,2.0863463694952787e-32
+Two clusters,random_add,classical,prediction,10,0.0442398774146372,0.005339263665702294
+Two clusters,random_add,classical,error,10,5.1335339461059037e-17,3.307885948000524e-17
+Two clusters,bridge_1,classical,edges,10,0.0,0.0
+Two clusters,bridge_1,classical,fraction,10,0.0,0.0
+Two clusters,bridge_1,classical,nodes,10,0.0,0.0
+Two clusters,bridge_1,classical,norm,10,0.0,0.0
+Two clusters,bridge_1,classical,gap,10,0.29843788128357573,0.0
+Two clusters,bridge_1,classical,largest,10,6.701562118716427,0.0
+Two clusters,bridge_1,classical,components,10,1.0,0.0
+Two clusters,bridge_1,classical,rho,10,0.9552343178074635,1.1702778228589004e-16
+Two clusters,bridge_1,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_1,classical,unstable,10,0.0,0.0
+Two clusters,bridge_1,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_1,classical,final_d,10,1.2513289009047694e-20,5.6739047775772495e-22
+Two clusters,bridge_1,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_1,classical,drift,10,4.669914866405699e-17,3.0104476763989373e-17
+Two clusters,bridge_1,classical,target,10,4.669915469028562e-17,3.0104469272164544e-17
+Two clusters,bridge_1,classical,trajectory,10,0.0,0.0
+Two clusters,bridge_1,classical,normalized,10,0.0,0.0
+Two clusters,bridge_1,classical,drastic,10,0.0,0.0
+Two clusters,bridge_1,classical,hit,10,301.5,1.0801234497346435
+Two clusters,bridge_1,classical,success,10,1.0,0.0
+Two clusters,bridge_1,classical,within,10,1.2513289009047694e-20,5.6739047775772495e-22
+Two clusters,bridge_1,classical,prediction,10,0.0,0.0
+Two clusters,bridge_1,classical,error,10,0.0,0.0
+Two clusters,bridge_0.9999,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.9999,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.9999,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.9999,classical,norm,10,0.00019999999999975593,0.0
+Two clusters,bridge_0.9999,classical,gap,10,0.29841596755504546,5.851389114294502e-17
+Two clusters,bridge_0.9999,classical,largest,10,6.701384032444954,0.0
+Two clusters,bridge_0.9999,classical,components,10,1.0,0.0
+Two clusters,bridge_0.9999,classical,rho,10,0.9552376048667431,0.0
+Two clusters,bridge_0.9999,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.9999,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.9999,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.9999,classical,final_d,10,1.255645886899442e-20,5.693025319752373e-22
+Two clusters,bridge_0.9999,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.9999,classical,drift,10,5.796290620363332e-17,4.2742314766695677e-17
+Two clusters,bridge_0.9999,classical,target,10,5.796290839928811e-17,4.2742313511411967e-17
+Two clusters,bridge_0.9999,classical,trajectory,10,5.71227393391865e-06,4.235813655180904e-08
+Two clusters,bridge_0.9999,classical,normalized,10,4.168517056891501e-06,5.096975238648517e-07
+Two clusters,bridge_0.9999,classical,drastic,10,0.0,0.0
+Two clusters,bridge_0.9999,classical,hit,10,301.6,1.1737877907772671
+Two clusters,bridge_0.9999,classical,success,10,1.0,0.0
+Two clusters,bridge_0.9999,classical,within,10,1.255645886899442e-20,5.693025319752373e-22
+Two clusters,bridge_0.9999,classical,prediction,10,5.712273933918603e-06,4.235813654964049e-08
+Two clusters,bridge_0.9999,classical,error,10,6.045026067875035e-17,2.7412146067680902e-17
+Two clusters,bridge_0.999,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.999,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.999,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.999,classical,norm,10,0.0019999999999998903,0.0
+Two clusters,bridge_0.999,classical,gap,10,0.2982186891322933,0.0
+Two clusters,bridge_0.999,classical,largest,10,6.699781310867708,9.362222582871203e-16
+Two clusters,bridge_0.999,classical,components,10,1.0,0.0
+Two clusters,bridge_0.999,classical,rho,10,0.9552671966301561,1.1702778228589004e-16
+Two clusters,bridge_0.999,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.999,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.999,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.999,classical,final_d,10,1.2951856310521284e-20,5.868080813504575e-22
+Two clusters,bridge_0.999,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.999,classical,drift,10,2.0840522228948948e-16,7.660870155522753e-17
+Two clusters,bridge_0.999,classical,target,10,2.0840522274083994e-16,7.660870140970367e-17
+Two clusters,bridge_0.999,classical,trajectory,10,5.716384633451932e-05,4.234031120911813e-07
+Two clusters,bridge_0.999,classical,normalized,10,4.1715191270464165e-05,5.100819060137365e-06
+Two clusters,bridge_0.999,classical,drastic,10,0.0,0.0
+Two clusters,bridge_0.999,classical,hit,10,301.7,0.9486832980505138
+Two clusters,bridge_0.999,classical,success,10,1.0,0.0
+Two clusters,bridge_0.999,classical,within,10,1.2951856310521284e-20,5.868080813504575e-22
+Two clusters,bridge_0.999,classical,prediction,10,5.7163846334517945e-05,4.234031120880491e-07
+Two clusters,bridge_0.999,classical,error,10,6.79601875141153e-17,4.0840140125065744e-17
+Two clusters,bridge_0.99,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.99,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.99,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.99,classical,norm,10,0.019999999999999792,0.0
+Two clusters,bridge_0.99,classical,gap,10,0.29624045989683234,0.0
+Two clusters,bridge_0.99,classical,largest,10,6.6837595401031695,9.362222582871203e-16
+Two clusters,bridge_0.99,classical,components,10,1.0,0.0
+Two clusters,bridge_0.99,classical,rho,10,0.9555639310154753,2.340555645717801e-16
+Two clusters,bridge_0.99,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.99,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.99,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.99,classical,final_d,10,1.7673752574970285e-20,7.949779346959014e-22
+Two clusters,bridge_0.99,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.99,classical,drift,10,5.380522292155587e-17,4.6634809540628763e-17
+Two clusters,bridge_0.99,classical,target,10,5.380526618091665e-17,4.663475781206543e-17
+Two clusters,bridge_0.99,classical,trajectory,10,0.0005757833286432104,4.216201493297054e-06
+Two clusters,bridge_0.99,classical,normalized,10,0.00042017892749859404,5.139572203950048e-05
+Two clusters,bridge_0.99,classical,drastic,10,0.0,0.0
+Two clusters,bridge_0.99,classical,hit,10,303.7,0.9486832980505138
+Two clusters,bridge_0.99,classical,success,10,1.0,0.0
+Two clusters,bridge_0.99,classical,within,10,1.7673752574970285e-20,7.949779346959014e-22
+Two clusters,bridge_0.99,classical,prediction,10,0.0005757833286432117,4.216201493295378e-06
+Two clusters,bridge_0.99,classical,error,10,5.110288957772664e-17,4.29162942834187e-17
+Two clusters,bridge_0.5,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.5,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.5,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.5,classical,norm,10,1.0,0.0
+Two clusters,bridge_0.5,classical,gap,10,0.17157287525381185,2.925694557147251e-17
+Two clusters,bridge_0.5,classical,largest,10,5.82842712474619,0.0
+Two clusters,bridge_0.5,classical,components,10,1.0,0.0
+Two clusters,bridge_0.5,classical,rho,10,0.9742640687119282,1.1702778228589004e-16
+Two clusters,bridge_0.5,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.5,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.5,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.5,classical,final_d,10,4.683128822511618e-12,1.1777698196511948e-13
+Two clusters,bridge_0.5,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.5,classical,drift,10,8.225284925156755e-17,9.221089811151788e-17
+Two clusters,bridge_0.5,classical,target,10,4.6831288240502514e-12,1.1777698199744604e-13
+Two clusters,bridge_0.5,classical,trajectory,10,0.04833548271896353,0.00015812702849623487
+Two clusters,bridge_0.5,classical,normalized,10,0.035282221432687964,0.004387087525413109
+Two clusters,bridge_0.5,classical,drastic,10,0.0,0.0
+Two clusters,bridge_0.5,classical,hit,10,529.7,0.9486832980505139
+Two clusters,bridge_0.5,classical,success,10,1.0,0.0
+Two clusters,bridge_0.5,classical,within,10,4.683128822511618e-12,1.1777698196511948e-13
+Two clusters,bridge_0.5,classical,prediction,10,0.04833548271896351,0.0001581270284962268
+Two clusters,bridge_0.5,classical,error,10,8.12554019393055e-17,4.739297975376281e-17
+Two clusters,bridge_0.2,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.2,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.2,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.2,classical,norm,10,1.5999999999999999,0.0
+Two clusters,bridge_0.2,classical,gap,10,0.07511905031866092,0.0
+Two clusters,bridge_0.2,classical,largest,10,5.324880949681338,0.0
+Two clusters,bridge_0.2,classical,components,10,1.0,0.0
+Two clusters,bridge_0.2,classical,rho,10,0.9887321424522006,2.340555645717801e-16
+Two clusters,bridge_0.2,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.2,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.2,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.2,classical,final_d,10,1.1920316103112697e-05,1.2782938394522832e-07
+Two clusters,bridge_0.2,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.2,classical,drift,10,1.4039471150852253e-16,9.389204679499204e-17
+Two clusters,bridge_0.2,classical,target,10,1.1920316103112697e-05,1.2782938394522854e-07
+Two clusters,bridge_0.2,classical,trajectory,10,0.14239747663107166,0.00017400668284389795
+Two clusters,bridge_0.2,classical,normalized,10,0.10395614557312387,0.013035212487800088
+Two clusters,bridge_0.2,classical,drastic,10,0.6,0.5163977794943223
+Two clusters,bridge_0.2,classical,hit,0,,
+Two clusters,bridge_0.2,classical,success,10,0.0,0.0
+Two clusters,bridge_0.2,classical,within,10,1.1920316103112697e-05,1.2782938394522832e-07
+Two clusters,bridge_0.2,classical,prediction,10,0.14239747663107166,0.00017400668284388255
+Two clusters,bridge_0.2,classical,error,10,1.4713366166303398e-16,1.0035350694705919e-16
+Two clusters,bridge_0.1,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.1,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.1,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.1,classical,norm,10,1.8000000000000003,0.0
+Two clusters,bridge_0.1,classical,gap,10,0.03875030502685941,7.314236392868128e-18
+Two clusters,bridge_0.1,classical,largest,10,5.1612496949731375,0.0
+Two clusters,bridge_0.1,classical,components,10,1.0,0.0
+Two clusters,bridge_0.1,classical,rho,10,0.9941874542459711,0.0
+Two clusters,bridge_0.1,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.1,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.1,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.1,classical,final_d,10,0.0029316976952963184,1.605961240146638e-05
+Two clusters,bridge_0.1,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.1,classical,drift,10,1.4925560787304447e-16,1.2732188557757822e-16
+Two clusters,bridge_0.1,classical,target,10,0.0029316976952963184,1.6059612401466377e-05
+Two clusters,bridge_0.1,classical,trajectory,10,0.24140782887044568,0.00014432657514071534
+Two clusters,bridge_0.1,classical,normalized,10,0.17624503539620304,0.022156474769964647
+Two clusters,bridge_0.1,classical,drastic,10,1.0,0.0
+Two clusters,bridge_0.1,classical,hit,0,,
+Two clusters,bridge_0.1,classical,success,10,0.0,0.0
+Two clusters,bridge_0.1,classical,within,10,0.0029316976952963184,1.605961240146638e-05
+Two clusters,bridge_0.1,classical,prediction,10,0.24140782887044568,0.00014432657514068298
+Two clusters,bridge_0.1,classical,error,10,2.416121244340981e-16,1.779015426021538e-16
+Two clusters,bridge_0.05,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.05,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.05,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.05,classical,norm,10,1.8999999999999997,2.340555645717801e-16
+Two clusters,bridge_0.05,classical,gap,10,0.01968381422400044,3.657118196434064e-18
+Two clusters,bridge_0.05,classical,largest,10,5.080316185775997,9.362222582871203e-16
+Two clusters,bridge_0.05,classical,components,10,1.0,0.0
+Two clusters,bridge_0.05,classical,rho,10,0.9970474278664,1.1702778228589004e-16
+Two clusters,bridge_0.05,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.05,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.05,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.05,classical,final_d,10,0.05190921393757523,0.0001437082843218173
+Two clusters,bridge_0.05,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.05,classical,drift,10,2.7415569814337463e-16,2.027417272944403e-16
+Two clusters,bridge_0.05,classical,target,10,0.05190921393757523,0.0001437082843218168
+Two clusters,bridge_0.05,classical,trajectory,10,0.3726458740582993,0.00011370845333538989
+Two clusters,bridge_0.05,classical,normalized,10,0.2720634397448983,0.03424372090955457
+Two clusters,bridge_0.05,classical,drastic,10,1.0,0.0
+Two clusters,bridge_0.05,classical,hit,0,,
+Two clusters,bridge_0.05,classical,success,10,0.0,0.0
+Two clusters,bridge_0.05,classical,within,10,0.05190921393757523,0.0001437082843218173
+Two clusters,bridge_0.05,classical,prediction,10,0.3726458740582993,0.0001137084533353926
+Two clusters,bridge_0.05,classical,error,10,3.2784542170285455e-16,1.113104987798022e-16
+Two clusters,bridge_0.01,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.01,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.01,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.01,classical,norm,10,1.98,2.340555645717801e-16
+Two clusters,bridge_0.01,classical,gap,10,0.003987230678981387,0.0
+Two clusters,bridge_0.01,classical,largest,10,5.016012769321017,0.0
+Two clusters,bridge_0.01,classical,components,10,1.0,0.0
+Two clusters,bridge_0.01,classical,rho,10,0.9994019153981528,0.0
+Two clusters,bridge_0.01,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.01,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.01,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.01,classical,final_d,10,0.5496218512179787,0.00030693774059559333
+Two clusters,bridge_0.01,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.01,classical,drift,10,3.9523939676655573e-16,2.5062531711346136e-16
+Two clusters,bridge_0.01,classical,target,10,0.5496218512179787,0.0003069377405956088
+Two clusters,bridge_0.01,classical,trajectory,10,0.7424550923228759,0.00024995296736137087
+Two clusters,bridge_0.01,classical,normalized,10,0.5420565327001696,0.06823377792482054
+Two clusters,bridge_0.01,classical,drastic,10,1.0,0.0
+Two clusters,bridge_0.01,classical,hit,0,,
+Two clusters,bridge_0.01,classical,success,10,0.0,0.0
+Two clusters,bridge_0.01,classical,within,10,0.5496218512179787,0.00030693774059559333
+Two clusters,bridge_0.01,classical,prediction,10,0.742455092322876,0.0002499529673611737
+Two clusters,bridge_0.01,classical,error,10,6.386209227401022e-16,2.880492733133361e-16
+Two clusters,bridge_0.001,classical,edges,10,1.0,0.0
+Two clusters,bridge_0.001,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.001,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0.001,classical,norm,10,1.9980000000000004,2.340555645717801e-16
+Two clusters,bridge_0.001,classical,gap,10,0.00039987203071590064,0.0
+Two clusters,bridge_0.001,classical,largest,10,5.001600127969285,9.362222582871203e-16
+Two clusters,bridge_0.001,classical,components,10,1.0,0.0
+Two clusters,bridge_0.001,classical,rho,10,0.9999400191953927,0.0
+Two clusters,bridge_0.001,classical,disconnected,10,0.0,0.0
+Two clusters,bridge_0.001,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0.001,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.001,classical,final_d,10,0.9417563708161948,5.269400508419602e-05
+Two clusters,bridge_0.001,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.001,classical,drift,10,1.3159473510881982e-14,4.986825560618457e-16
+Two clusters,bridge_0.001,classical,target,10,0.9417563708161948,5.269400508419602e-05
+Two clusters,bridge_0.001,classical,trajectory,10,0.9540086075004199,0.0004810590107404693
+Two clusters,bridge_0.001,classical,normalized,10,0.6965033229887904,0.08763269409754407
+Two clusters,bridge_0.001,classical,drastic,10,1.0,0.0
+Two clusters,bridge_0.001,classical,hit,0,,
+Two clusters,bridge_0.001,classical,success,10,0.0,0.0
+Two clusters,bridge_0.001,classical,within,10,0.9417563708161948,5.269400508419602e-05
+Two clusters,bridge_0.001,classical,prediction,10,0.95400860750042,0.0004810590107405458
+Two clusters,bridge_0.001,classical,error,10,6.151936622813739e-16,1.2735868740345935e-16
+Two clusters,bridge_0,classical,edges,10,1.0,0.0
+Two clusters,bridge_0,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0,classical,nodes,10,0.0,0.0
+Two clusters,bridge_0,classical,norm,10,2.0,0.0
+Two clusters,bridge_0,classical,gap,10,0.0,0.0
+Two clusters,bridge_0,classical,largest,10,5.000000000000001,0.0
+Two clusters,bridge_0,classical,components,10,2.0,0.0
+Two clusters,bridge_0,classical,rho,10,1.0,0.0
+Two clusters,bridge_0,classical,disconnected,10,1.0,0.0
+Two clusters,bridge_0,classical,unstable,10,0.0,0.0
+Two clusters,bridge_0,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0,classical,final_d,10,1.0,1.2819751242557092e-16
+Two clusters,bridge_0,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0,classical,drift,10,8.43769498715119e-17,6.644870043082397e-17
+Two clusters,bridge_0,classical,target,10,1.0,1.4332917616497527e-16
+Two clusters,bridge_0,classical,trajectory,10,0.9837578300031729,0.0005201858756510259
+Two clusters,bridge_0,classical,normalized,10,0.7182217946880589,0.09035866921354982
+Two clusters,bridge_0,classical,drastic,10,1.0,0.0
+Two clusters,bridge_0,classical,hit,0,,
+Two clusters,bridge_0,classical,success,10,0.0,0.0
+Two clusters,bridge_0,classical,within,10,2.6723647753303485e-17,4.410891796417162e-17
+Two clusters,bridge_0,classical,prediction,10,0.9837578300031726,0.0005201858756509794
+Two clusters,bridge_0,classical,error,10,6.626002328547236e-16,2.939345569340412e-16
+Two clusters,redundant,classical,edges,10,1.0,0.0
+Two clusters,redundant,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,redundant,classical,nodes,10,0.0,0.0
+Two clusters,redundant,classical,norm,10,2.0,0.0
+Two clusters,redundant,classical,gap,10,0.298437881283575,5.851389114294502e-17
+Two clusters,redundant,classical,largest,10,6.7015621187164225,0.0
+Two clusters,redundant,classical,components,10,1.0,0.0
+Two clusters,redundant,classical,rho,10,0.9552343178074636,1.1702778228589004e-16
+Two clusters,redundant,classical,disconnected,10,0.0,0.0
+Two clusters,redundant,classical,unstable,10,0.0,0.0
+Two clusters,redundant,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,redundant,classical,final_d,10,1.2513289009047823e-20,5.673904777563777e-22
+Two clusters,redundant,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,redundant,classical,drift,10,6.198962475174953e-17,3.787970020635612e-17
+Two clusters,redundant,classical,target,10,6.198962667343681e-17,3.7879699012852445e-17
+Two clusters,redundant,classical,trajectory,10,0.0026725169320105545,0.0028418819487945396
+Two clusters,redundant,classical,normalized,10,0.0018587144205663465,0.00178994241107165
+Two clusters,redundant,classical,drastic,10,0.0,0.0
+Two clusters,redundant,classical,hit,10,301.5,1.0801234497346435
+Two clusters,redundant,classical,success,10,1.0,0.0
+Two clusters,redundant,classical,within,10,1.2513289009047823e-20,5.673904777563777e-22
+Two clusters,redundant,classical,prediction,10,0.0026725169320105545,0.002841881948794539
+Two clusters,redundant,classical,error,10,5.0498892261554777e-17,6.610864708051441e-17
+Two clusters,second_bridge,classical,edges,10,1.0,0.0
+Two clusters,second_bridge,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,second_bridge,classical,nodes,10,0.0,0.0
+Two clusters,second_bridge,classical,norm,10,2.0,0.0
+Two clusters,second_bridge,classical,gap,10,0.6277186767309846,1.1702778228589004e-16
+Two clusters,second_bridge,classical,largest,10,6.999999999999998,0.0
+Two clusters,second_bridge,classical,components,10,1.0,0.0
+Two clusters,second_bridge,classical,rho,10,0.9058421984903523,0.0
+Two clusters,second_bridge,classical,disconnected,10,0.0,0.0
+Two clusters,second_bridge,classical,unstable,10,0.0,0.0
+Two clusters,second_bridge,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,second_bridge,classical,final_d,10,3.274230695100724e-32,2.3675830346919946e-32
+Two clusters,second_bridge,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,second_bridge,classical,drift,10,8.073175157584633e-17,5.222937158974458e-17
+Two clusters,second_bridge,classical,target,10,8.073175157584633e-17,5.222937158974458e-17
+Two clusters,second_bridge,classical,trajectory,10,0.04671310770364361,0.003238921723538939
+Two clusters,second_bridge,classical,normalized,10,0.03414391188190381,0.005024563583239189
+Two clusters,second_bridge,classical,drastic,10,0.0,0.0
+Two clusters,second_bridge,classical,hit,10,139.7,0.48304589153964794
+Two clusters,second_bridge,classical,success,10,1.0,0.0
+Two clusters,second_bridge,classical,within,10,3.274230695100724e-32,2.3675830346919946e-32
+Two clusters,second_bridge,classical,prediction,10,0.04671310770364361,0.0032389217235389337
+Two clusters,second_bridge,classical,error,10,7.837078753647346e-17,5.3285314703618824e-17
+Two clusters,random_node,classical,edges,10,4.1,0.31622776601683794
+Two clusters,random_node,classical,fraction,10,0.19523809523809524,0.015058465048420854
+Two clusters,random_node,classical,nodes,10,1.0,0.0
+Two clusters,random_node,classical,norm,0,,
+Two clusters,random_node,classical,gap,10,0.2944586690991469,0.10346223012612726
+Two clusters,random_node,classical,largest,10,6.188796049502739,0.4177003544265475
+Two clusters,random_node,classical,components,10,1.1,0.31622776601683794
+Two clusters,random_node,classical,rho,10,0.9558311996351281,0.015519334518919098
+Two clusters,random_node,classical,disconnected,10,0.1,0.31622776601683794
+Two clusters,random_node,classical,unstable,10,0.0,0.0
+Two clusters,random_node,classical,initial_mean,10,-0.13045246301981067,0.15142901018741733
+Two clusters,random_node,classical,final_d,10,0.0938580622067203,0.2968052533430049
+Two clusters,random_node,classical,max_d,10,1.3158551978607662,0.2731407835386018
+Two clusters,random_node,classical,drift,10,1.2247147740396257e-16,8.320325675192603e-17
+Two clusters,random_node,classical,target,10,0.09385806220672036,0.296805253343005
+Two clusters,random_node,classical,trajectory,10,0.24006079995090251,0.268022736063104
+Two clusters,random_node,classical,normalized,10,0.19653207000179754,0.20575767512892168
+Two clusters,random_node,classical,drastic,10,0.6,0.5163977794943222
+Two clusters,random_node,classical,hit,9,272.6666666666667,3.2787192621510006
+Two clusters,random_node,classical,success,10,0.9,0.31622776601683794
+Two clusters,random_node,classical,within,10,2.0863339658689538e-16,1.61526613237102e-16
+Two clusters,random_node,classical,prediction,0,,
+Two clusters,random_node,classical,error,0,,
+Two clusters,articulation,classical,edges,10,5.0,0.0
+Two clusters,articulation,classical,fraction,10,0.23809523809523808,0.0
+Two clusters,articulation,classical,nodes,10,1.0,0.0
+Two clusters,articulation,classical,norm,0,,
+Two clusters,articulation,classical,gap,10,0.0,0.0
+Two clusters,articulation,classical,largest,10,5.000000000000001,0.0
+Two clusters,articulation,classical,components,10,2.0,0.0
+Two clusters,articulation,classical,rho,10,1.0,0.0
+Two clusters,articulation,classical,disconnected,10,1.0,0.0
+Two clusters,articulation,classical,unstable,10,0.0,0.0
+Two clusters,articulation,classical,initial_mean,10,0.1297533725472797,0.1250336116044307
+Two clusters,articulation,classical,final_d,10,0.9729653080871085,0.13979182750990674
+Two clusters,articulation,classical,max_d,10,1.355849034096407,0.17571675886294744
+Two clusters,articulation,classical,drift,10,1.1535911115245767e-16,7.043751106648587e-17
+Two clusters,articulation,classical,target,10,0.9729653080871085,0.13979182750990674
+Two clusters,articulation,classical,trajectory,10,0.9756245670397066,0.11086164493238683
+Two clusters,articulation,classical,normalized,10,0.7270952253594706,0.1025107038544652
+Two clusters,articulation,classical,drastic,10,1.0,0.0
+Two clusters,articulation,classical,hit,0,,
+Two clusters,articulation,classical,success,10,0.0,0.0
+Two clusters,articulation,classical,within,10,5.37279118279551e-17,7.102188517292604e-17
+Two clusters,articulation,classical,prediction,0,,
+Two clusters,articulation,classical,error,0,,
+Two clusters,new_leaf,classical,edges,10,1.0,0.0
+Two clusters,new_leaf,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,new_leaf,classical,nodes,10,1.0,0.0
+Two clusters,new_leaf,classical,norm,0,,
+Two clusters,new_leaf,classical,gap,10,0.2634832541641855,0.0053857764169286376
+Two clusters,new_leaf,classical,largest,10,6.800655746659189,0.19743955303235372
+Two clusters,new_leaf,classical,components,10,1.0,0.0
+Two clusters,new_leaf,classical,rho,10,0.9604775118753721,0.0008078664625392903
+Two clusters,new_leaf,classical,disconnected,10,0.0,0.0
+Two clusters,new_leaf,classical,unstable,10,0.0,0.0
+Two clusters,new_leaf,classical,initial_mean,10,0.1818181818181818,5.314788097156787e-17
+Two clusters,new_leaf,classical,final_d,10,2.688684131415214e-16,1.9884497508435286e-17
+Two clusters,new_leaf,classical,max_d,10,1.445439234737615,0.15265378477428393
+Two clusters,new_leaf,classical,drift,10,1.27675647831893e-16,1.1117639317159552e-16
+Two clusters,new_leaf,classical,target,10,3.0954107273046374e-16,5.064806801184735e-17
+Two clusters,new_leaf,classical,trajectory,10,0.1816031355352315,0.0022174554751104095
+Two clusters,new_leaf,classical,normalized,10,0.13250555918371804,0.015959813712128623
+Two clusters,new_leaf,classical,drastic,10,1.0,0.0
+Two clusters,new_leaf,classical,hit,10,338.5,10.762589527308627
+Two clusters,new_leaf,classical,success,10,1.0,0.0
+Two clusters,new_leaf,classical,within,10,2.688684131415214e-16,1.9884497508435286e-17
+Two clusters,new_leaf,classical,prediction,0,,
+Two clusters,new_leaf,classical,error,0,,
+Two clusters,new_connector,classical,edges,10,2.0,0.0
+Two clusters,new_connector,classical,fraction,10,0.09523809523809523,0.0
+Two clusters,new_connector,classical,nodes,10,1.0,0.0
+Two clusters,new_connector,classical,norm,0,,
+Two clusters,new_connector,classical,gap,10,0.48859533577324027,5.851389114294502e-17
+Two clusters,new_connector,classical,largest,10,6.752517821929816,0.0
+Two clusters,new_connector,classical,components,10,1.0,0.0
+Two clusters,new_connector,classical,rho,10,0.9267106996340141,1.1702778228589004e-16
+Two clusters,new_connector,classical,disconnected,10,0.0,0.0
+Two clusters,new_connector,classical,unstable,10,0.0,0.0
+Two clusters,new_connector,classical,initial_mean,10,0.1818181818181818,5.314788097156787e-17
+Two clusters,new_connector,classical,final_d,10,1.3183093761139933e-16,2.5782950797683407e-17
+Two clusters,new_connector,classical,max_d,10,1.445439234737615,0.15265378477428393
+Two clusters,new_connector,classical,drift,10,4.163336342344337e-17,3.758122704069111e-17
+Two clusters,new_connector,classical,target,10,1.4391447606312412e-16,2.2775464042597964e-17
+Two clusters,new_connector,classical,trajectory,10,0.18441980984362938,0.000381920135998625
+Two clusters,new_connector,classical,normalized,10,0.1346503087521515,0.017005610789693766
+Two clusters,new_connector,classical,drastic,10,1.0,0.0
+Two clusters,new_connector,classical,hit,10,180.9,0.5676462121975467
+Two clusters,new_connector,classical,success,10,1.0,0.0
+Two clusters,new_connector,classical,within,10,1.3183093761139933e-16,2.5782950797683407e-17
+Two clusters,new_connector,classical,prediction,0,,
+Two clusters,new_connector,classical,error,0,,
+Two clusters,mid_cut,classical,edges,10,1.0,0.0
+Two clusters,mid_cut,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,mid_cut,classical,nodes,10,0.0,0.0
+Two clusters,mid_cut,classical,norm,10,2.0,0.0
+Two clusters,mid_cut,classical,gap,10,0.0,0.0
+Two clusters,mid_cut,classical,largest,10,5.000000000000001,0.0
+Two clusters,mid_cut,classical,components,10,2.0,0.0
+Two clusters,mid_cut,classical,rho,10,1.0,0.0
+Two clusters,mid_cut,classical,disconnected,10,1.0,0.0
+Two clusters,mid_cut,classical,unstable,10,0.0,0.0
+Two clusters,mid_cut,classical,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,mid_cut,classical,final_d,10,0.3067121495564956,0.013907259150248714
+Two clusters,mid_cut,classical,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,mid_cut,classical,drift,10,5.551115123125783e-17,4.378778660477731e-17
+Two clusters,mid_cut,classical,target,10,0.3067121495564956,0.013907259150248713
+Two clusters,mid_cut,classical,trajectory,10,0.29767910177615536,0.013497673365729188
+Two clusters,mid_cut,classical,normalized,10,0.2178383824028196,0.032334702059294944
+Two clusters,mid_cut,classical,drastic,10,1.0,0.0
+Two clusters,mid_cut,classical,hit,0,,
+Two clusters,mid_cut,classical,success,10,0.0,0.0
+Two clusters,mid_cut,classical,within,10,0.0,0.0
+Two clusters,mid_cut,classical,prediction,10,0.2976791017761552,0.013497673365729166
+Two clusters,mid_cut,classical,error,10,2.644049539341974e-16,8.137288464596867e-17
+Two clusters,interior,classical,edges,10,4.0,0.0
+Two clusters,interior,classical,fraction,10,0.19047619047619047,0.0
+Two clusters,interior,classical,nodes,10,1.0,0.0
+Two clusters,interior,classical,norm,0,,
+Two clusters,interior,classical,gap,10,0.32717629899905243,0.0
+Two clusters,interior,classical,largest,10,6.3208844994474855,0.0
+Two clusters,interior,classical,components,10,1.0,0.0
+Two clusters,interior,classical,rho,10,0.950923555150142,1.1702778228589004e-16
+Two clusters,interior,classical,disconnected,10,0.0,0.0
+Two clusters,interior,classical,unstable,10,0.0,0.0
+Two clusters,interior,classical,initial_mean,10,0.18285253164750415,0.10481023393487718
+Two clusters,interior,classical,final_d,10,2.1906137163978195e-16,1.4258229341200673e-16
+Two clusters,interior,classical,max_d,10,1.313480567172133,0.13632888316817193
+Two clusters,interior,classical,drift,10,1.5334955527634976e-16,1.2796569599760896e-16
+Two clusters,interior,classical,target,10,2.778724266930265e-16,1.7860192104449536e-16
+Two clusters,interior,classical,trajectory,10,0.18154035367249566,0.10487317712124392
+Two clusters,interior,classical,normalized,10,0.13973727711734907,0.08650073002758105
+Two clusters,interior,classical,drastic,10,0.6,0.5163977794943222
+Two clusters,interior,classical,hit,10,272.2,3.794733192202055
+Two clusters,interior,classical,success,10,1.0,0.0
+Two clusters,interior,classical,within,10,2.1906137163978195e-16,1.4258229341200673e-16
+Two clusters,interior,classical,prediction,0,,
+Two clusters,interior,classical,error,0,,
+Two clusters,control,raw,edges,10,0.0,0.0
+Two clusters,control,raw,fraction,10,0.0,0.0
+Two clusters,control,raw,nodes,10,0.0,0.0
+Two clusters,control,raw,norm,10,0.0,0.0
+Two clusters,control,raw,gap,10,0.29843788128357573,0.0
+Two clusters,control,raw,largest,10,6.701562118716427,0.0
+Two clusters,control,raw,components,10,1.0,0.0
+Two clusters,control,raw,rho,10,0.9552343178074635,1.1702778228589004e-16
+Two clusters,control,raw,disconnected,10,0.0,0.0
+Two clusters,control,raw,unstable,10,0.0,0.0
+Two clusters,control,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,control,raw,final_d,10,0.003153519977309523,2.834745821164201e-17
+Two clusters,control,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,control,raw,drift,10,0.018662697273334687,0.00042589178565866906
+Two clusters,control,raw,target,10,0.0189273766972847,0.00041980756741171626
+Two clusters,control,raw,trajectory,10,0.0,0.0
+Two clusters,control,raw,normalized,10,0.0,0.0
+Two clusters,control,raw,drastic,10,0.0,0.0
+Two clusters,control,raw,hit,0,,
+Two clusters,control,raw,success,10,0.0,0.0
+Two clusters,control,raw,within,10,0.003153519977309523,2.834745821164201e-17
+Two clusters,control,raw,prediction,10,0.0,0.0
+Two clusters,control,raw,error,10,0.0,0.0
+Two clusters,random_cut_1,raw,edges,10,1.0,0.0
+Two clusters,random_cut_1,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,random_cut_1,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_1,raw,norm,10,2.0,0.0
+Two clusters,random_cut_1,raw,gap,10,0.29034838190978574,0.008527081050560971
+Two clusters,random_cut_1,raw,largest,10,6.546953232173022,0.1629720759932353
+Two clusters,random_cut_1,raw,components,10,1.0,0.0
+Two clusters,random_cut_1,raw,rho,10,0.9564477427135321,0.0012790621575841513
+Two clusters,random_cut_1,raw,disconnected,10,0.0,0.0
+Two clusters,random_cut_1,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_1,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_1,raw,final_d,10,0.0032477436255712354,0.00010614491846267766
+Two clusters,random_cut_1,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_1,raw,drift,10,0.018689246239200343,0.0003775820277836751
+Two clusters,random_cut_1,raw,target,10,0.018969713245676458,0.000371475230202838
+Two clusters,random_cut_1,raw,trajectory,10,0.0050693500511401444,0.003519464197621684
+Two clusters,random_cut_1,raw,normalized,10,0.0035609233907374803,0.002355983268751896
+Two clusters,random_cut_1,raw,drastic,10,0.0,0.0
+Two clusters,random_cut_1,raw,hit,0,,
+Two clusters,random_cut_1,raw,success,10,0.0,0.0
+Two clusters,random_cut_1,raw,within,10,0.0032477436255712354,0.00010614491846267766
+Two clusters,random_cut_1,raw,prediction,10,0.003690904005900165,0.002574957950206484
+Two clusters,random_cut_1,raw,error,10,0.0018829854702753948,0.0012999310829941138
+Two clusters,random_cut_2,raw,edges,10,2.0,0.0
+Two clusters,random_cut_2,raw,fraction,10,0.09523809523809523,0.0
+Two clusters,random_cut_2,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_2,raw,norm,10,2.1,0.3162277660168378
+Two clusters,random_cut_2,raw,gap,10,0.2840156587830143,0.011399189284834226
+Two clusters,random_cut_2,raw,largest,10,6.403285485382066,0.2570438351198211
+Two clusters,random_cut_2,raw,components,10,1.0,0.0
+Two clusters,random_cut_2,raw,rho,10,0.9573976511825478,0.0017098783927251187
+Two clusters,random_cut_2,raw,disconnected,10,0.0,0.0
+Two clusters,random_cut_2,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_2,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_2,raw,final_d,10,0.0033264247233545834,0.0001618047541235466
+Two clusters,random_cut_2,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_2,raw,drift,10,0.01862627557430578,0.00031776210869107266
+Two clusters,random_cut_2,raw,target,10,0.018921535871760993,0.00032173426983177347
+Two clusters,random_cut_2,raw,trajectory,10,0.009289929854874899,0.005300873983798779
+Two clusters,random_cut_2,raw,normalized,10,0.00648833804789539,0.003129209895479426
+Two clusters,random_cut_2,raw,drastic,10,0.0,0.0
+Two clusters,random_cut_2,raw,hit,0,,
+Two clusters,random_cut_2,raw,success,10,0.0,0.0
+Two clusters,random_cut_2,raw,within,10,0.0033264247233545834,0.0001618047541235466
+Two clusters,random_cut_2,raw,prediction,10,0.006725906112430553,0.003427851359183866
+Two clusters,random_cut_2,raw,error,10,0.003816702958269595,0.0030802041201550383
+Two clusters,random_cut_3,raw,edges,10,3.0,0.0
+Two clusters,random_cut_3,raw,fraction,10,0.14285714285714285,0.0
+Two clusters,random_cut_3,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_3,raw,norm,10,2.682842712474619,0.608938812854246
+Two clusters,random_cut_3,raw,gap,10,0.19421312269109822,0.13484871672645668
+Two clusters,random_cut_3,raw,largest,10,5.924053469751623,0.6890976014456331
+Two clusters,random_cut_3,raw,components,10,1.3,0.4830458915396479
+Two clusters,random_cut_3,raw,rho,10,0.9708680315963351,0.020227307508968503
+Two clusters,random_cut_3,raw,disconnected,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_3,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_3,raw,final_d,10,0.3414160177073167,0.5442221561042071
+Two clusters,random_cut_3,raw,max_d,10,1.3896342718393127,0.174076380603867
+Two clusters,random_cut_3,raw,drift,10,0.018502542641320383,0.00028489713367409766
+Two clusters,random_cut_3,raw,target,10,0.35223416957934267,0.5368616454678963
+Two clusters,random_cut_3,raw,trajectory,10,0.323853784301478,0.4990318175790637
+Two clusters,random_cut_3,raw,normalized,10,0.26086889999289886,0.4074789674024916
+Two clusters,random_cut_3,raw,drastic,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,raw,hit,0,,
+Two clusters,random_cut_3,raw,success,10,0.0,0.0
+Two clusters,random_cut_3,raw,within,10,0.0025014285834227814,0.0014969436789602202
+Two clusters,random_cut_3,raw,prediction,10,0.024341100894518346,0.02433515611176233
+Two clusters,random_cut_3,raw,error,10,0.3148552080104422,0.49623037800602326
+Two clusters,random_cut_5,raw,edges,10,5.0,0.0
+Two clusters,random_cut_5,raw,fraction,10,0.23809523809523808,0.0
+Two clusters,random_cut_5,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_5,raw,norm,10,3.557109116635478,0.46079515729618126
+Two clusters,random_cut_5,raw,gap,10,0.18130848352239123,0.1259529723126287
+Two clusters,random_cut_5,raw,largest,10,5.712831149475816,0.547430210894828
+Two clusters,random_cut_5,raw,components,10,1.3,0.4830458915396479
+Two clusters,random_cut_5,raw,rho,10,0.9728037274716413,0.018892945846894348
+Two clusters,random_cut_5,raw,disconnected,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_5,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_5,raw,final_d,10,0.34165063457559763,0.5441172949549629
+Two clusters,random_cut_5,raw,max_d,10,1.389640942342787,0.1740653343125285
+Two clusters,random_cut_5,raw,drift,10,0.018504979245926898,0.0002319945982753623
+Two clusters,random_cut_5,raw,target,10,0.35231228807943327,0.5368643094370358
+Two clusters,random_cut_5,raw,trajectory,10,0.32904217219368104,0.4955391760107956
+Two clusters,random_cut_5,raw,normalized,10,0.2645380756436223,0.4050326998354683
+Two clusters,random_cut_5,raw,drastic,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,raw,hit,0,,
+Two clusters,random_cut_5,raw,success,10,0.0,0.0
+Two clusters,random_cut_5,raw,within,10,0.002735227045915914,0.001598193453986717
+Two clusters,random_cut_5,raw,prediction,10,0.02698340583938975,0.023785047054710025
+Two clusters,random_cut_5,raw,error,10,0.3192674008655628,0.4929846954549356
+Two clusters,random_cut_10,raw,edges,10,10.0,0.0
+Two clusters,random_cut_10,raw,fraction,10,0.47619047619047616,0.0
+Two clusters,random_cut_10,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_10,raw,norm,10,4.7919717193197195,0.41678408896596036
+Two clusters,random_cut_10,raw,gap,10,0.05836661966711572,0.09498749274363376
+Two clusters,random_cut_10,raw,largest,10,5.011526000435997,0.3222846583726857
+Two clusters,random_cut_10,raw,components,10,1.8,0.6324555320336759
+Two clusters,random_cut_10,raw,rho,10,0.9912450070499326,0.014248123911545042
+Two clusters,random_cut_10,raw,disconnected,10,0.7,0.48304589153964794
+Two clusters,random_cut_10,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_10,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_10,raw,final_d,10,0.6258421750542965,0.5433454562608492
+Two clusters,random_cut_10,raw,max_d,10,1.3896400399656759,0.17406682853206953
+Two clusters,random_cut_10,raw,drift,10,0.018378467478287114,0.0002814577045749639
+Two clusters,random_cut_10,raw,target,10,0.6302456984174207,0.53800917321987
+Two clusters,random_cut_10,raw,trajectory,10,0.6035640061070519,0.4795201230995777
+Two clusters,random_cut_10,raw,normalized,10,0.4602583674437996,0.38623794966117975
+Two clusters,random_cut_10,raw,drastic,10,0.7,0.48304589153964794
+Two clusters,random_cut_10,raw,hit,0,,
+Two clusters,random_cut_10,raw,success,10,0.0,0.0
+Two clusters,random_cut_10,raw,within,10,0.0027640547176548368,0.0018715066583380204
+Two clusters,random_cut_10,raw,prediction,10,0.043567141350267985,0.024907024908561295
+Two clusters,random_cut_10,raw,error,10,0.5929243380840734,0.47639961203903824
+Two clusters,random_cut_15,raw,edges,10,15.0,0.0
+Two clusters,random_cut_15,raw,fraction,10,0.7142857142857143,0.0
+Two clusters,random_cut_15,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_15,raw,norm,10,5.545137288068949,0.4411558137276147
+Two clusters,random_cut_15,raw,gap,10,0.0,0.0
+Two clusters,random_cut_15,raw,largest,10,3.9103549369862876,0.3907989442238027
+Two clusters,random_cut_15,raw,components,10,4.0,0.0
+Two clusters,random_cut_15,raw,rho,10,1.0,0.0
+Two clusters,random_cut_15,raw,disconnected,10,1.0,0.0
+Two clusters,random_cut_15,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_15,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_15,raw,final_d,10,1.1061236385246063,0.20180176508900002
+Two clusters,random_cut_15,raw,max_d,10,1.3951008555484203,0.16567880168433222
+Two clusters,random_cut_15,raw,drift,10,0.018284424917199858,0.0003391498056687144
+Two clusters,random_cut_15,raw,target,10,1.1062797214705637,0.20177176995182322
+Two clusters,random_cut_15,raw,trajectory,10,1.0336981944145613,0.19324012289810558
+Two clusters,random_cut_15,raw,normalized,10,0.756555510756611,0.17416453372296098
+Two clusters,random_cut_15,raw,drastic,10,1.0,0.0
+Two clusters,random_cut_15,raw,hit,0,,
+Two clusters,random_cut_15,raw,success,10,0.0,0.0
+Two clusters,random_cut_15,raw,within,10,0.0018350087107310432,0.0007393222083524894
+Two clusters,random_cut_15,raw,prediction,10,0.058474898104158825,0.02228994122676043
+Two clusters,random_cut_15,raw,error,10,1.022979145837737,0.1885431890535139
+Two clusters,random_cut_20,raw,edges,10,20.0,0.0
+Two clusters,random_cut_20,raw,fraction,10,0.9523809523809523,0.0
+Two clusters,random_cut_20,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_20,raw,norm,10,6.546953232173024,0.16297207599323568
+Two clusters,random_cut_20,raw,gap,10,0.0,0.0
+Two clusters,random_cut_20,raw,largest,10,2.0,0.0
+Two clusters,random_cut_20,raw,components,10,9.0,0.0
+Two clusters,random_cut_20,raw,rho,10,1.0,0.0
+Two clusters,random_cut_20,raw,disconnected,10,1.0,0.0
+Two clusters,random_cut_20,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_20,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_20,raw,final_d,10,1.4516662922728152,0.1348110249005179
+Two clusters,random_cut_20,raw,max_d,10,1.4567389703645213,0.13642221045957004
+Two clusters,random_cut_20,raw,drift,10,0.01834019482244737,7.132606749813458e-05
+Two clusters,random_cut_20,raw,target,10,1.4517830406425662,0.13480028659619556
+Two clusters,random_cut_20,raw,trajectory,10,1.3904417952547985,0.15698673508777222
+Two clusters,random_cut_20,raw,normalized,10,1.0029162341473055,0.03863480333060662
+Two clusters,random_cut_20,raw,drastic,10,1.0,0.0
+Two clusters,random_cut_20,raw,hit,0,,
+Two clusters,random_cut_20,raw,success,10,0.0,0.0
+Two clusters,random_cut_20,raw,within,10,0.00030301483507583704,0.0002798288115850338
+Two clusters,random_cut_20,raw,prediction,10,0.07791566314101983,0.0029479383603265115
+Two clusters,random_cut_20,raw,error,10,1.3781020013031655,0.15837339248863216
+Two clusters,random_cut_21,raw,edges,10,21.0,0.0
+Two clusters,random_cut_21,raw,fraction,10,1.0,0.0
+Two clusters,random_cut_21,raw,nodes,10,0.0,0.0
+Two clusters,random_cut_21,raw,norm,10,6.701562118716427,0.0
+Two clusters,random_cut_21,raw,gap,10,0.0,0.0
+Two clusters,random_cut_21,raw,largest,10,0.0,0.0
+Two clusters,random_cut_21,raw,components,10,10.0,0.0
+Two clusters,random_cut_21,raw,rho,10,1.0,0.0
+Two clusters,random_cut_21,raw,disconnected,10,1.0,0.0
+Two clusters,random_cut_21,raw,unstable,10,0.0,0.0
+Two clusters,random_cut_21,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_21,raw,final_d,10,1.4734210357374466,0.12991016232461092
+Two clusters,random_cut_21,raw,max_d,10,1.4734210357374466,0.12991016232461092
+Two clusters,random_cut_21,raw,drift,10,0.018331233759206346,1.2382757142738826e-14
+Two clusters,random_cut_21,raw,target,10,1.4735358552150828,0.12990018102795453
+Two clusters,random_cut_21,raw,trajectory,10,1.4152518647930212,0.15307135212442788
+Two clusters,random_cut_21,raw,normalized,10,1.020757366417429,0.020480092705662954
+Two clusters,random_cut_21,raw,drastic,10,1.0,0.0
+Two clusters,random_cut_21,raw,hit,0,,
+Two clusters,random_cut_21,raw,success,10,0.0,0.0
+Two clusters,random_cut_21,raw,within,10,0.0,0.0
+Two clusters,random_cut_21,raw,prediction,10,0.07904951110295355,0.0022629433873440586
+Two clusters,random_cut_21,raw,error,10,1.4030859562504259,0.15457617960708556
+Two clusters,random_add,raw,edges,10,1.0,0.0
+Two clusters,random_add,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,random_add,raw,nodes,10,0.0,0.0
+Two clusters,random_add,raw,norm,10,2.0,0.0
+Two clusters,random_add,raw,gap,10,0.59099055998349,0.047415794833538395
+Two clusters,random_add,raw,largest,10,7.185640646055101,0.2396610435168646
+Two clusters,random_add,raw,components,10,1.0,0.0
+Two clusters,random_add,raw,rho,10,0.9113514160024764,0.007112369225030784
+Two clusters,random_add,raw,disconnected,10,0.0,0.0
+Two clusters,random_add,raw,unstable,10,0.0,0.0
+Two clusters,random_add,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_add,raw,final_d,10,0.0016157271595285422,0.0001353665170020615
+Two clusters,random_add,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_add,raw,drift,10,0.01869834480176021,0.0005059204941159454
+Two clusters,random_add,raw,target,10,0.018768617261204344,0.000499477903232992
+Two clusters,random_add,raw,trajectory,10,0.0443896648482303,0.00533383418521303
+Two clusters,random_add,raw,normalized,10,0.032633540710200436,0.006609080853213456
+Two clusters,random_add,raw,drastic,10,0.0,0.0
+Two clusters,random_add,raw,hit,0,,
+Two clusters,random_add,raw,success,10,0.0,0.0
+Two clusters,random_add,raw,within,10,0.0016157271595285422,0.0001353665170020615
+Two clusters,random_add,raw,prediction,10,0.10089391657367622,0.01740638175776029
+Two clusters,random_add,raw,error,10,0.059986249046481165,0.0131408751050895
+Two clusters,bridge_1,raw,edges,10,0.0,0.0
+Two clusters,bridge_1,raw,fraction,10,0.0,0.0
+Two clusters,bridge_1,raw,nodes,10,0.0,0.0
+Two clusters,bridge_1,raw,norm,10,0.0,0.0
+Two clusters,bridge_1,raw,gap,10,0.29843788128357573,0.0
+Two clusters,bridge_1,raw,largest,10,6.701562118716427,0.0
+Two clusters,bridge_1,raw,components,10,1.0,0.0
+Two clusters,bridge_1,raw,rho,10,0.9552343178074635,1.1702778228589004e-16
+Two clusters,bridge_1,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_1,raw,unstable,10,0.0,0.0
+Two clusters,bridge_1,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_1,raw,final_d,10,0.003153519977309523,2.834745821164201e-17
+Two clusters,bridge_1,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_1,raw,drift,10,0.018662697273334687,0.00042589178565866906
+Two clusters,bridge_1,raw,target,10,0.0189273766972847,0.00041980756741171626
+Two clusters,bridge_1,raw,trajectory,10,0.0,0.0
+Two clusters,bridge_1,raw,normalized,10,0.0,0.0
+Two clusters,bridge_1,raw,drastic,10,0.0,0.0
+Two clusters,bridge_1,raw,hit,0,,
+Two clusters,bridge_1,raw,success,10,0.0,0.0
+Two clusters,bridge_1,raw,within,10,0.003153519977309523,2.834745821164201e-17
+Two clusters,bridge_1,raw,prediction,10,0.0,0.0
+Two clusters,bridge_1,raw,error,10,0.0,0.0
+Two clusters,bridge_0.9999,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.9999,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.9999,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.9999,raw,norm,10,0.00019999999999975593,0.0
+Two clusters,bridge_0.9999,raw,gap,10,0.29841596755504546,5.851389114294502e-17
+Two clusters,bridge_0.9999,raw,largest,10,6.701384032444954,0.0
+Two clusters,bridge_0.9999,raw,components,10,1.0,0.0
+Two clusters,bridge_0.9999,raw,rho,10,0.9552376048667431,0.0
+Two clusters,bridge_0.9999,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.9999,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.9999,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.9999,raw,final_d,10,0.0031537339449321565,3.84658062344601e-17
+Two clusters,bridge_0.9999,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.9999,raw,drift,10,0.018662698695359033,0.00042588162619929985
+Two clusters,bridge_0.9999,raw,target,10,0.01892741376047889,0.00041979673968912067
+Two clusters,bridge_0.9999,raw,trajectory,10,5.7387571205032565e-06,4.2082195622853824e-08
+Two clusters,bridge_0.9999,raw,normalized,10,4.187863354064591e-06,5.122380473617883e-07
+Two clusters,bridge_0.9999,raw,drastic,10,0.0,0.0
+Two clusters,bridge_0.9999,raw,hit,0,,
+Two clusters,bridge_0.9999,raw,success,10,0.0,0.0
+Two clusters,bridge_0.9999,raw,within,10,0.0031537339449321565,3.84658062344601e-17
+Two clusters,bridge_0.9999,raw,prediction,10,5.738297294122256e-06,4.208430615461984e-08
+Two clusters,bridge_0.9999,raw,error,10,5.001082266517435e-10,8.352249396530723e-13
+Two clusters,bridge_0.999,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.999,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.999,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.999,raw,norm,10,0.0019999999999998903,0.0
+Two clusters,bridge_0.999,raw,gap,10,0.2982186891322933,0.0
+Two clusters,bridge_0.999,raw,largest,10,6.699781310867708,9.362222582871203e-16
+Two clusters,bridge_0.999,raw,components,10,1.0,0.0
+Two clusters,bridge_0.999,raw,rho,10,0.9552671966301561,1.1702778228589004e-16
+Two clusters,bridge_0.999,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.999,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.999,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.999,raw,final_d,10,0.003155661599296964,3.1631958387364057e-17
+Two clusters,bridge_0.999,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.999,raw,drift,10,0.01866271153958353,0.0004257902854489506
+Two clusters,bridge_0.999,raw,target,10,0.018927747804752725,0.00041969937537950937
+Two clusters,bridge_0.999,raw,trajectory,10,5.742899017568681e-05,4.2063200199871827e-07
+Two clusters,bridge_0.999,raw,normalized,10,4.190888251026411e-05,5.126256844493133e-06
+Two clusters,bridge_0.999,raw,drastic,10,0.0,0.0
+Two clusters,bridge_0.999,raw,hit,0,,
+Two clusters,bridge_0.999,raw,success,10,0.0,0.0
+Two clusters,bridge_0.999,raw,within,10,0.003155661599296964,3.1631958387364057e-17
+Two clusters,bridge_0.999,raw,prediction,10,5.7382972941289153e-05,4.208430615471296e-07
+Two clusters,bridge_0.999,raw,error,10,5.0049891347964096e-08,8.351408052111703e-11
+Two clusters,bridge_0.99,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.99,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.99,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.99,raw,norm,10,0.019999999999999792,0.0
+Two clusters,bridge_0.99,raw,gap,10,0.29624045989683234,0.0
+Two clusters,bridge_0.99,raw,largest,10,6.6837595401031695,9.362222582871203e-16
+Two clusters,bridge_0.99,raw,components,10,1.0,0.0
+Two clusters,bridge_0.99,raw,rho,10,0.9555639310154753,2.340555645717801e-16
+Two clusters,bridge_0.99,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.99,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.99,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.99,raw,final_d,10,0.0031751327249234843,9.75801229751879e-17
+Two clusters,bridge_0.99,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.99,raw,drift,10,0.01866284452367698,0.0004248861771884773
+Two clusters,bridge_0.99,raw,target,10,0.018931135849254245,0.0004187341109553754
+Two clusters,bridge_0.99,raw,trajectory,10,0.0005784663444752509,4.187318083779239e-06
+Two clusters,bridge_0.99,raw,normalized,10,0.0004221389441552587,5.1653390831026506e-05
+Two clusters,bridge_0.99,raw,drastic,10,0.0,0.0
+Two clusters,bridge_0.99,raw,hit,0,,
+Two clusters,bridge_0.99,raw,success,10,0.0,0.0
+Two clusters,bridge_0.99,raw,within,10,0.0031751327249234843,9.75801229751879e-17
+Two clusters,bridge_0.99,raw,prediction,10,0.0005738297294129203,4.208430615464612e-06
+Two clusters,bridge_0.99,raw,error,10,5.0443980053452775e-06,8.343319091583459e-09
+Two clusters,bridge_0.5,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.5,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.5,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.5,raw,norm,10,1.0,0.0
+Two clusters,bridge_0.5,raw,gap,10,0.17157287525381185,2.925694557147251e-17
+Two clusters,bridge_0.5,raw,largest,10,5.82842712474619,0.0
+Two clusters,bridge_0.5,raw,components,10,1.0,0.0
+Two clusters,bridge_0.5,raw,rho,10,0.9742640687119282,1.1702778228589004e-16
+Two clusters,bridge_0.5,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.5,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.5,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.5,raw,final_d,10,0.005304949153666055,1.1057275106945435e-13
+Two clusters,bridge_0.5,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.5,raw,drift,10,0.018680603767415718,0.0003966004796029136
+Two clusters,bridge_0.5,raw,target,10,0.019419533060500854,0.00038114024345334854
+Two clusters,bridge_0.5,raw,trajectory,10,0.048673998756116235,0.00015268504919397708
+Two clusters,bridge_0.5,raw,normalized,10,0.03552960512307503,0.004420189857176538
+Two clusters,bridge_0.5,raw,drastic,10,0.0,0.0
+Two clusters,bridge_0.5,raw,hit,0,,
+Two clusters,bridge_0.5,raw,success,10,0.0,0.0
+Two clusters,bridge_0.5,raw,within,10,0.005304949153666055,1.1057275106945435e-13
+Two clusters,bridge_0.5,raw,prediction,10,0.02869148647064631,0.00021042153077323122
+Two clusters,bridge_0.5,raw,error,10,0.022162384528453174,1.945517637904013e-05
+Two clusters,bridge_0.2,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.2,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.2,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.2,raw,norm,10,1.5999999999999999,0.0
+Two clusters,bridge_0.2,raw,gap,10,0.07511905031866092,0.0
+Two clusters,bridge_0.2,raw,largest,10,5.324880949681338,0.0
+Two clusters,bridge_0.2,raw,components,10,1.0,0.0
+Two clusters,bridge_0.2,raw,rho,10,0.9887321424522006,2.340555645717801e-16
+Two clusters,bridge_0.2,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.2,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.2,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.2,raw,final_d,10,0.011809163856770003,1.2436897020358259e-07
+Two clusters,bridge_0.2,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.2,raw,drift,10,0.018697821151138626,0.0003955967342327547
+Two clusters,bridge_0.2,raw,target,10,0.02211573637603243,0.0003331973960962793
+Two clusters,bridge_0.2,raw,trajectory,10,0.14439594162016087,0.000158452893230131
+Two clusters,bridge_0.2,raw,normalized,10,0.10541605058739403,0.013225965091368199
+Two clusters,bridge_0.2,raw,drastic,10,0.7,0.4830458915396479
+Two clusters,bridge_0.2,raw,hit,0,,
+Two clusters,bridge_0.2,raw,success,10,0.0,0.0
+Two clusters,bridge_0.2,raw,within,10,0.011809163856770003,1.2436897020358259e-07
+Two clusters,bridge_0.2,raw,prediction,10,0.045906378353034086,0.0003366744492371693
+Two clusters,bridge_0.2,raw,error,10,0.11012556990690925,4.5798015749129225e-05
+Two clusters,bridge_0.1,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.1,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.1,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.1,raw,norm,10,1.8000000000000003,0.0
+Two clusters,bridge_0.1,raw,gap,10,0.03875030502685941,7.314236392868128e-18
+Two clusters,bridge_0.1,raw,largest,10,5.1612496949731375,0.0
+Two clusters,bridge_0.1,raw,components,10,1.0,0.0
+Two clusters,bridge_0.1,raw,rho,10,0.9941874542459711,0.0
+Two clusters,bridge_0.1,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.1,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.1,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.1,raw,final_d,10,0.025463611498782325,1.5827732465784094e-05
+Two clusters,bridge_0.1,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.1,raw,drift,10,0.018701381495748546,0.0003976740306123789
+Two clusters,bridge_0.1,raw,target,10,0.03159477815700233,0.00023506324637988596
+Two clusters,bridge_0.1,raw,trajectory,10,0.24750177822193264,0.00013029646095776283
+Two clusters,bridge_0.1,raw,normalized,10,0.18069566355282993,0.022729128503256504
+Two clusters,bridge_0.1,raw,drastic,10,1.0,0.0
+Two clusters,bridge_0.1,raw,hit,0,,
+Two clusters,bridge_0.1,raw,success,10,0.0,0.0
+Two clusters,bridge_0.1,raw,within,10,0.025463611498782325,1.5827732465784094e-05
+Two clusters,bridge_0.1,raw,prediction,10,0.051644675647163366,0.0003787587553918179
+Two clusters,bridge_0.1,raw,error,10,0.21703111506136175,6.840406387873832e-05
+Two clusters,bridge_0.05,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.05,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.05,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.05,raw,norm,10,1.8999999999999997,2.340555645717801e-16
+Two clusters,bridge_0.05,raw,gap,10,0.01968381422400044,3.657118196434064e-18
+Two clusters,bridge_0.05,raw,largest,10,5.080316185775997,9.362222582871203e-16
+Two clusters,bridge_0.05,raw,components,10,1.0,0.0
+Two clusters,bridge_0.05,raw,rho,10,0.9970474278664,1.1702778228589004e-16
+Two clusters,bridge_0.05,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.05,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.05,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.05,raw,final_d,10,0.09358831407078431,0.0001429818420000242
+Two clusters,bridge_0.05,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.05,raw,drift,10,0.018687309764034314,0.0003991417823946623
+Two clusters,bridge_0.05,raw,target,10,0.09543650077009617,0.00016390973398064973
+Two clusters,bridge_0.05,raw,trajectory,10,0.38843394138234905,0.00013188349304453468
+Two clusters,bridge_0.05,raw,normalized,10,0.28359234652977183,0.03571343131526889
+Two clusters,bridge_0.05,raw,drastic,10,1.0,0.0
+Two clusters,bridge_0.05,raw,hit,0,,
+Two clusters,bridge_0.05,raw,success,10,0.0,0.0
+Two clusters,bridge_0.05,raw,within,10,0.09358831407078431,0.0001429818420000242
+Two clusters,bridge_0.05,raw,prediction,10,0.054513824294227985,0.00039980090846913636
+Two clusters,bridge_0.05,raw,error,10,0.3639456145717049,0.00011092448261384934
+Two clusters,bridge_0.01,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.01,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.01,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.01,raw,norm,10,1.98,2.340555645717801e-16
+Two clusters,bridge_0.01,raw,gap,10,0.003987230678981387,0.0
+Two clusters,bridge_0.01,raw,largest,10,5.016012769321017,0.0
+Two clusters,bridge_0.01,raw,components,10,1.0,0.0
+Two clusters,bridge_0.01,raw,rho,10,0.9994019153981528,0.0
+Two clusters,bridge_0.01,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.01,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.01,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.01,raw,final_d,10,0.6470142169311641,0.00035049763489878417
+Two clusters,bridge_0.01,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.01,raw,drift,10,0.01854580512874136,0.00040053432637275936
+Two clusters,bridge_0.01,raw,target,10,0.6472800701788499,0.00034880253676221237
+Two clusters,bridge_0.01,raw,trajectory,10,0.7893669239015597,0.0003252453615872058
+Two clusters,bridge_0.01,raw,normalized,10,0.5763092044876167,0.07257054471813872
+Two clusters,bridge_0.01,raw,drastic,10,1.0,0.0
+Two clusters,bridge_0.01,raw,hit,0,,
+Two clusters,bridge_0.01,raw,success,10,0.0,0.0
+Two clusters,bridge_0.01,raw,within,10,0.6470142169311641,0.00035049763489878417
+Two clusters,bridge_0.01,raw,prediction,10,0.05680914321187969,0.00041663463093099797
+Two clusters,bridge_0.01,raw,error,10,0.7740092117600686,0.0003070370746337137
+Two clusters,bridge_0.001,raw,edges,10,1.0,0.0
+Two clusters,bridge_0.001,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.001,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0.001,raw,norm,10,1.9980000000000004,2.340555645717801e-16
+Two clusters,bridge_0.001,raw,gap,10,0.00039987203071590064,0.0
+Two clusters,bridge_0.001,raw,largest,10,5.001600127969285,9.362222582871203e-16
+Two clusters,bridge_0.001,raw,components,10,1.0,0.0
+Two clusters,bridge_0.001,raw,rho,10,0.9999400191953927,0.0
+Two clusters,bridge_0.001,raw,disconnected,10,0.0,0.0
+Two clusters,bridge_0.001,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0.001,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.001,raw,final_d,10,1.0680487488758281,0.00031724907311083176
+Two clusters,bridge_0.001,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.001,raw,drift,10,0.018436369761353443,0.0004008912027331589
+Two clusters,bridge_0.001,raw,target,10,1.0682079273510139,0.00031424390361105097
+Two clusters,bridge_0.001,raw,trajectory,10,1.0157059849090684,0.0005568882321784134
+Two clusters,bridge_0.001,raw,normalized,10,0.7415509421936488,0.09333061177923813
+Two clusters,bridge_0.001,raw,drastic,10,1.0,0.0
+Two clusters,bridge_0.001,raw,hit,0,,
+Two clusters,bridge_0.001,raw,success,10,0.0,0.0
+Two clusters,bridge_0.001,raw,within,10,1.0680487488758281,0.00031724907311083176
+Two clusters,bridge_0.001,raw,prediction,10,0.05732558996835133,0.0004204222184849138
+Two clusters,bridge_0.001,raw,error,10,1.002855258158595,0.0005403608228782004
+Two clusters,bridge_0,raw,edges,10,1.0,0.0
+Two clusters,bridge_0,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0,raw,nodes,10,0.0,0.0
+Two clusters,bridge_0,raw,norm,10,2.0,0.0
+Two clusters,bridge_0,raw,gap,10,0.0,0.0
+Two clusters,bridge_0,raw,largest,10,5.000000000000001,0.0
+Two clusters,bridge_0,raw,components,10,2.0,0.0
+Two clusters,bridge_0,raw,rho,10,1.0,0.0
+Two clusters,bridge_0,raw,disconnected,10,1.0,0.0
+Two clusters,bridge_0,raw,unstable,10,0.0,0.0
+Two clusters,bridge_0,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0,raw,final_d,10,1.1302325455434503,0.0003345921329955257
+Two clusters,bridge_0,raw,max_d,10,1.3896349483878112,0.17407526016134747
+Two clusters,bridge_0,raw,drift,10,0.018420171626291976,0.0004009326386972694
+Two clusters,bridge_0,raw,target,10,1.1303827034161729,0.0003316204356039613
+Two clusters,bridge_0,raw,trajectory,10,1.0473892511299294,0.000596212271569004
+Two clusters,bridge_0,raw,normalized,10,0.7646814652719096,0.09623466786938399
+Two clusters,bridge_0,raw,drastic,10,1.0,0.0
+Two clusters,bridge_0,raw,hit,0,,
+Two clusters,bridge_0,raw,success,10,0.0,0.0
+Two clusters,bridge_0,raw,within,10,0.0002938540238213864,5.682475353902934e-17
+Two clusters,bridge_0,raw,prediction,10,0.05738297294129262,0.00042084306154646243
+Two clusters,bridge_0,raw,error,10,1.0348153061927055,0.0005801066249451115
+Two clusters,redundant,raw,edges,10,1.0,0.0
+Two clusters,redundant,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,redundant,raw,nodes,10,0.0,0.0
+Two clusters,redundant,raw,norm,10,2.0,0.0
+Two clusters,redundant,raw,gap,10,0.298437881283575,5.851389114294502e-17
+Two clusters,redundant,raw,largest,10,6.7015621187164225,0.0
+Two clusters,redundant,raw,components,10,1.0,0.0
+Two clusters,redundant,raw,rho,10,0.9552343178074636,1.1702778228589004e-16
+Two clusters,redundant,raw,disconnected,10,0.0,0.0
+Two clusters,redundant,raw,unstable,10,0.0,0.0
+Two clusters,redundant,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,redundant,raw,final_d,10,0.00315880693300762,1.3154072897374354e-16
+Two clusters,redundant,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,redundant,raw,drift,10,0.018682619650289493,0.00038976714020406663
+Two clusters,redundant,raw,target,10,0.018947881005021906,0.00038423117774281256
+Two clusters,redundant,raw,trajectory,10,0.00267731080289636,0.002836416707734067
+Two clusters,redundant,raw,normalized,10,0.0018623654469171595,0.0017856934598993774
+Two clusters,redundant,raw,drastic,10,0.0,0.0
+Two clusters,redundant,raw,hit,0,,
+Two clusters,redundant,raw,success,10,0.0,0.0
+Two clusters,redundant,raw,within,10,0.00315880693300762,1.3154072897374354e-16
+Two clusters,redundant,raw,prediction,10,0.00213942070195601,0.0022691463924922536
+Two clusters,redundant,raw,error,10,0.0009872169081650845,0.0010456275596829228
+Two clusters,second_bridge,raw,edges,10,1.0,0.0
+Two clusters,second_bridge,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,second_bridge,raw,nodes,10,0.0,0.0
+Two clusters,second_bridge,raw,norm,10,2.0,0.0
+Two clusters,second_bridge,raw,gap,10,0.6277186767309846,1.1702778228589004e-16
+Two clusters,second_bridge,raw,largest,10,6.999999999999998,0.0
+Two clusters,second_bridge,raw,components,10,1.0,0.0
+Two clusters,second_bridge,raw,rho,10,0.9058421984903523,0.0
+Two clusters,second_bridge,raw,disconnected,10,0.0,0.0
+Two clusters,second_bridge,raw,unstable,10,0.0,0.0
+Two clusters,second_bridge,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,second_bridge,raw,final_d,10,0.001439411127574351,3.5289665776482317e-17
+Two clusters,second_bridge,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,second_bridge,raw,drift,10,0.018705727731449438,0.00042712501216059186
+Two clusters,second_bridge,raw,target,10,0.018761053756410684,0.00042584361342023325
+Two clusters,second_bridge,raw,trajectory,10,0.04688962455389188,0.0032199315909362523
+Two clusters,second_bridge,raw,normalized,10,0.03427308690184245,0.00503534071871292
+Two clusters,second_bridge,raw,drastic,10,0.0,0.0
+Two clusters,second_bridge,raw,hit,0,,
+Two clusters,second_bridge,raw,success,10,0.0,0.0
+Two clusters,second_bridge,raw,within,10,0.001439411127574351,3.5289665776482317e-17
+Two clusters,second_bridge,raw,prediction,10,0.11148398136450806,0.007311760155927433
+Two clusters,second_bridge,raw,error,10,0.06857962842359086,0.004449429484650831
+Two clusters,random_node,raw,edges,10,4.1,0.31622776601683794
+Two clusters,random_node,raw,fraction,10,0.19523809523809524,0.015058465048420854
+Two clusters,random_node,raw,nodes,10,1.0,0.0
+Two clusters,random_node,raw,norm,0,,
+Two clusters,random_node,raw,gap,10,0.2944586690991469,0.10346223012612726
+Two clusters,random_node,raw,largest,10,6.188796049502739,0.4177003544265475
+Two clusters,random_node,raw,components,10,1.1,0.31622776601683794
+Two clusters,random_node,raw,rho,10,0.9558311996351281,0.015519334518919098
+Two clusters,random_node,raw,disconnected,10,0.1,0.31622776601683794
+Two clusters,random_node,raw,unstable,10,0.0,0.0
+Two clusters,random_node,raw,initial_mean,10,-0.13045246301981067,0.15142901018741733
+Two clusters,random_node,raw,final_d,10,0.11264227328481302,0.3474450235556573
+Two clusters,random_node,raw,max_d,10,1.3158551978607662,0.2731407835386018
+Two clusters,random_node,raw,drift,10,0.01690497871128513,0.017809980342869763
+Two clusters,random_node,raw,target,10,0.1273449831923852,0.34268390213754785
+Two clusters,random_node,raw,trajectory,10,0.2534133023207905,0.2880487572439943
+Two clusters,random_node,raw,normalized,10,0.20609675777691114,0.2174892304094702
+Two clusters,random_node,raw,drastic,10,0.7,0.48304589153964794
+Two clusters,random_node,raw,hit,0,,
+Two clusters,random_node,raw,success,10,0.0,0.0
+Two clusters,random_node,raw,within,10,0.002525734442761902,0.0008832260214526773
+Two clusters,random_node,raw,prediction,0,,
+Two clusters,random_node,raw,error,0,,
+Two clusters,articulation,raw,edges,10,5.0,0.0
+Two clusters,articulation,raw,fraction,10,0.23809523809523808,0.0
+Two clusters,articulation,raw,nodes,10,1.0,0.0
+Two clusters,articulation,raw,norm,0,,
+Two clusters,articulation,raw,gap,10,0.0,0.0
+Two clusters,articulation,raw,largest,10,5.000000000000001,0.0
+Two clusters,articulation,raw,components,10,2.0,0.0
+Two clusters,articulation,raw,rho,10,1.0,0.0
+Two clusters,articulation,raw,disconnected,10,1.0,0.0
+Two clusters,articulation,raw,unstable,10,0.0,0.0
+Two clusters,articulation,raw,initial_mean,10,0.1297533725472797,0.1250336116044307
+Two clusters,articulation,raw,final_d,10,1.1365402612043227,0.1398723322721712
+Two clusters,articulation,raw,max_d,10,1.3612172460775882,0.17053815950506965
+Two clusters,articulation,raw,drift,10,0.0023468306768419664,0.000400043323123678
+Two clusters,articulation,raw,target,10,1.1365427829333474,0.1398720127182257
+Two clusters,articulation,raw,trajectory,10,1.053719377854197,0.11441418481706503
+Two clusters,articulation,raw,normalized,10,0.7854590725117635,0.10875911373225355
+Two clusters,articulation,raw,drastic,10,1.0,0.0
+Two clusters,articulation,raw,hit,0,,
+Two clusters,articulation,raw,success,10,0.0,0.0
+Two clusters,articulation,raw,within,10,0.0003220179564259383,1.0363684694800287e-16
+Two clusters,articulation,raw,prediction,0,,
+Two clusters,articulation,raw,error,0,,
+Two clusters,new_leaf,raw,edges,10,1.0,0.0
+Two clusters,new_leaf,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,new_leaf,raw,nodes,10,1.0,0.0
+Two clusters,new_leaf,raw,norm,0,,
+Two clusters,new_leaf,raw,gap,10,0.2634832541641855,0.0053857764169286376
+Two clusters,new_leaf,raw,largest,10,6.800655746659189,0.19743955303235372
+Two clusters,new_leaf,raw,components,10,1.0,0.0
+Two clusters,new_leaf,raw,rho,10,0.9604775118753721,0.0008078664625392903
+Two clusters,new_leaf,raw,disconnected,10,0.0,0.0
+Two clusters,new_leaf,raw,unstable,10,0.0,0.0
+Two clusters,new_leaf,raw,initial_mean,10,0.1818181818181818,5.314788097156787e-17
+Two clusters,new_leaf,raw,final_d,10,0.0031791167888974214,0.0003473989913764139
+Two clusters,new_leaf,raw,max_d,10,1.445439234737615,0.15265378477428393
+Two clusters,new_leaf,raw,drift,10,0.029681070102031082,0.0004141684171553167
+Two clusters,new_leaf,raw,target,10,0.02985269588994392,0.00041130340914725906
+Two clusters,new_leaf,raw,trajectory,10,0.18705582749872832,0.0024226470701448045
+Two clusters,new_leaf,raw,normalized,10,0.1364792081236115,0.01640190903123757
+Two clusters,new_leaf,raw,drastic,10,1.0,0.0
+Two clusters,new_leaf,raw,hit,0,,
+Two clusters,new_leaf,raw,success,10,0.0,0.0
+Two clusters,new_leaf,raw,within,10,0.0031791167888974214,0.0003473989913764139
+Two clusters,new_leaf,raw,prediction,0,,
+Two clusters,new_leaf,raw,error,0,,
+Two clusters,new_connector,raw,edges,10,2.0,0.0
+Two clusters,new_connector,raw,fraction,10,0.09523809523809523,0.0
+Two clusters,new_connector,raw,nodes,10,1.0,0.0
+Two clusters,new_connector,raw,norm,0,,
+Two clusters,new_connector,raw,gap,10,0.48859533577324027,5.851389114294502e-17
+Two clusters,new_connector,raw,largest,10,6.752517821929816,0.0
+Two clusters,new_connector,raw,components,10,1.0,0.0
+Two clusters,new_connector,raw,rho,10,0.9267106996340141,1.1702778228589004e-16
+Two clusters,new_connector,raw,disconnected,10,0.0,0.0
+Two clusters,new_connector,raw,unstable,10,0.0,0.0
+Two clusters,new_connector,raw,initial_mean,10,0.1818181818181818,5.314788097156787e-17
+Two clusters,new_connector,raw,final_d,10,0.0017990974671071396,2.104148759893045e-16
+Two clusters,new_connector,raw,max_d,10,1.445439234737615,0.15265378477428393
+Two clusters,new_connector,raw,drift,10,0.029571102725533226,0.00033680497749824127
+Two clusters,new_connector,raw,target,10,0.029625786873146286,0.00033617799631129654
+Two clusters,new_connector,raw,trajectory,10,0.1897903658004913,0.0004022057220740858
+Two clusters,new_connector,raw,normalized,10,0.13857173873680123,0.017501910831830864
+Two clusters,new_connector,raw,drastic,10,1.0,0.0
+Two clusters,new_connector,raw,hit,0,,
+Two clusters,new_connector,raw,success,10,0.0,0.0
+Two clusters,new_connector,raw,within,10,0.0017990974671071396,2.104148759893045e-16
+Two clusters,new_connector,raw,prediction,0,,
+Two clusters,new_connector,raw,error,0,,
+Two clusters,mid_cut,raw,edges,10,1.0,0.0
+Two clusters,mid_cut,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,mid_cut,raw,nodes,10,0.0,0.0
+Two clusters,mid_cut,raw,norm,10,2.0,0.0
+Two clusters,mid_cut,raw,gap,10,0.0,0.0
+Two clusters,mid_cut,raw,largest,10,5.000000000000001,0.0
+Two clusters,mid_cut,raw,components,10,2.0,0.0
+Two clusters,mid_cut,raw,rho,10,1.0,0.0
+Two clusters,mid_cut,raw,disconnected,10,1.0,0.0
+Two clusters,mid_cut,raw,unstable,10,0.0,0.0
+Two clusters,mid_cut,raw,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,mid_cut,raw,final_d,10,0.4350796275498596,0.013870905017705057
+Two clusters,mid_cut,raw,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,mid_cut,raw,drift,10,0.01854997502409352,0.0004251840166085292
+Two clusters,mid_cut,raw,target,10,0.4354753642790132,0.013861036400734043
+Two clusters,mid_cut,raw,trajectory,10,0.3612974507535188,0.013399933018868415
+Two clusters,mid_cut,raw,normalized,10,0.26428273651204326,0.037995782233289206
+Two clusters,mid_cut,raw,drastic,10,1.0,0.0
+Two clusters,mid_cut,raw,hit,0,,
+Two clusters,mid_cut,raw,success,10,0.0,0.0
+Two clusters,mid_cut,raw,within,10,0.0002938540238214064,1.867703243009467e-17
+Two clusters,mid_cut,raw,prediction,10,0.017898446048978216,0.0007820076386517747
+Two clusters,mid_cut,raw,error,10,0.35632812530379476,0.013247369140961956
+Two clusters,interior,raw,edges,10,4.0,0.0
+Two clusters,interior,raw,fraction,10,0.19047619047619047,0.0
+Two clusters,interior,raw,nodes,10,1.0,0.0
+Two clusters,interior,raw,norm,0,,
+Two clusters,interior,raw,gap,10,0.32717629899905243,0.0
+Two clusters,interior,raw,largest,10,6.3208844994474855,0.0
+Two clusters,interior,raw,components,10,1.0,0.0
+Two clusters,interior,raw,rho,10,0.950923555150142,1.1702778228589004e-16
+Two clusters,interior,raw,disconnected,10,0.0,0.0
+Two clusters,interior,raw,unstable,10,0.0,0.0
+Two clusters,interior,raw,initial_mean,10,0.18285253164750415,0.10481023393487718
+Two clusters,interior,raw,final_d,10,0.0036098140145737942,5.533110001755146e-17
+Two clusters,interior,raw,max_d,10,1.313480567172133,0.13632888316817193
+Two clusters,interior,raw,drift,10,0.005362669047736981,0.0003462563649614485
+Two clusters,interior,raw,target,10,0.006467035173424611,0.00028739582519811234
+Two clusters,interior,raw,trajectory,10,0.17463363558902256,0.10494784699893593
+Two clusters,interior,raw,normalized,10,0.13444394095455742,0.08649168048502226
+Two clusters,interior,raw,drastic,10,0.6,0.5163977794943222
+Two clusters,interior,raw,hit,0,,
+Two clusters,interior,raw,success,10,0.0,0.0
+Two clusters,interior,raw,within,10,0.0036098140145737942,5.533110001755146e-17
+Two clusters,interior,raw,prediction,0,,
+Two clusters,interior,raw,error,0,,
+Two clusters,control,corrected,edges,10,0.0,0.0
+Two clusters,control,corrected,fraction,10,0.0,0.0
+Two clusters,control,corrected,nodes,10,0.0,0.0
+Two clusters,control,corrected,norm,10,0.0,0.0
+Two clusters,control,corrected,gap,10,0.29843788128357573,0.0
+Two clusters,control,corrected,largest,10,6.701562118716427,0.0
+Two clusters,control,corrected,components,10,1.0,0.0
+Two clusters,control,corrected,rho,10,0.9552343178074635,1.1702778228589004e-16
+Two clusters,control,corrected,disconnected,10,0.0,0.0
+Two clusters,control,corrected,unstable,10,0.0,0.0
+Two clusters,control,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,control,corrected,final_d,10,2.4492337230920996e-15,3.145995394319402e-16
+Two clusters,control,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,control,corrected,drift,10,0.000391293573825976,0.00023564928490073302
+Two clusters,control,corrected,target,10,0.000391293573825976,0.00023564928490073302
+Two clusters,control,corrected,trajectory,10,0.0,0.0
+Two clusters,control,corrected,normalized,10,0.0,0.0
+Two clusters,control,corrected,drastic,10,0.0,0.0
+Two clusters,control,corrected,hit,10,300.7,0.9486832980505138
+Two clusters,control,corrected,success,10,1.0,0.0
+Two clusters,control,corrected,within,10,2.4492337230920996e-15,3.145995394319402e-16
+Two clusters,control,corrected,prediction,10,0.0,0.0
+Two clusters,control,corrected,error,10,0.0,0.0
+Two clusters,random_cut_1,corrected,edges,10,1.0,0.0
+Two clusters,random_cut_1,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,random_cut_1,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_1,corrected,norm,10,2.0,0.0
+Two clusters,random_cut_1,corrected,gap,10,0.29034838190978574,0.008527081050560971
+Two clusters,random_cut_1,corrected,largest,10,6.546953232173022,0.1629720759932353
+Two clusters,random_cut_1,corrected,components,10,1.0,0.0
+Two clusters,random_cut_1,corrected,rho,10,0.9564477427135321,0.0012790621575841513
+Two clusters,random_cut_1,corrected,disconnected,10,0.0,0.0
+Two clusters,random_cut_1,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_1,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_1,corrected,final_d,10,2.589439813240193e-15,2.665043789796422e-16
+Two clusters,random_cut_1,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_1,corrected,drift,10,0.0003583612919861271,0.00023817026212250966
+Two clusters,random_cut_1,corrected,target,10,0.0003583612919861271,0.00023817026212250966
+Two clusters,random_cut_1,corrected,trajectory,10,0.005052875198680844,0.0035126406177636896
+Two clusters,random_cut_1,corrected,normalized,10,0.0035486210447567613,0.0023490221767684775
+Two clusters,random_cut_1,corrected,drastic,10,0.0,0.0
+Two clusters,random_cut_1,corrected,hit,10,309.5,9.021579068482906
+Two clusters,random_cut_1,corrected,success,10,1.0,0.0
+Two clusters,random_cut_1,corrected,within,10,2.589439813240193e-15,2.665043789796422e-16
+Two clusters,random_cut_1,corrected,prediction,10,0.0036818835439495893,0.00257295831656716
+Two clusters,random_cut_1,corrected,error,10,0.0018760723236472807,0.001296707926534507
+Two clusters,random_cut_2,corrected,edges,10,2.0,0.0
+Two clusters,random_cut_2,corrected,fraction,10,0.09523809523809523,0.0
+Two clusters,random_cut_2,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_2,corrected,norm,10,2.1,0.3162277660168378
+Two clusters,random_cut_2,corrected,gap,10,0.2840156587830143,0.011399189284834226
+Two clusters,random_cut_2,corrected,largest,10,6.403285485382066,0.2570438351198211
+Two clusters,random_cut_2,corrected,components,10,1.0,0.0
+Two clusters,random_cut_2,corrected,rho,10,0.9573976511825478,0.0017098783927251187
+Two clusters,random_cut_2,corrected,disconnected,10,0.0,0.0
+Two clusters,random_cut_2,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_2,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_2,corrected,final_d,10,2.5940721493574274e-15,3.589942910952659e-16
+Two clusters,random_cut_2,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_2,corrected,drift,10,0.00028285154032845736,0.00020415673372583108
+Two clusters,random_cut_2,corrected,target,10,0.00028285154032845736,0.00020415673372583108
+Two clusters,random_cut_2,corrected,trajectory,10,0.009266734581327285,0.00530070744653246
+Two clusters,random_cut_2,corrected,normalized,10,0.006470547666106522,0.003125606638350049
+Two clusters,random_cut_2,corrected,drastic,10,0.0,0.0
+Two clusters,random_cut_2,corrected,hit,10,316.6,12.58040804849615
+Two clusters,random_cut_2,corrected,success,10,1.0,0.0
+Two clusters,random_cut_2,corrected,within,10,2.5940721493574274e-15,3.589942910952659e-16
+Two clusters,random_cut_2,corrected,prediction,10,0.006713617666793427,0.00342849188868037
+Two clusters,random_cut_2,corrected,error,10,0.0038070064224725677,0.003081710913475473
+Two clusters,random_cut_3,corrected,edges,10,3.0,0.0
+Two clusters,random_cut_3,corrected,fraction,10,0.14285714285714285,0.0
+Two clusters,random_cut_3,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_3,corrected,norm,10,2.682842712474619,0.608938812854246
+Two clusters,random_cut_3,corrected,gap,10,0.19421312269109822,0.13484871672645668
+Two clusters,random_cut_3,corrected,largest,10,5.924053469751623,0.6890976014456331
+Two clusters,random_cut_3,corrected,components,10,1.3,0.4830458915396479
+Two clusters,random_cut_3,corrected,rho,10,0.9708680315963351,0.020227307508968503
+Two clusters,random_cut_3,corrected,disconnected,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_3,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_3,corrected,final_d,10,0.299892710082603,0.4828731876197228
+Two clusters,random_cut_3,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_3,corrected,drift,10,0.00019457019404179958,0.00020597583672218994
+Two clusters,random_cut_3,corrected,target,10,0.3000459466810994,0.482767493234765
+Two clusters,random_cut_3,corrected,trajectory,10,0.30469208782054824,0.46823073686693284
+Two clusters,random_cut_3,corrected,normalized,10,0.24536006775966537,0.3823875248531699
+Two clusters,random_cut_3,corrected,drastic,10,0.3,0.4830458915396479
+Two clusters,random_cut_3,corrected,hit,7,324.7142857142857,22.388347309216357
+Two clusters,random_cut_3,corrected,success,10,0.7,0.4830458915396479
+Two clusters,random_cut_3,corrected,within,10,2.02267339990778e-15,1.276904566660283e-15
+Two clusters,random_cut_3,corrected,prediction,10,0.024224133302885524,0.02416749609581215
+Two clusters,random_cut_3,corrected,error,10,0.29617307387159525,0.46617614921841716
+Two clusters,random_cut_5,corrected,edges,10,5.0,0.0
+Two clusters,random_cut_5,corrected,fraction,10,0.23809523809523808,0.0
+Two clusters,random_cut_5,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_5,corrected,norm,10,3.557109116635478,0.46079515729618126
+Two clusters,random_cut_5,corrected,gap,10,0.18130848352239123,0.1259529723126287
+Two clusters,random_cut_5,corrected,largest,10,5.712831149475816,0.547430210894828
+Two clusters,random_cut_5,corrected,components,10,1.3,0.4830458915396479
+Two clusters,random_cut_5,corrected,rho,10,0.9728037274716413,0.018892945846894348
+Two clusters,random_cut_5,corrected,disconnected,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_5,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_5,corrected,final_d,10,0.2999175098379272,0.48291310064953247
+Two clusters,random_cut_5,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_5,corrected,drift,10,0.00020271500954940346,0.00010401206825564334
+Two clusters,random_cut_5,corrected,target,10,0.3000536453903655,0.48281918622286807
+Two clusters,random_cut_5,corrected,trajectory,10,0.3098565369711498,0.46475696269547834
+Two clusters,random_cut_5,corrected,normalized,10,0.24901197673544867,0.379955237288753
+Two clusters,random_cut_5,corrected,drastic,10,0.3,0.4830458915396479
+Two clusters,random_cut_5,corrected,hit,7,348.0,24.365275838099322
+Two clusters,random_cut_5,corrected,success,10,0.7,0.4830458915396479
+Two clusters,random_cut_5,corrected,within,10,2.2757562138627067e-15,1.359293409620151e-15
+Two clusters,random_cut_5,corrected,prediction,10,0.026853338986612636,0.0236133661174244
+Two clusters,random_cut_5,corrected,error,10,0.3005957156596984,0.46298166734193424
+Two clusters,random_cut_10,corrected,edges,10,10.0,0.0
+Two clusters,random_cut_10,corrected,fraction,10,0.47619047619047616,0.0
+Two clusters,random_cut_10,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_10,corrected,norm,10,4.7919717193197195,0.41678408896596036
+Two clusters,random_cut_10,corrected,gap,10,0.05836661966711572,0.09498749274363376
+Two clusters,random_cut_10,corrected,largest,10,5.011526000435997,0.3222846583726857
+Two clusters,random_cut_10,corrected,components,10,1.8,0.6324555320336759
+Two clusters,random_cut_10,corrected,rho,10,0.9912450070499326,0.014248123911545042
+Two clusters,random_cut_10,corrected,disconnected,10,0.7,0.48304589153964794
+Two clusters,random_cut_10,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_10,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_10,corrected,final_d,10,0.5643746387892697,0.4758035101696831
+Two clusters,random_cut_10,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_10,corrected,drift,10,0.00026487138752593676,8.507745731492436e-05
+Two clusters,random_cut_10,corrected,target,10,0.5644458684988335,0.4757097076709435
+Two clusters,random_cut_10,corrected,trajectory,10,0.5739293454055266,0.446012407143368
+Two clusters,random_cut_10,corrected,normalized,10,0.43661136278154566,0.3594250561237616
+Two clusters,random_cut_10,corrected,drastic,10,0.7,0.48304589153964794
+Two clusters,random_cut_10,corrected,hit,3,471.3333333333333,73.0091318489224
+Two clusters,random_cut_10,corrected,success,10,0.3,0.48304589153964794
+Two clusters,random_cut_10,corrected,within,10,9.705320744679523e-13,3.0000689831483248e-12
+Two clusters,random_cut_10,corrected,prediction,10,0.04334055815258382,0.024709902346338596
+Two clusters,random_cut_10,corrected,error,10,0.564186512902037,0.44393572771722856
+Two clusters,random_cut_15,corrected,edges,10,15.0,0.0
+Two clusters,random_cut_15,corrected,fraction,10,0.7142857142857143,0.0
+Two clusters,random_cut_15,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_15,corrected,norm,10,5.545137288068949,0.4411558137276147
+Two clusters,random_cut_15,corrected,gap,10,0.0,0.0
+Two clusters,random_cut_15,corrected,largest,10,3.9103549369862876,0.3907989442238027
+Two clusters,random_cut_15,corrected,components,10,4.0,0.0
+Two clusters,random_cut_15,corrected,rho,10,1.0,0.0
+Two clusters,random_cut_15,corrected,disconnected,10,1.0,0.0
+Two clusters,random_cut_15,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_15,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_15,corrected,final_d,10,0.9900099859124326,0.1916557855904445
+Two clusters,random_cut_15,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_15,corrected,drift,10,0.000264138109067566,0.00020381632425095034
+Two clusters,random_cut_15,corrected,target,10,0.9900100481993593,0.1916557387082493
+Two clusters,random_cut_15,corrected,trajectory,10,0.9777409275248212,0.18903968313533207
+Two clusters,random_cut_15,corrected,normalized,10,0.7146837440307335,0.16426903784925473
+Two clusters,random_cut_15,corrected,drastic,10,1.0,0.0
+Two clusters,random_cut_15,corrected,hit,0,,
+Two clusters,random_cut_15,corrected,success,10,0.0,0.0
+Two clusters,random_cut_15,corrected,within,10,2.3669744051219736e-15,8.57567090594545e-16
+Two clusters,random_cut_15,corrected,prediction,10,0.05814942349769801,0.022111510502466628
+Two clusters,random_cut_15,corrected,error,10,0.9684233539037231,0.18520054078533543
+Two clusters,random_cut_20,corrected,edges,10,20.0,0.0
+Two clusters,random_cut_20,corrected,fraction,10,0.9523809523809523,0.0
+Two clusters,random_cut_20,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_20,corrected,norm,10,6.546953232173024,0.16297207599323568
+Two clusters,random_cut_20,corrected,gap,10,0.0,0.0
+Two clusters,random_cut_20,corrected,largest,10,2.0,0.0
+Two clusters,random_cut_20,corrected,components,10,9.0,0.0
+Two clusters,random_cut_20,corrected,rho,10,1.0,0.0
+Two clusters,random_cut_20,corrected,disconnected,10,1.0,0.0
+Two clusters,random_cut_20,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_20,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_20,corrected,final_d,10,1.361620563686578,0.17785224397803587
+Two clusters,random_cut_20,corrected,max_d,10,1.3893250915941724,0.17459040995599828
+Two clusters,random_cut_20,corrected,drift,10,4.790243698960362e-05,5.6778817301297126e-05
+Two clusters,random_cut_20,corrected,target,10,1.361620565739514,0.17785224274559688
+Two clusters,random_cut_20,corrected,trajectory,10,1.3492689292893307,0.1794678781905763
+Two clusters,random_cut_20,corrected,normalized,10,0.9709209679741194,0.032007390495215865
+Two clusters,random_cut_20,corrected,drastic,10,1.0,0.0
+Two clusters,random_cut_20,corrected,hit,0,,
+Two clusters,random_cut_20,corrected,success,10,0.0,0.0
+Two clusters,random_cut_20,corrected,within,10,4.887527843969597e-16,2.637460673505586e-16
+Two clusters,random_cut_20,corrected,prediction,10,0.07744090921254851,0.0029460761869814383
+Two clusters,random_cut_20,corrected,error,10,1.338840989260538,0.18079650766701333
+Two clusters,random_cut_21,corrected,edges,10,21.0,0.0
+Two clusters,random_cut_21,corrected,fraction,10,1.0,0.0
+Two clusters,random_cut_21,corrected,nodes,10,0.0,0.0
+Two clusters,random_cut_21,corrected,norm,10,6.701562118716427,0.0
+Two clusters,random_cut_21,corrected,gap,10,0.0,0.0
+Two clusters,random_cut_21,corrected,largest,10,0.0,0.0
+Two clusters,random_cut_21,corrected,components,10,10.0,0.0
+Two clusters,random_cut_21,corrected,rho,10,1.0,0.0
+Two clusters,random_cut_21,corrected,disconnected,10,1.0,0.0
+Two clusters,random_cut_21,corrected,unstable,10,0.0,0.0
+Two clusters,random_cut_21,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_cut_21,corrected,final_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_21,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_21,corrected,drift,10,0.0,0.0
+Two clusters,random_cut_21,corrected,target,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_cut_21,corrected,trajectory,10,1.3772620403374811,0.17629764697306285
+Two clusters,random_cut_21,corrected,normalized,10,0.9910548051615594,0.0023796956771478714
+Two clusters,random_cut_21,corrected,drastic,10,1.0,0.0
+Two clusters,random_cut_21,corrected,hit,0,,
+Two clusters,random_cut_21,corrected,success,10,0.0,0.0
+Two clusters,random_cut_21,corrected,within,10,0.0,0.0
+Two clusters,random_cut_21,corrected,prediction,10,0.07856350187632978,0.0022702840833142943
+Two clusters,random_cut_21,corrected,error,10,1.367028062277157,0.17773406677026143
+Two clusters,random_add,corrected,edges,10,1.0,0.0
+Two clusters,random_add,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,random_add,corrected,nodes,10,0.0,0.0
+Two clusters,random_add,corrected,norm,10,2.0,0.0
+Two clusters,random_add,corrected,gap,10,0.59099055998349,0.047415794833538395
+Two clusters,random_add,corrected,largest,10,7.185640646055101,0.2396610435168646
+Two clusters,random_add,corrected,components,10,1.0,0.0
+Two clusters,random_add,corrected,rho,10,0.9113514160024764,0.007112369225030784
+Two clusters,random_add,corrected,disconnected,10,0.0,0.0
+Two clusters,random_add,corrected,unstable,10,0.0,0.0
+Two clusters,random_add,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,random_add,corrected,final_d,10,1.1066944728054448e-15,1.8192362384320864e-16
+Two clusters,random_add,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,random_add,corrected,drift,10,0.0004781312251653444,0.0002515236441108735
+Two clusters,random_add,corrected,target,10,0.0004781312251653444,0.0002515236441108735
+Two clusters,random_add,corrected,trajectory,10,0.04417295281854482,0.005330496045276308
+Two clusters,random_add,corrected,normalized,10,0.032474415064082426,0.006583261959015773
+Two clusters,random_add,corrected,drastic,10,0.0,0.0
+Two clusters,random_add,corrected,hit,10,149.4,12.571572870744712
+Two clusters,random_add,corrected,success,10,1.0,0.0
+Two clusters,random_add,corrected,within,10,1.1066944728054448e-15,1.8192362384320864e-16
+Two clusters,random_add,corrected,prediction,10,0.10021866111226782,0.017324078902923517
+Two clusters,random_add,corrected,error,10,0.059544576313056465,0.013065650962266953
+Two clusters,bridge_1,corrected,edges,10,0.0,0.0
+Two clusters,bridge_1,corrected,fraction,10,0.0,0.0
+Two clusters,bridge_1,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_1,corrected,norm,10,0.0,0.0
+Two clusters,bridge_1,corrected,gap,10,0.29843788128357573,0.0
+Two clusters,bridge_1,corrected,largest,10,6.701562118716427,0.0
+Two clusters,bridge_1,corrected,components,10,1.0,0.0
+Two clusters,bridge_1,corrected,rho,10,0.9552343178074635,1.1702778228589004e-16
+Two clusters,bridge_1,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_1,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_1,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_1,corrected,final_d,10,2.4492337230920996e-15,3.145995394319402e-16
+Two clusters,bridge_1,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_1,corrected,drift,10,0.000391293573825976,0.00023564928490073302
+Two clusters,bridge_1,corrected,target,10,0.000391293573825976,0.00023564928490073302
+Two clusters,bridge_1,corrected,trajectory,10,0.0,0.0
+Two clusters,bridge_1,corrected,normalized,10,0.0,0.0
+Two clusters,bridge_1,corrected,drastic,10,0.0,0.0
+Two clusters,bridge_1,corrected,hit,10,300.7,0.9486832980505138
+Two clusters,bridge_1,corrected,success,10,1.0,0.0
+Two clusters,bridge_1,corrected,within,10,2.4492337230920996e-15,3.145995394319402e-16
+Two clusters,bridge_1,corrected,prediction,10,0.0,0.0
+Two clusters,bridge_1,corrected,error,10,0.0,0.0
+Two clusters,bridge_0.9999,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.9999,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.9999,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.9999,corrected,norm,10,0.00019999999999975593,0.0
+Two clusters,bridge_0.9999,corrected,gap,10,0.29841596755504546,5.851389114294502e-17
+Two clusters,bridge_0.9999,corrected,largest,10,6.701384032444954,0.0
+Two clusters,bridge_0.9999,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.9999,corrected,rho,10,0.9552376048667431,0.0
+Two clusters,bridge_0.9999,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.9999,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.9999,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.9999,corrected,final_d,10,2.507844962823068e-15,2.361373573011552e-16
+Two clusters,bridge_0.9999,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.9999,corrected,drift,10,0.0003912887439595253,0.00023564122330014685
+Two clusters,bridge_0.9999,corrected,target,10,0.0003912887439595253,0.00023564122330014682
+Two clusters,bridge_0.9999,corrected,trajectory,10,5.705487899888239e-06,4.2959540895119896e-08
+Two clusters,bridge_0.9999,corrected,normalized,10,4.163536911107337e-06,5.089103758738159e-07
+Two clusters,bridge_0.9999,corrected,drastic,10,0.0,0.0
+Two clusters,bridge_0.9999,corrected,hit,10,300.7,0.9486832980505138
+Two clusters,bridge_0.9999,corrected,success,10,1.0,0.0
+Two clusters,bridge_0.9999,corrected,within,10,2.507844962823068e-15,2.361373573011552e-16
+Two clusters,bridge_0.9999,corrected,prediction,10,5.705032135341386e-06,4.29615997727403e-08
+Two clusters,bridge_0.9999,corrected,error,10,4.962407185086403e-10,8.982186921055588e-13
+Two clusters,bridge_0.999,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.999,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.999,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.999,corrected,norm,10,0.0019999999999998903,0.0
+Two clusters,bridge_0.999,corrected,gap,10,0.2982186891322933,0.0
+Two clusters,bridge_0.999,corrected,largest,10,6.699781310867708,9.362222582871203e-16
+Two clusters,bridge_0.999,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.999,corrected,rho,10,0.9552671966301561,1.1702778228589004e-16
+Two clusters,bridge_0.999,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.999,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.999,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.999,corrected,final_d,10,2.5477076659741598e-15,2.4931013797734257e-16
+Two clusters,bridge_0.999,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.999,corrected,drift,10,0.0003912453322218815,0.00023556878080124274
+Two clusters,bridge_0.999,corrected,target,10,0.0003912453322218815,0.00023556878080124274
+Two clusters,bridge_0.999,corrected,trajectory,10,5.709593198219039e-05,4.2941010809548994e-07
+Two clusters,bridge_0.999,corrected,normalized,10,4.166535069020498e-05,5.092944842052035e-06
+Two clusters,bridge_0.999,corrected,drastic,10,0.0,0.0
+Two clusters,bridge_0.999,corrected,hit,10,300.9,0.8755950357709131
+Two clusters,bridge_0.999,corrected,success,10,1.0,0.0
+Two clusters,bridge_0.999,corrected,within,10,2.5477076659741598e-15,2.4931013797734257e-16
+Two clusters,bridge_0.999,corrected,prediction,10,5.705032135348014e-05,4.296159977286261e-07
+Two clusters,bridge_0.999,corrected,error,10,4.9662743005693696e-08,8.981825241256705e-11
+Two clusters,bridge_0.99,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.99,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.99,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.99,corrected,norm,10,0.019999999999999792,0.0
+Two clusters,bridge_0.99,corrected,gap,10,0.29624045989683234,0.0
+Two clusters,bridge_0.99,corrected,largest,10,6.6837595401031695,9.362222582871203e-16
+Two clusters,bridge_0.99,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.99,corrected,rho,10,0.9555639310154753,2.340555645717801e-16
+Two clusters,bridge_0.99,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.99,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.99,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.99,corrected,final_d,10,2.531241874522618e-15,2.249168651666659e-16
+Two clusters,bridge_0.99,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.99,corrected,drift,10,0.00039081685579646537,0.0002348553709208607
+Two clusters,bridge_0.99,corrected,target,10,0.00039081685579646537,0.0002348553709208607
+Two clusters,bridge_0.99,corrected,trajectory,10,0.0005750987405765123,4.275568808848751e-06
+Two clusters,bridge_0.99,corrected,normalized,10,0.00041967657773541985,5.131670181633838e-05
+Two clusters,bridge_0.99,corrected,drastic,10,0.0,0.0
+Two clusters,bridge_0.99,corrected,hit,10,303.0,0.9428090415820634
+Two clusters,bridge_0.99,corrected,success,10,1.0,0.0
+Two clusters,bridge_0.99,corrected,within,10,2.531241874522618e-15,2.249168651666659e-16
+Two clusters,bridge_0.99,corrected,prediction,10,0.0005705032135348289,4.296159977279959e-06
+Two clusters,bridge_0.99,corrected,error,10,5.0052801546385595e-06,8.978258989946241e-09
+Two clusters,bridge_0.5,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.5,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.5,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.5,corrected,norm,10,1.0,0.0
+Two clusters,bridge_0.5,corrected,gap,10,0.17157287525381185,2.925694557147251e-17
+Two clusters,bridge_0.5,corrected,largest,10,5.82842712474619,0.0
+Two clusters,bridge_0.5,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.5,corrected,rho,10,0.9742640687119282,1.1702778228589004e-16
+Two clusters,bridge_0.5,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.5,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.5,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.5,corrected,final_d,10,4.405448970089758e-12,1.1076617290202637e-13
+Two clusters,bridge_0.5,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.5,corrected,drift,10,0.00038169471105788913,0.00021965510025453644
+Two clusters,bridge_0.5,corrected,target,10,0.0003816947110578892,0.00021965510025453639
+Two clusters,bridge_0.5,corrected,trajectory,10,0.04827570683155899,0.00015941036038495375
+Two clusters,bridge_0.5,corrected,normalized,10,0.035238536641315384,0.004381437467649807
+Two clusters,bridge_0.5,corrected,drastic,10,0.0,0.0
+Two clusters,bridge_0.5,corrected,hit,10,528.7,0.9486832980505139
+Two clusters,bridge_0.5,corrected,success,10,1.0,0.0
+Two clusters,bridge_0.5,corrected,within,10,4.405448970089758e-12,1.1076617290202637e-13
+Two clusters,bridge_0.5,corrected,prediction,10,0.028525160676741733,0.00021480799886400067
+Two clusters,bridge_0.5,corrected,error,10,0.021942381479635828,2.209591910294818e-05
+Two clusters,bridge_0.2,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.2,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.2,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.2,corrected,norm,10,1.5999999999999999,0.0
+Two clusters,bridge_0.2,corrected,gap,10,0.07511905031866092,0.0
+Two clusters,bridge_0.2,corrected,largest,10,5.324880949681338,0.0
+Two clusters,bridge_0.2,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.2,corrected,rho,10,0.9887321424522006,2.340555645717801e-16
+Two clusters,bridge_0.2,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.2,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.2,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.2,corrected,final_d,10,1.1613292199786759e-05,1.2439613645189966e-07
+Two clusters,bridge_0.2,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.2,corrected,drift,10,0.00038752396648806365,0.0002281016000952835
+Two clusters,bridge_0.2,corrected,target,10,0.0003878317995148977,0.00022784865430022325
+Two clusters,bridge_0.2,corrected,trajectory,10,0.14221600214501942,0.00017689619813246446
+Two clusters,bridge_0.2,corrected,normalized,10,0.10382372061289405,0.013019489859402942
+Two clusters,bridge_0.2,corrected,drastic,10,0.6,0.5163977794943223
+Two clusters,bridge_0.2,corrected,hit,0,,
+Two clusters,bridge_0.2,corrected,success,10,0.0,0.0
+Two clusters,bridge_0.2,corrected,within,10,1.1613292199786759e-05,1.2439613645189966e-07
+Two clusters,bridge_0.2,corrected,prediction,10,0.04564025708278676,0.0003436927981824021
+Two clusters,bridge_0.2,corrected,error,10,0.1082948595099211,5.638776841873506e-05
+Two clusters,bridge_0.1,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.1,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.1,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.1,corrected,norm,10,1.8000000000000003,0.0
+Two clusters,bridge_0.1,corrected,gap,10,0.03875030502685941,7.314236392868128e-18
+Two clusters,bridge_0.1,corrected,largest,10,5.1612496949731375,0.0
+Two clusters,bridge_0.1,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.1,corrected,rho,10,0.9941874542459711,0.0
+Two clusters,bridge_0.1,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.1,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.1,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.1,corrected,final_d,10,0.0028926791064898634,1.5828533739175827e-05
+Two clusters,bridge_0.1,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.1,corrected,drift,10,0.0003904620165225281,0.00023353698222269
+Two clusters,bridge_0.1,corrected,target,10,0.0029271765287920393,3.3360436485140775e-05
+Two clusters,bridge_0.1,corrected,trajectory,10,0.24109603207376792,0.0001578874088592868
+Two clusters,bridge_0.1,corrected,normalized,10,0.17601759725835925,0.022130078707876515
+Two clusters,bridge_0.1,corrected,drastic,10,1.0,0.0
+Two clusters,bridge_0.1,corrected,hit,0,,
+Two clusters,bridge_0.1,corrected,success,10,0.0,0.0
+Two clusters,bridge_0.1,corrected,within,10,0.0028926791064898634,1.5828533739175827e-05
+Two clusters,bridge_0.1,corrected,prediction,10,0.05134528921813512,0.00038665439795520135
+Two clusters,bridge_0.1,corrected,error,10,0.21112236461645734,8.090526851397914e-05
+Two clusters,bridge_0.05,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.05,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.05,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.05,corrected,norm,10,1.8999999999999997,2.340555645717801e-16
+Two clusters,bridge_0.05,corrected,gap,10,0.01968381422400044,3.657118196434064e-18
+Two clusters,bridge_0.05,corrected,largest,10,5.080316185775997,9.362222582871203e-16
+Two clusters,bridge_0.05,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.05,corrected,rho,10,0.9970474278664,1.1702778228589004e-16
+Two clusters,bridge_0.05,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.05,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.05,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.05,corrected,final_d,10,0.0515543374628888,0.00014298279372422954
+Two clusters,bridge_0.05,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.05,corrected,drift,10,0.0003847794190223194,0.00023629623279655066
+Two clusters,bridge_0.05,corrected,target,10,0.05155626162032924,0.00014261901435689891
+Two clusters,bridge_0.05,corrected,trajectory,10,0.37216877223369504,0.0001589611894519533
+Two clusters,bridge_0.05,corrected,normalized,10,0.27171548637044346,0.034203826567274054
+Two clusters,bridge_0.05,corrected,drastic,10,1.0,0.0
+Two clusters,bridge_0.05,corrected,hit,0,,
+Two clusters,bridge_0.05,corrected,success,10,0.0,0.0
+Two clusters,bridge_0.05,corrected,within,10,0.0515543374628888,0.00014298279372422954
+Two clusters,bridge_0.05,corrected,prediction,10,0.05419780528580929,0.0004081351978415999
+Two clusters,bridge_0.05,corrected,error,10,0.34839081882801165,0.00012025933914409078
+Two clusters,bridge_0.01,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.01,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.01,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.01,corrected,norm,10,1.98,2.340555645717801e-16
+Two clusters,bridge_0.01,corrected,gap,10,0.003987230678981387,0.0
+Two clusters,bridge_0.01,corrected,largest,10,5.016012769321017,0.0
+Two clusters,bridge_0.01,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.01,corrected,rho,10,0.9994019153981528,0.0
+Two clusters,bridge_0.01,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.01,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.01,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.01,corrected,final_d,10,0.5487777094974111,0.000350501750715278
+Two clusters,bridge_0.01,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.01,corrected,drift,10,0.0003112838908949034,0.00025618265181799523
+Two clusters,bridge_0.01,corrected,target,10,0.5487778516006971,0.000350498588402355
+Two clusters,bridge_0.01,corrected,trajectory,10,0.7419377388981262,0.00035194670637706546
+Two clusters,bridge_0.01,corrected,normalized,10,0.5416796876279281,0.06819511317750634
+Two clusters,bridge_0.01,corrected,drastic,10,1.0,0.0
+Two clusters,bridge_0.01,corrected,hit,0,,
+Two clusters,bridge_0.01,corrected,success,10,0.0,0.0
+Two clusters,bridge_0.01,corrected,within,10,0.5487777094974111,0.000350501750715278
+Two clusters,bridge_0.01,corrected,prediction,10,0.05647981813994862,0.00042531983775071885
+Two clusters,bridge_0.01,corrected,error,10,0.7278471046448092,0.0003298059858022986
+Two clusters,bridge_0.001,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0.001,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0.001,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0.001,corrected,norm,10,1.9980000000000004,2.340555645717801e-16
+Two clusters,bridge_0.001,corrected,gap,10,0.00039987203071590064,0.0
+Two clusters,bridge_0.001,corrected,largest,10,5.001600127969285,9.362222582871203e-16
+Two clusters,bridge_0.001,corrected,components,10,1.0,0.0
+Two clusters,bridge_0.001,corrected,rho,10,0.9999400191953927,0.0
+Two clusters,bridge_0.001,corrected,disconnected,10,0.0,0.0
+Two clusters,bridge_0.001,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0.001,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0.001,corrected,final_d,10,0.9414472081358524,0.00031725743022411847
+Two clusters,bridge_0.001,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0.001,corrected,drift,10,0.0002752850741108637,0.0002766752893922668
+Two clusters,bridge_0.001,corrected,target,10,0.9414472849539237,0.00031732018880197937
+Two clusters,bridge_0.001,corrected,trajectory,10,0.9537984301515909,0.0005829579363932139
+Two clusters,bridge_0.001,corrected,normalized,10,0.6963510222914524,0.08762508939887324
+Two clusters,bridge_0.001,corrected,drastic,10,1.0,0.0
+Two clusters,bridge_0.001,corrected,hit,0,,
+Two clusters,bridge_0.001,corrected,success,10,0.0,0.0
+Two clusters,bridge_0.001,corrected,within,10,0.9414472081358524,0.00031725743022411847
+Two clusters,bridge_0.001,corrected,prediction,10,0.05699327103212998,0.00042918638173027447
+Two clusters,bridge_0.001,corrected,error,10,0.9423960417079824,0.0005642129232237916
+Two clusters,bridge_0,corrected,edges,10,1.0,0.0
+Two clusters,bridge_0,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,bridge_0,corrected,nodes,10,0.0,0.0
+Two clusters,bridge_0,corrected,norm,10,2.0,0.0
+Two clusters,bridge_0,corrected,gap,10,0.0,0.0
+Two clusters,bridge_0,corrected,largest,10,5.000000000000001,0.0
+Two clusters,bridge_0,corrected,components,10,2.0,0.0
+Two clusters,bridge_0,corrected,rho,10,1.0,0.0
+Two clusters,bridge_0,corrected,disconnected,10,1.0,0.0
+Two clusters,bridge_0,corrected,unstable,10,0.0,0.0
+Two clusters,bridge_0,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,bridge_0,corrected,final_d,10,0.9998062186263501,0.0003346004973876462
+Two clusters,bridge_0,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,bridge_0,corrected,drift,10,0.00027227348421212657,0.00028014430123938854
+Two clusters,bridge_0,corrected,target,10,0.9998062910026688,0.00033466857280928713
+Two clusters,bridge_0,corrected,trajectory,10,0.9836058134485889,0.0006219509239972549
+Two clusters,bridge_0,corrected,normalized,10,0.7181119948960938,0.09035680335435516
+Two clusters,bridge_0,corrected,drastic,10,1.0,0.0
+Two clusters,bridge_0,corrected,hit,0,,
+Two clusters,bridge_0,corrected,success,10,0.0,0.0
+Two clusters,bridge_0,corrected,within,10,1.8745499462247598e-16,4.205764417823686e-17
+Two clusters,bridge_0,corrected,prediction,10,0.057050321353483466,0.00042961599772800134
+Two clusters,bridge_0,corrected,error,10,0.9724995471531257,0.0006037547526278283
+Two clusters,redundant,corrected,edges,10,1.0,0.0
+Two clusters,redundant,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,redundant,corrected,nodes,10,0.0,0.0
+Two clusters,redundant,corrected,norm,10,2.0,0.0
+Two clusters,redundant,corrected,gap,10,0.298437881283575,5.851389114294502e-17
+Two clusters,redundant,corrected,largest,10,6.7015621187164225,0.0
+Two clusters,redundant,corrected,components,10,1.0,0.0
+Two clusters,redundant,corrected,rho,10,0.9552343178074636,1.1702778228589004e-16
+Two clusters,redundant,corrected,disconnected,10,0.0,0.0
+Two clusters,redundant,corrected,unstable,10,0.0,0.0
+Two clusters,redundant,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,redundant,corrected,final_d,10,2.476647305968522e-15,3.263361547886336e-16
+Two clusters,redundant,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,redundant,corrected,drift,10,0.0003699318253550041,0.0002311797287291521
+Two clusters,redundant,corrected,target,10,0.0003699318253550041,0.00023117972872915214
+Two clusters,redundant,corrected,trajectory,10,0.0026738602739856854,0.00283982115144878
+Two clusters,redundant,corrected,normalized,10,0.0018596137750704115,0.0017882963618625894
+Two clusters,redundant,corrected,drastic,10,0.0,0.0
+Two clusters,redundant,corrected,hit,10,300.7,0.9486832980505138
+Two clusters,redundant,corrected,success,10,1.0,0.0
+Two clusters,redundant,corrected,within,10,2.476647305968522e-15,3.263361547886336e-16
+Two clusters,redundant,corrected,prediction,10,0.002137756978555651,0.0022706486796370317
+Two clusters,redundant,corrected,error,10,0.0009857443161116466,0.001047106814931654
+Two clusters,second_bridge,corrected,edges,10,1.0,0.0
+Two clusters,second_bridge,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,second_bridge,corrected,nodes,10,0.0,0.0
+Two clusters,second_bridge,corrected,norm,10,2.0,0.0
+Two clusters,second_bridge,corrected,gap,10,0.6277186767309846,1.1702778228589004e-16
+Two clusters,second_bridge,corrected,largest,10,6.999999999999998,0.0
+Two clusters,second_bridge,corrected,components,10,1.0,0.0
+Two clusters,second_bridge,corrected,rho,10,0.9058421984903523,0.0
+Two clusters,second_bridge,corrected,disconnected,10,0.0,0.0
+Two clusters,second_bridge,corrected,unstable,10,0.0,0.0
+Two clusters,second_bridge,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,second_bridge,corrected,final_d,10,1.1607580465251282e-15,2.1430330189979074e-16
+Two clusters,second_bridge,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,second_bridge,corrected,drift,10,0.00041821584319840573,0.00023076114988966376
+Two clusters,second_bridge,corrected,target,10,0.00041821584319840573,0.00023076114988966376
+Two clusters,second_bridge,corrected,trajectory,10,0.046641478941335454,0.0032264141181114663
+Two clusters,second_bridge,corrected,normalized,10,0.03409182393320294,0.005015880789580607
+Two clusters,second_bridge,corrected,drastic,10,0.0,0.0
+Two clusters,second_bridge,corrected,hit,10,139.5,0.5270462766947299
+Two clusters,second_bridge,corrected,success,10,1.0,0.0
+Two clusters,second_bridge,corrected,within,10,1.1607580465251282e-15,2.1430330189979074e-16
+Two clusters,second_bridge,corrected,prediction,10,0.11066802237947801,0.007327261897364499
+Two clusters,second_bridge,corrected,error,10,0.06803202810981114,0.004458960571721122
+Two clusters,random_node,corrected,edges,10,4.1,0.31622776601683794
+Two clusters,random_node,corrected,fraction,10,0.19523809523809524,0.015058465048420854
+Two clusters,random_node,corrected,nodes,10,1.0,0.0
+Two clusters,random_node,corrected,norm,0,,
+Two clusters,random_node,corrected,gap,10,0.2944586690991469,0.10346223012612726
+Two clusters,random_node,corrected,largest,10,6.188796049502739,0.4177003544265475
+Two clusters,random_node,corrected,components,10,1.1,0.31622776601683794
+Two clusters,random_node,corrected,rho,10,0.9558311996351281,0.015519334518919098
+Two clusters,random_node,corrected,disconnected,10,0.1,0.31622776601683794
+Two clusters,random_node,corrected,unstable,10,0.0,0.0
+Two clusters,random_node,corrected,initial_mean,10,-0.13045246301981067,0.15142901018741733
+Two clusters,random_node,corrected,final_d,10,0.09377805001369481,0.2965522325724522
+Two clusters,random_node,corrected,max_d,10,1.3158551978607662,0.2731407835386018
+Two clusters,random_node,corrected,drift,10,0.00037201349039694026,0.00021482791511710038
+Two clusters,random_node,corrected,target,10,0.09412752381284534,0.2964295228859174
+Two clusters,random_node,corrected,trajectory,10,0.2399709989879404,0.26779718329233065
+Two clusters,random_node,corrected,normalized,10,0.19647014483313355,0.20564007069939802
+Two clusters,random_node,corrected,drastic,10,0.6,0.5163977794943222
+Two clusters,random_node,corrected,hit,9,271.8888888888889,3.3333333333333335
+Two clusters,random_node,corrected,success,10,0.9,0.31622776601683794
+Two clusters,random_node,corrected,within,10,2.257213680182017e-15,8.04922745944561e-16
+Two clusters,random_node,corrected,prediction,0,,
+Two clusters,random_node,corrected,error,0,,
+Two clusters,articulation,corrected,edges,10,5.0,0.0
+Two clusters,articulation,corrected,fraction,10,0.23809523809523808,0.0
+Two clusters,articulation,corrected,nodes,10,1.0,0.0
+Two clusters,articulation,corrected,norm,0,,
+Two clusters,articulation,corrected,gap,10,0.0,0.0
+Two clusters,articulation,corrected,largest,10,5.000000000000001,0.0
+Two clusters,articulation,corrected,components,10,2.0,0.0
+Two clusters,articulation,corrected,rho,10,1.0,0.0
+Two clusters,articulation,corrected,disconnected,10,1.0,0.0
+Two clusters,articulation,corrected,unstable,10,0.0,0.0
+Two clusters,articulation,corrected,initial_mean,10,0.1297533725472797,0.1250336116044307
+Two clusters,articulation,corrected,final_d,10,0.9728333635279107,0.13987233244324992
+Two clusters,articulation,corrected,max_d,10,1.355849034096407,0.17571675886294744
+Two clusters,articulation,corrected,drift,10,0.0002783932482088783,0.0002863948248566584
+Two clusters,articulation,corrected,target,10,0.9728334399205648,0.13987234311943592
+Two clusters,articulation,corrected,trajectory,10,0.9754985877125165,0.11098319505696222
+Two clusters,articulation,corrected,normalized,10,0.7269932112459767,0.10252504711577706
+Two clusters,articulation,corrected,drastic,10,1.0,0.0
+Two clusters,articulation,corrected,hit,0,,
+Two clusters,articulation,corrected,success,10,0.0,0.0
+Two clusters,articulation,corrected,within,10,2.0913138381311992e-16,5.51049705620984e-17
+Two clusters,articulation,corrected,prediction,0,,
+Two clusters,articulation,corrected,error,0,,
+Two clusters,new_leaf,corrected,edges,10,1.0,0.0
+Two clusters,new_leaf,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,new_leaf,corrected,nodes,10,1.0,0.0
+Two clusters,new_leaf,corrected,norm,0,,
+Two clusters,new_leaf,corrected,gap,10,0.2634832541641855,0.0053857764169286376
+Two clusters,new_leaf,corrected,largest,10,6.800655746659189,0.19743955303235372
+Two clusters,new_leaf,corrected,components,10,1.0,0.0
+Two clusters,new_leaf,corrected,rho,10,0.9604775118753721,0.0008078664625392903
+Two clusters,new_leaf,corrected,disconnected,10,0.0,0.0
+Two clusters,new_leaf,corrected,unstable,10,0.0,0.0
+Two clusters,new_leaf,corrected,initial_mean,10,0.1818181818181818,5.314788097156787e-17
+Two clusters,new_leaf,corrected,final_d,10,2.7347649662269542e-15,3.490825703131878e-16
+Two clusters,new_leaf,corrected,max_d,10,1.445439234737615,0.15265378477428393
+Two clusters,new_leaf,corrected,drift,10,0.0003900725870982696,0.00024893546491208364
+Two clusters,new_leaf,corrected,target,10,0.0003900725870982661,0.000248935464912081
+Two clusters,new_leaf,corrected,trajectory,10,0.1816347706549567,0.002167742469563935
+Two clusters,new_leaf,corrected,normalized,10,0.13253011987865154,0.015975872845523667
+Two clusters,new_leaf,corrected,drastic,10,1.0,0.0
+Two clusters,new_leaf,corrected,hit,10,337.8,10.911767348448492
+Two clusters,new_leaf,corrected,success,10,1.0,0.0
+Two clusters,new_leaf,corrected,within,10,2.7347649662269542e-15,3.490825703131878e-16
+Two clusters,new_leaf,corrected,prediction,0,,
+Two clusters,new_leaf,corrected,error,0,,
+Two clusters,new_connector,corrected,edges,10,2.0,0.0
+Two clusters,new_connector,corrected,fraction,10,0.09523809523809523,0.0
+Two clusters,new_connector,corrected,nodes,10,1.0,0.0
+Two clusters,new_connector,corrected,norm,0,,
+Two clusters,new_connector,corrected,gap,10,0.48859533577324027,5.851389114294502e-17
+Two clusters,new_connector,corrected,largest,10,6.752517821929816,0.0
+Two clusters,new_connector,corrected,components,10,1.0,0.0
+Two clusters,new_connector,corrected,rho,10,0.9267106996340141,1.1702778228589004e-16
+Two clusters,new_connector,corrected,disconnected,10,0.0,0.0
+Two clusters,new_connector,corrected,unstable,10,0.0,0.0
+Two clusters,new_connector,corrected,initial_mean,10,0.1818181818181818,5.314788097156787e-17
+Two clusters,new_connector,corrected,final_d,10,1.5027574176355518e-15,1.7178600765342704e-16
+Two clusters,new_connector,corrected,max_d,10,1.445439234737615,0.15265378477428393
+Two clusters,new_connector,corrected,drift,10,0.00029064059893679496,0.000189392773009763
+Two clusters,new_connector,corrected,target,10,0.0002906405989368005,0.0001893927730097606
+Two clusters,new_connector,corrected,trajectory,10,0.18433786683156078,0.0004111516247776476
+Two clusters,new_connector,corrected,normalized,10,0.13459098368005476,0.017001104219457837
+Two clusters,new_connector,corrected,drastic,10,1.0,0.0
+Two clusters,new_connector,corrected,hit,10,180.4,0.699205898780101
+Two clusters,new_connector,corrected,success,10,1.0,0.0
+Two clusters,new_connector,corrected,within,10,1.5027574176355518e-15,1.7178600765342704e-16
+Two clusters,new_connector,corrected,prediction,0,,
+Two clusters,new_connector,corrected,error,0,,
+Two clusters,mid_cut,corrected,edges,10,1.0,0.0
+Two clusters,mid_cut,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,mid_cut,corrected,nodes,10,0.0,0.0
+Two clusters,mid_cut,corrected,norm,10,2.0,0.0
+Two clusters,mid_cut,corrected,gap,10,0.0,0.0
+Two clusters,mid_cut,corrected,largest,10,5.000000000000001,0.0
+Two clusters,mid_cut,corrected,components,10,2.0,0.0
+Two clusters,mid_cut,corrected,rho,10,1.0,0.0
+Two clusters,mid_cut,corrected,disconnected,10,1.0,0.0
+Two clusters,mid_cut,corrected,unstable,10,0.0,0.0
+Two clusters,mid_cut,corrected,initial_mean,10,-3.5527136788005004e-17,5.2021449047162526e-17
+Two clusters,mid_cut,corrected,final_d,10,0.3057937804489645,0.013870915534581028
+Two clusters,mid_cut,corrected,max_d,10,1.3893250835128115,0.17459042344348885
+Two clusters,mid_cut,corrected,drift,10,0.0003485779922912435,0.0002485050549288647
+Two clusters,mid_cut,corrected,target,10,0.30579407391928165,0.013870819530860971
+Two clusters,mid_cut,corrected,trajectory,10,0.29679993868903753,0.01346295308273116
+Two clusters,mid_cut,corrected,normalized,10,0.2171955430033398,0.032241231687207945
+Two clusters,mid_cut,corrected,drastic,10,1.0,0.0
+Two clusters,mid_cut,corrected,hit,0,,
+Two clusters,mid_cut,corrected,success,10,0.0,0.0
+Two clusters,mid_cut,corrected,within,10,1.4047721611168192e-16,2.960595362239377e-17
+Two clusters,mid_cut,corrected,prediction,10,0.01735795104430636,0.000787363385720189
+Two clusters,mid_cut,corrected,error,10,0.29336258725456277,0.013307033754003415
+Two clusters,interior,corrected,edges,10,4.0,0.0
+Two clusters,interior,corrected,fraction,10,0.19047619047619047,0.0
+Two clusters,interior,corrected,nodes,10,1.0,0.0
+Two clusters,interior,corrected,norm,0,,
+Two clusters,interior,corrected,gap,10,0.32717629899905243,0.0
+Two clusters,interior,corrected,largest,10,6.3208844994474855,0.0
+Two clusters,interior,corrected,components,10,1.0,0.0
+Two clusters,interior,corrected,rho,10,0.950923555150142,1.1702778228589004e-16
+Two clusters,interior,corrected,disconnected,10,0.0,0.0
+Two clusters,interior,corrected,unstable,10,0.0,0.0
+Two clusters,interior,corrected,initial_mean,10,0.18285253164750415,0.10481023393487718
+Two clusters,interior,corrected,final_d,10,2.488184268932037e-15,3.1360604195345745e-16
+Two clusters,interior,corrected,max_d,10,1.313480567172133,0.13632888316817193
+Two clusters,interior,corrected,drift,10,0.00037859866182674283,0.00028662123873710445
+Two clusters,interior,corrected,target,10,0.00037859866182673747,0.00028662123873710005
+Two clusters,interior,corrected,trajectory,10,0.18167391741040212,0.10495642063604435
+Two clusters,interior,corrected,normalized,10,0.13985168266980946,0.08660165986236527
+Two clusters,interior,corrected,drastic,10,0.6,0.5163977794943222
+Two clusters,interior,corrected,hit,10,271.2,3.794733192202055
+Two clusters,interior,corrected,success,10,1.0,0.0
+Two clusters,interior,corrected,within,10,2.488184268932037e-15,3.1360604195345745e-16
+Two clusters,interior,corrected,prediction,0,,
+Two clusters,interior,corrected,error,0,,
+Star,control,classical,edges,10,0.0,0.0
+Star,control,classical,fraction,10,0.0,0.0
+Star,control,classical,nodes,10,0.0,0.0
+Star,control,classical,norm,10,0.0,0.0
+Star,control,classical,gap,10,0.9999999999999986,0.0
+Star,control,classical,largest,10,10.0,0.0
+Star,control,classical,components,10,1.0,0.0
+Star,control,classical,rho,10,0.8500000000000002,0.0
+Star,control,classical,disconnected,10,0.0,0.0
+Star,control,classical,unstable,10,0.0,0.0
+Star,control,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,control,classical,final_d,10,8.092208140999502e-17,7.917695547055032e-17
+Star,control,classical,max_d,10,0.9991925972555057,0.21805118164652418
+Star,control,classical,drift,10,5.932754287840681e-17,5.699592603571034e-17
+Star,control,classical,target,10,1.0952093054426739e-16,7.6176390177041e-17
+Star,control,classical,trajectory,10,0.0,0.0
+Star,control,classical,normalized,10,0.0,0.0
+Star,control,classical,drastic,10,0.0,0.0
+Star,control,classical,hit,10,85.3,1.4181364924121764
+Star,control,classical,success,10,1.0,0.0
+Star,control,classical,within,10,8.092208140999502e-17,7.917695547055032e-17
+Star,control,classical,prediction,10,0.0,0.0
+Star,control,classical,error,10,0.0,0.0
+Star,random_cut_1,classical,edges,10,1.0,0.0
+Star,random_cut_1,classical,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,random_cut_1,classical,nodes,10,0.0,0.0
+Star,random_cut_1,classical,norm,10,2.0,0.0
+Star,random_cut_1,classical,gap,10,0.0,0.0
+Star,random_cut_1,classical,largest,10,9.0,0.0
+Star,random_cut_1,classical,components,10,2.0,0.0
+Star,random_cut_1,classical,rho,10,1.0,0.0
+Star,random_cut_1,classical,disconnected,10,1.0,0.0
+Star,random_cut_1,classical,unstable,10,0.0,0.0
+Star,random_cut_1,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_1,classical,final_d,10,0.26115605228411976,0.20364766474305968
+Star,random_cut_1,classical,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_1,classical,drift,10,6.869504964868156e-17,7.003739409948281e-17
+Star,random_cut_1,classical,target,10,0.26115605228411976,0.20364766474305968
+Star,random_cut_1,classical,trajectory,10,0.25992574080662195,0.20267130266192449
+Star,random_cut_1,classical,normalized,10,0.27108706416195866,0.22462218872945994
+Star,random_cut_1,classical,drastic,10,0.7,0.48304589153964794
+Star,random_cut_1,classical,hit,0,,
+Star,random_cut_1,classical,success,10,0.0,0.0
+Star,random_cut_1,classical,within,10,1.0584839918158807e-16,9.493617031855806e-17
+Star,random_cut_1,classical,prediction,10,0.25992574080662206,0.20267130266192418
+Star,random_cut_1,classical,error,10,4.3434354620617323e-16,7.166954031673873e-16
+Star,random_cut_2,classical,edges,10,2.0,0.0
+Star,random_cut_2,classical,fraction,10,0.22222222222222224,2.925694557147251e-17
+Star,random_cut_2,classical,nodes,10,0.0,0.0
+Star,random_cut_2,classical,norm,10,2.9999999999999996,0.0
+Star,random_cut_2,classical,gap,10,0.0,0.0
+Star,random_cut_2,classical,largest,10,8.0,0.0
+Star,random_cut_2,classical,components,10,3.0,0.0
+Star,random_cut_2,classical,rho,10,1.0,0.0
+Star,random_cut_2,classical,disconnected,10,1.0,0.0
+Star,random_cut_2,classical,unstable,10,0.0,0.0
+Star,random_cut_2,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_2,classical,final_d,10,0.5010834856812442,0.254421797556159
+Star,random_cut_2,classical,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_2,classical,drift,10,1.125835535908948e-16,1.4371229828169327e-16
+Star,random_cut_2,classical,target,10,0.5010834856812442,0.254421797556159
+Star,random_cut_2,classical,trajectory,10,0.49872618864718515,0.2532115252671213
+Star,random_cut_2,classical,normalized,10,0.5101088743581578,0.248975420994298
+Star,random_cut_2,classical,drastic,10,1.0,0.0
+Star,random_cut_2,classical,hit,0,,
+Star,random_cut_2,classical,success,10,0.0,0.0
+Star,random_cut_2,classical,within,10,1.1004854237894675e-16,9.556099035282637e-17
+Star,random_cut_2,classical,prediction,10,0.498726188647185,0.2532115252671212
+Star,random_cut_2,classical,error,10,5.42237183812669e-16,6.960774346050335e-16
+Star,random_cut_3,classical,edges,10,3.0,0.0
+Star,random_cut_3,classical,fraction,10,0.33333333333333337,5.851389114294502e-17
+Star,random_cut_3,classical,nodes,10,0.0,0.0
+Star,random_cut_3,classical,norm,10,4.0,3.3100455376630307e-16
+Star,random_cut_3,classical,gap,10,0.0,0.0
+Star,random_cut_3,classical,largest,10,7.0,5.921189464667501e-16
+Star,random_cut_3,classical,components,10,4.0,0.0
+Star,random_cut_3,classical,rho,10,1.0,0.0
+Star,random_cut_3,classical,disconnected,10,1.0,0.0
+Star,random_cut_3,classical,unstable,10,0.0,0.0
+Star,random_cut_3,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_3,classical,final_d,10,0.616557752008753,0.21284852448068525
+Star,random_cut_3,classical,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_3,classical,drift,10,7.840950111415169e-17,7.121903187182363e-17
+Star,random_cut_3,classical,target,10,0.616557752008753,0.21284852448068525
+Star,random_cut_3,classical,trajectory,10,0.6136383113429058,0.21177814018444188
+Star,random_cut_3,classical,normalized,10,0.6120564613887312,0.17959759608131085
+Star,random_cut_3,classical,drastic,10,1.0,0.0
+Star,random_cut_3,classical,hit,0,,
+Star,random_cut_3,classical,success,10,0.0,0.0
+Star,random_cut_3,classical,within,10,1.2192076041319238e-16,1.0819894333872073e-16
+Star,random_cut_3,classical,prediction,10,0.6136383113429057,0.2117781401844414
+Star,random_cut_3,classical,error,10,1.2663182485243493e-15,2.2185624984245413e-15
+Star,random_cut_5,classical,edges,10,5.0,0.0
+Star,random_cut_5,classical,fraction,10,0.5555555555555556,0.0
+Star,random_cut_5,classical,nodes,10,0.0,0.0
+Star,random_cut_5,classical,norm,10,5.999999999999998,0.0
+Star,random_cut_5,classical,gap,10,0.0,0.0
+Star,random_cut_5,classical,largest,10,5.0,0.0
+Star,random_cut_5,classical,components,10,6.0,0.0
+Star,random_cut_5,classical,rho,10,1.0,0.0
+Star,random_cut_5,classical,disconnected,10,1.0,0.0
+Star,random_cut_5,classical,unstable,10,0.0,0.0
+Star,random_cut_5,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_5,classical,final_d,10,0.7575387076583808,0.2712119266662795
+Star,random_cut_5,classical,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_5,classical,drift,10,3.972516759986888e-17,4.817446439007263e-17
+Star,random_cut_5,classical,target,10,0.7575387076583808,0.2712119266662795
+Star,random_cut_5,classical,trajectory,10,0.7539555618716557,0.26987661388822254
+Star,random_cut_5,classical,normalized,10,0.7414695938199813,0.15880812627274102
+Star,random_cut_5,classical,drastic,10,1.0,0.0
+Star,random_cut_5,classical,hit,0,,
+Star,random_cut_5,classical,success,10,0.0,0.0
+Star,random_cut_5,classical,within,10,1.46706516306183e-16,1.1688344114150326e-16
+Star,random_cut_5,classical,prediction,10,0.7539555618716556,0.2698766138882221
+Star,random_cut_5,classical,error,10,1.6534293984761154e-15,2.549948087963608e-15
+Star,random_add,classical,edges,10,1.0,0.0
+Star,random_add,classical,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,random_add,classical,nodes,10,0.0,0.0
+Star,random_add,classical,norm,10,2.0,0.0
+Star,random_add,classical,gap,10,0.9999999999999989,2.454795470863432e-16
+Star,random_add,classical,largest,10,10.0,0.0
+Star,random_add,classical,components,10,1.0,0.0
+Star,random_add,classical,rho,10,0.8500000000000002,8.275113844157577e-17
+Star,random_add,classical,disconnected,10,0.0,0.0
+Star,random_add,classical,unstable,10,0.0,0.0
+Star,random_add,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_add,classical,final_d,10,7.718833234097403e-17,6.376513723789491e-17
+Star,random_add,classical,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_add,classical,drift,10,6.591949208711867e-17,5.5438823967666954e-17
+Star,random_add,classical,target,10,1.0164421267088224e-16,6.430226189465343e-17
+Star,random_add,classical,trajectory,10,0.01059429541894376,0.010814257603289591
+Star,random_add,classical,normalized,10,0.009451604987885128,0.00839444794280957
+Star,random_add,classical,drastic,10,0.0,0.0
+Star,random_add,classical,hit,10,84.9,1.1005049346146119
+Star,random_add,classical,success,10,1.0,0.0
+Star,random_add,classical,within,10,7.718833234097403e-17,6.376513723789491e-17
+Star,random_add,classical,prediction,10,0.01059429541894376,0.010814257603289591
+Star,random_add,classical,error,10,5.025412952090097e-17,4.37741096231288e-17
+Star,random_node,classical,edges,10,1.8,2.5298221281347035
+Star,random_node,classical,fraction,10,0.2,0.2810913475705227
+Star,random_node,classical,nodes,10,1.0,0.0
+Star,random_node,classical,norm,0,,
+Star,random_node,classical,gap,10,0.8999999999999986,0.3162277660168374
+Star,random_node,classical,largest,10,8.1,2.8460498941515415
+Star,random_node,classical,components,10,1.8,2.5298221281347035
+Star,random_node,classical,rho,10,0.8650000000000002,0.04743416490252559
+Star,random_node,classical,disconnected,10,0.1,0.31622776601683794
+Star,random_node,classical,unstable,10,0.0,0.0
+Star,random_node,classical,initial_mean,10,0.008983294045572961,0.3199588199095395
+Star,random_node,classical,final_d,10,0.1416676759198064,0.4479925267291773
+Star,random_node,classical,max_d,10,0.9465060897549268,0.2730112284822198
+Star,random_node,classical,drift,10,3.053113317719181e-17,3.8034029242914265e-17
+Star,random_node,classical,target,10,0.1416676759198064,0.4479925267291773
+Star,random_node,classical,trajectory,10,0.2502349843897817,0.41546058579822076
+Star,random_node,classical,normalized,10,0.23579369212154502,0.29169602455569765
+Star,random_node,classical,drastic,10,0.6,0.5163977794943222
+Star,random_node,classical,hit,9,84.44444444444444,1.4240006242195884
+Star,random_node,classical,success,10,0.9,0.31622776601683794
+Star,random_node,classical,within,10,9.586742104735535e-17,8.93307339869408e-17
+Star,random_node,classical,prediction,0,,
+Star,random_node,classical,error,0,,
+Star,new_leaf,classical,edges,10,1.0,0.0
+Star,new_leaf,classical,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,new_leaf,classical,nodes,10,1.0,0.0
+Star,new_leaf,classical,norm,0,,
+Star,new_leaf,classical,gap,10,0.4297150363404293,2.9893669801409083e-16
+Star,new_leaf,classical,largest,10,10.014037288185955,2.580986650204334e-15
+Star,new_leaf,classical,components,10,1.0,0.0
+Star,new_leaf,classical,rho,10,0.9355427445489358,2.0604867304337682e-16
+Star,new_leaf,classical,disconnected,10,0.0,0.0
+Star,new_leaf,classical,unstable,10,0.0,0.0
+Star,new_leaf,classical,initial_mean,10,0.2536396468716229,0.27447645706747276
+Star,new_leaf,classical,final_d,10,1.2543800282055988e-16,9.670886649979203e-17
+Star,new_leaf,classical,max_d,10,1.1059131317413586,0.19787476996477762
+Star,new_leaf,classical,drift,10,2.8380076066980563e-16,2.598860485059558e-16
+Star,new_leaf,classical,target,10,3.1159659736426376e-16,2.596320544940867e-16
+Star,new_leaf,classical,trajectory,10,0.17411437284464443,0.027188631376021285
+Star,new_leaf,classical,normalized,10,0.1801049779298713,0.040474286757755724
+Star,new_leaf,classical,drastic,10,1.0,0.0
+Star,new_leaf,classical,hit,10,194.6,9.663217775553742
+Star,new_leaf,classical,success,10,1.0,0.0
+Star,new_leaf,classical,within,10,1.2543800282055988e-16,9.670886649979203e-17
+Star,new_leaf,classical,prediction,0,,
+Star,new_leaf,classical,error,0,,
+Star,hub,classical,edges,10,9.0,0.0
+Star,hub,classical,fraction,10,1.0,0.0
+Star,hub,classical,nodes,10,1.0,0.0
+Star,hub,classical,norm,0,,
+Star,hub,classical,gap,10,0.0,0.0
+Star,hub,classical,largest,10,0.0,0.0
+Star,hub,classical,components,10,9.0,0.0
+Star,hub,classical,rho,10,1.0,0.0
+Star,hub,classical,disconnected,10,1.0,0.0
+Star,hub,classical,unstable,10,0.0,0.0
+Star,hub,classical,initial_mean,10,0.09439797511431211,0.3004370821321025
+Star,hub,classical,final_d,10,1.024884476384378,0.23672105709476007
+Star,hub,classical,max_d,10,1.024884476384378,0.23672105709476007
+Star,hub,classical,drift,10,0.0,0.0
+Star,hub,classical,target,10,1.024884476384378,0.23672105709476007
+Star,hub,classical,trajectory,10,1.0228343645066764,0.2346048392920694
+Star,hub,classical,normalized,10,0.9983212329211957,0.004301718155765904
+Star,hub,classical,drastic,10,1.0,0.0
+Star,hub,classical,hit,0,,
+Star,hub,classical,success,10,0.0,0.0
+Star,hub,classical,within,10,0.0,0.0
+Star,hub,classical,prediction,0,,
+Star,hub,classical,error,0,,
+Star,leaf,classical,edges,10,1.0,0.0
+Star,leaf,classical,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,leaf,classical,nodes,10,1.0,0.0
+Star,leaf,classical,norm,0,,
+Star,leaf,classical,gap,10,0.9999999999999984,1.1702778228589004e-16
+Star,leaf,classical,largest,10,9.0,0.0
+Star,leaf,classical,components,10,1.0,0.0
+Star,leaf,classical,rho,10,0.8500000000000003,0.0
+Star,leaf,classical,disconnected,10,0.0,0.0
+Star,leaf,classical,unstable,10,0.0,0.0
+Star,leaf,classical,initial_mean,10,0.15080179150212134,0.30240881545025966
+Star,leaf,classical,final_d,10,1.0939630301716608e-16,9.124347246401104e-17
+Star,leaf,classical,max_d,10,0.9973931324542941,0.19200896059338446
+Star,leaf,classical,drift,10,1.1188966420050406e-16,7.563805478853923e-17
+Star,leaf,classical,target,10,1.4614943689653723e-16,9.13633751229519e-17
+Star,leaf,classical,trajectory,10,0.08392627458291728,0.07978132187728217
+Star,leaf,classical,normalized,10,0.08079444671845762,0.07278623372907912
+Star,leaf,classical,drastic,10,0.3,0.4830458915396479
+Star,leaf,classical,hit,10,85.1,1.1972189997378646
+Star,leaf,classical,success,10,1.0,0.0
+Star,leaf,classical,within,10,1.0939630301716608e-16,9.124347246401104e-17
+Star,leaf,classical,prediction,0,,
+Star,leaf,classical,error,0,,
+Star,control,raw,edges,10,0.0,0.0
+Star,control,raw,fraction,10,0.0,0.0
+Star,control,raw,nodes,10,0.0,0.0
+Star,control,raw,norm,10,0.0,0.0
+Star,control,raw,gap,10,0.9999999999999986,0.0
+Star,control,raw,largest,10,10.0,0.0
+Star,control,raw,components,10,1.0,0.0
+Star,control,raw,rho,10,0.8500000000000002,0.0
+Star,control,raw,disconnected,10,0.0,0.0
+Star,control,raw,unstable,10,0.0,0.0
+Star,control,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,control,raw,final_d,10,0.0013170879526752893,6.071794606010854e-17
+Star,control,raw,max_d,10,0.9991925972555057,0.21805118164652418
+Star,control,raw,drift,10,0.01843146627854481,0.00048113284719395556
+Star,control,raw,target,10,0.0184784938345478,0.0004799020661433069
+Star,control,raw,trajectory,10,0.0,0.0
+Star,control,raw,normalized,10,0.0,0.0
+Star,control,raw,drastic,10,0.0,0.0
+Star,control,raw,hit,0,,
+Star,control,raw,success,10,0.0,0.0
+Star,control,raw,within,10,0.0013170879526752893,6.071794606010854e-17
+Star,control,raw,prediction,10,0.0,0.0
+Star,control,raw,error,10,0.0,0.0
+Star,random_cut_1,raw,edges,10,1.0,0.0
+Star,random_cut_1,raw,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,random_cut_1,raw,nodes,10,0.0,0.0
+Star,random_cut_1,raw,norm,10,2.0,0.0
+Star,random_cut_1,raw,gap,10,0.0,0.0
+Star,random_cut_1,raw,largest,10,9.0,0.0
+Star,random_cut_1,raw,components,10,2.0,0.0
+Star,random_cut_1,raw,rho,10,1.0,0.0
+Star,random_cut_1,raw,disconnected,10,1.0,0.0
+Star,random_cut_1,raw,unstable,10,0.0,0.0
+Star,random_cut_1,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_1,raw,final_d,10,0.26700722100365043,0.18633581740184293
+Star,random_cut_1,raw,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_1,raw,drift,10,0.018433024532630425,0.0004231452972812689
+Star,random_cut_1,raw,target,10,0.2688247339153539,0.18443604493979895
+Star,random_cut_1,raw,trajectory,10,0.2622574427136537,0.19105933183673066
+Star,random_cut_1,raw,normalized,10,0.27586442742490586,0.20885853585301487
+Star,random_cut_1,raw,drastic,10,0.7,0.48304589153964794
+Star,random_cut_1,raw,hit,0,,
+Star,random_cut_1,raw,success,10,0.0,0.0
+Star,random_cut_1,raw,within,10,0.0012043243273002176,0.00016090987010116057
+Star,random_cut_1,raw,prediction,10,0.010529221674708458,0.007670136492289836
+Star,random_cut_1,raw,error,10,0.2611838934374368,0.19042964678698845
+Star,random_cut_2,raw,edges,10,2.0,0.0
+Star,random_cut_2,raw,fraction,10,0.22222222222222224,2.925694557147251e-17
+Star,random_cut_2,raw,nodes,10,0.0,0.0
+Star,random_cut_2,raw,norm,10,2.9999999999999996,0.0
+Star,random_cut_2,raw,gap,10,0.0,0.0
+Star,random_cut_2,raw,largest,10,8.0,0.0
+Star,random_cut_2,raw,components,10,3.0,0.0
+Star,random_cut_2,raw,rho,10,1.0,0.0
+Star,random_cut_2,raw,disconnected,10,1.0,0.0
+Star,random_cut_2,raw,unstable,10,0.0,0.0
+Star,random_cut_2,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_2,raw,final_d,10,0.49732537934397003,0.22379522460632797
+Star,random_cut_2,raw,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_2,raw,drift,10,0.01842492584946842,0.00030077879578634294
+Star,random_cut_2,raw,target,10,0.49777368442995346,0.22353056873537405
+Star,random_cut_2,raw,trajectory,10,0.495265630791641,0.23783500838147179
+Star,random_cut_2,raw,normalized,10,0.5066642369968053,0.23114026760327003
+Star,random_cut_2,raw,drastic,10,1.0,0.0
+Star,random_cut_2,raw,hit,0,,
+Star,random_cut_2,raw,success,10,0.0,0.0
+Star,random_cut_2,raw,within,10,0.0012144298294396393,0.00018072954935867145
+Star,random_cut_2,raw,prediction,10,0.01997471113354804,0.008581816326399618
+Star,random_cut_2,raw,error,10,0.4933729547885011,0.23706420203321937
+Star,random_cut_3,raw,edges,10,3.0,0.0
+Star,random_cut_3,raw,fraction,10,0.33333333333333337,5.851389114294502e-17
+Star,random_cut_3,raw,nodes,10,0.0,0.0
+Star,random_cut_3,raw,norm,10,4.0,3.3100455376630307e-16
+Star,random_cut_3,raw,gap,10,0.0,0.0
+Star,random_cut_3,raw,largest,10,7.0,5.921189464667501e-16
+Star,random_cut_3,raw,components,10,4.0,0.0
+Star,random_cut_3,raw,rho,10,1.0,0.0
+Star,random_cut_3,raw,disconnected,10,1.0,0.0
+Star,random_cut_3,raw,unstable,10,0.0,0.0
+Star,random_cut_3,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_3,raw,final_d,10,0.6191454644024503,0.17656825838583237
+Star,random_cut_3,raw,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_3,raw,drift,10,0.01845500993399654,0.000336345951339029
+Star,random_cut_3,raw,target,10,0.6194537165363536,0.1764388570496664
+Star,random_cut_3,raw,trajectory,10,0.613537219302495,0.19164739745774573
+Star,random_cut_3,raw,normalized,10,0.6137714228038065,0.15995199148233438
+Star,random_cut_3,raw,drastic,10,1.0,0.0
+Star,random_cut_3,raw,hit,0,,
+Star,random_cut_3,raw,success,10,0.0,0.0
+Star,random_cut_3,raw,within,10,0.0011782823442508254,0.00026105131400417606
+Star,random_cut_3,raw,prediction,10,0.02595219170682584,0.007369579525008194
+Star,random_cut_3,raw,error,10,0.6110703384405898,0.19102811560194813
+Star,random_cut_5,raw,edges,10,5.0,0.0
+Star,random_cut_5,raw,fraction,10,0.5555555555555556,0.0
+Star,random_cut_5,raw,nodes,10,0.0,0.0
+Star,random_cut_5,raw,norm,10,5.999999999999998,0.0
+Star,random_cut_5,raw,gap,10,0.0,0.0
+Star,random_cut_5,raw,largest,10,5.0,0.0
+Star,random_cut_5,raw,components,10,6.0,0.0
+Star,random_cut_5,raw,rho,10,1.0,0.0
+Star,random_cut_5,raw,disconnected,10,1.0,0.0
+Star,random_cut_5,raw,unstable,10,0.0,0.0
+Star,random_cut_5,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_5,raw,final_d,10,0.755584269579096,0.23371694378909091
+Star,random_cut_5,raw,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_5,raw,drift,10,0.018503642473498394,0.00028532997144214506
+Star,random_cut_5,raw,target,10,0.7558332667377233,0.2336363941810239
+Star,random_cut_5,raw,trajectory,10,0.7511002786260403,0.24938272291287036
+Star,random_cut_5,raw,normalized,10,0.7404924182841089,0.1335682844285143
+Star,random_cut_5,raw,drastic,10,1.0,0.0
+Star,random_cut_5,raw,hit,0,,
+Star,random_cut_5,raw,success,10,0.0,0.0
+Star,random_cut_5,raw,within,10,0.0012266149976304127,0.0003134617499600112
+Star,random_cut_5,raw,prediction,10,0.032829593355473655,0.010372701012958402
+Star,random_cut_5,raw,error,10,0.748154910437554,0.24845277399938745
+Star,random_add,raw,edges,10,1.0,0.0
+Star,random_add,raw,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,random_add,raw,nodes,10,0.0,0.0
+Star,random_add,raw,norm,10,2.0,0.0
+Star,random_add,raw,gap,10,0.9999999999999989,2.454795470863432e-16
+Star,random_add,raw,largest,10,10.0,0.0
+Star,random_add,raw,components,10,1.0,0.0
+Star,random_add,raw,rho,10,0.8500000000000002,8.275113844157577e-17
+Star,random_add,raw,disconnected,10,0.0,0.0
+Star,random_add,raw,unstable,10,0.0,0.0
+Star,random_add,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_add,raw,final_d,10,0.0012634093801400935,7.619338400946437e-05
+Star,random_add,raw,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_add,raw,drift,10,0.01840122845454198,0.0004583353089092727
+Star,random_add,raw,target,10,0.01844477309370542,0.0004546628033020907
+Star,random_add,raw,trajectory,10,0.010603983502938476,0.010782175744412476
+Star,random_add,raw,normalized,10,0.009467871828042007,0.008357183995791655
+Star,random_add,raw,drastic,10,0.0,0.0
+Star,random_add,raw,hit,0,,
+Star,random_add,raw,success,10,0.0,0.0
+Star,random_add,raw,within,10,0.0012634093801400935,7.619338400946437e-05
+Star,random_add,raw,prediction,10,0.025252660380558716,0.02563030831666928
+Star,random_add,raw,error,10,0.01644811792029951,0.016690516968187838
+Star,random_node,raw,edges,10,1.8,2.5298221281347035
+Star,random_node,raw,fraction,10,0.2,0.2810913475705227
+Star,random_node,raw,nodes,10,1.0,0.0
+Star,random_node,raw,norm,0,,
+Star,random_node,raw,gap,10,0.8999999999999986,0.3162277660168374
+Star,random_node,raw,largest,10,8.1,2.8460498941515415
+Star,random_node,raw,components,10,1.8,2.5298221281347035
+Star,random_node,raw,rho,10,0.8650000000000002,0.04743416490252559
+Star,random_node,raw,disconnected,10,0.1,0.31622776601683794
+Star,random_node,raw,unstable,10,0.0,0.0
+Star,random_node,raw,initial_mean,10,0.008983294045572961,0.3199588199095395
+Star,random_node,raw,final_d,10,0.12954725684393062,0.4054515804875472
+Star,random_node,raw,max_d,10,0.9465060897549268,0.2730112284822198
+Star,random_node,raw,drift,10,0.022602154961741658,0.016883366114619214
+Star,random_node,raw,target,10,0.14555976019695527,0.40043605999542836
+Star,random_node,raw,trajectory,10,0.24464217344458308,0.39324651587714066
+Star,random_node,raw,normalized,10,0.2322576693273711,0.2751857434929614
+Star,random_node,raw,drastic,10,0.6,0.5163977794943222
+Star,random_node,raw,hit,0,,
+Star,random_node,raw,success,10,0.0,0.0
+Star,random_node,raw,within,10,0.0011989907526620363,0.00042920919078874494
+Star,random_node,raw,prediction,0,,
+Star,random_node,raw,error,0,,
+Star,new_leaf,raw,edges,10,1.0,0.0
+Star,new_leaf,raw,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,new_leaf,raw,nodes,10,1.0,0.0
+Star,new_leaf,raw,norm,0,,
+Star,new_leaf,raw,gap,10,0.4297150363404293,2.9893669801409083e-16
+Star,new_leaf,raw,largest,10,10.014037288185955,2.580986650204334e-15
+Star,new_leaf,raw,components,10,1.0,0.0
+Star,new_leaf,raw,rho,10,0.9355427445489358,2.0604867304337682e-16
+Star,new_leaf,raw,disconnected,10,0.0,0.0
+Star,new_leaf,raw,unstable,10,0.0,0.0
+Star,new_leaf,raw,initial_mean,10,0.2536396468716229,0.27447645706747276
+Star,new_leaf,raw,final_d,10,0.0013626442917201646,0.00017390058848561795
+Star,new_leaf,raw,max_d,10,1.1059131317413586,0.19787476996477762
+Star,new_leaf,raw,drift,10,0.029526131512337413,0.00044447948638786787
+Star,new_leaf,raw,target,10,0.02955801396764121,0.0004448157221131531
+Star,new_leaf,raw,trajectory,10,0.17966550380309926,0.027227113268656785
+Star,new_leaf,raw,normalized,10,0.18590417656403613,0.04138579843902979
+Star,new_leaf,raw,drastic,10,1.0,0.0
+Star,new_leaf,raw,hit,0,,
+Star,new_leaf,raw,success,10,0.0,0.0
+Star,new_leaf,raw,within,10,0.0013626442917201646,0.00017390058848561795
+Star,new_leaf,raw,prediction,0,,
+Star,new_leaf,raw,error,0,,
+Star,hub,raw,edges,10,9.0,0.0
+Star,hub,raw,fraction,10,1.0,0.0
+Star,hub,raw,nodes,10,1.0,0.0
+Star,hub,raw,norm,0,,
+Star,hub,raw,gap,10,0.0,0.0
+Star,hub,raw,largest,10,0.0,0.0
+Star,hub,raw,components,10,9.0,0.0
+Star,hub,raw,rho,10,1.0,0.0
+Star,hub,raw,disconnected,10,1.0,0.0
+Star,hub,raw,unstable,10,0.0,0.0
+Star,hub,raw,initial_mean,10,0.09439797511431211,0.3004370821321025
+Star,hub,raw,final_d,10,1.0030500937940756,0.1909662537467476
+Star,hub,raw,max_d,10,1.0466939519396274,0.2219944954099176
+Star,hub,raw,drift,10,0.05614434890057489,1.2157432338567364e-14
+Star,hub,raw,target,10,1.0046733973892894,0.1906548429174704
+Star,hub,raw,trajectory,10,1.0096239812632377,0.21012836869626147
+Star,hub,raw,normalized,10,0.9903385589024041,0.043564957065669055
+Star,hub,raw,drastic,10,1.0,0.0
+Star,hub,raw,hit,0,,
+Star,hub,raw,success,10,0.0,0.0
+Star,hub,raw,within,10,0.0,0.0
+Star,hub,raw,prediction,0,,
+Star,hub,raw,error,0,,
+Star,leaf,raw,edges,10,1.0,0.0
+Star,leaf,raw,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,leaf,raw,nodes,10,1.0,0.0
+Star,leaf,raw,norm,0,,
+Star,leaf,raw,gap,10,0.9999999999999984,1.1702778228589004e-16
+Star,leaf,raw,largest,10,9.0,0.0
+Star,leaf,raw,components,10,1.0,0.0
+Star,leaf,raw,rho,10,0.8500000000000003,0.0
+Star,leaf,raw,disconnected,10,0.0,0.0
+Star,leaf,raw,unstable,10,0.0,0.0
+Star,leaf,raw,initial_mean,10,0.15080179150212134,0.30240881545025966
+Star,leaf,raw,final_d,10,0.0013748773368060948,3.4926271581346584e-17
+Star,leaf,raw,max_d,10,0.9973931324542941,0.19200896059338446
+Star,leaf,raw,drift,10,0.005015771731875512,0.0005348557410001632
+Star,leaf,raw,target,10,0.005202590361749028,0.0005150737624559149
+Star,leaf,raw,trajectory,10,0.081223541589079,0.0766730375546342
+Star,leaf,raw,normalized,10,0.07831113713923483,0.07020078493311395
+Star,leaf,raw,drastic,10,0.2,0.42163702135578396
+Star,leaf,raw,hit,0,,
+Star,leaf,raw,success,10,0.0,0.0
+Star,leaf,raw,within,10,0.0013748773368060948,3.4926271581346584e-17
+Star,leaf,raw,prediction,0,,
+Star,leaf,raw,error,0,,
+Star,control,corrected,edges,10,0.0,0.0
+Star,control,corrected,fraction,10,0.0,0.0
+Star,control,corrected,nodes,10,0.0,0.0
+Star,control,corrected,norm,10,0.0,0.0
+Star,control,corrected,gap,10,0.9999999999999986,0.0
+Star,control,corrected,largest,10,10.0,0.0
+Star,control,corrected,components,10,1.0,0.0
+Star,control,corrected,rho,10,0.8500000000000002,0.0
+Star,control,corrected,disconnected,10,0.0,0.0
+Star,control,corrected,unstable,10,0.0,0.0
+Star,control,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,control,corrected,final_d,10,9.359708926954779e-16,1.841873206820621e-16
+Star,control,corrected,max_d,10,0.9991925972555057,0.21805118164652418
+Star,control,corrected,drift,10,0.0004137750593940181,0.000205972295611523
+Star,control,corrected,target,10,0.0004137750593940408,0.00020597229561152954
+Star,control,corrected,trajectory,10,0.0,0.0
+Star,control,corrected,normalized,10,0.0,0.0
+Star,control,corrected,drastic,10,0.0,0.0
+Star,control,corrected,hit,10,85.1,1.3703203194062976
+Star,control,corrected,success,10,1.0,0.0
+Star,control,corrected,within,10,9.359708926954779e-16,1.841873206820621e-16
+Star,control,corrected,prediction,10,0.0,0.0
+Star,control,corrected,error,10,0.0,0.0
+Star,random_cut_1,corrected,edges,10,1.0,0.0
+Star,random_cut_1,corrected,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,random_cut_1,corrected,nodes,10,0.0,0.0
+Star,random_cut_1,corrected,norm,10,2.0,0.0
+Star,random_cut_1,corrected,gap,10,0.0,0.0
+Star,random_cut_1,corrected,largest,10,9.0,0.0
+Star,random_cut_1,corrected,components,10,2.0,0.0
+Star,random_cut_1,corrected,rho,10,1.0,0.0
+Star,random_cut_1,corrected,disconnected,10,1.0,0.0
+Star,random_cut_1,corrected,unstable,10,0.0,0.0
+Star,random_cut_1,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_1,corrected,final_d,10,0.261240368905082,0.20362905749767504
+Star,random_cut_1,corrected,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_1,corrected,drift,10,0.00034654996712919913,0.00021785227302583297
+Star,random_cut_1,corrected,target,10,0.2612442852779386,0.2036239189111631
+Star,random_cut_1,corrected,trajectory,10,0.2600124999889185,0.2026556334098485
+Star,random_cut_1,corrected,normalized,10,0.2711821717166295,0.22461984301353358
+Star,random_cut_1,corrected,drastic,10,0.7,0.48304589153964794
+Star,random_cut_1,corrected,hit,0,,
+Star,random_cut_1,corrected,success,10,0.0,0.0
+Star,random_cut_1,corrected,within,10,9.555556233655604e-16,2.1799490674764669e-16
+Star,random_cut_1,corrected,prediction,10,0.010481720112027606,0.007732705299904975
+Star,random_cut_1,corrected,error,10,0.25901434691489417,0.20189089937025487
+Star,random_cut_2,corrected,edges,10,2.0,0.0
+Star,random_cut_2,corrected,fraction,10,0.22222222222222224,2.925694557147251e-17
+Star,random_cut_2,corrected,nodes,10,0.0,0.0
+Star,random_cut_2,corrected,norm,10,2.9999999999999996,0.0
+Star,random_cut_2,corrected,gap,10,0.0,0.0
+Star,random_cut_2,corrected,largest,10,8.0,0.0
+Star,random_cut_2,corrected,components,10,3.0,0.0
+Star,random_cut_2,corrected,rho,10,1.0,0.0
+Star,random_cut_2,corrected,disconnected,10,1.0,0.0
+Star,random_cut_2,corrected,unstable,10,0.0,0.0
+Star,random_cut_2,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_2,corrected,final_d,10,0.5011169690526911,0.2544517238913873
+Star,random_cut_2,corrected,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_2,corrected,drift,10,0.00022741493659297793,0.00017202008981819354
+Star,random_cut_2,corrected,target,10,0.5011170347759208,0.25445175113802526
+Star,random_cut_2,corrected,trajectory,10,0.4987655274680637,0.25324494673025233
+Star,random_cut_2,corrected,normalized,10,0.5101469349977127,0.2490039620614725
+Star,random_cut_2,corrected,drastic,10,1.0,0.0
+Star,random_cut_2,corrected,hit,0,,
+Star,random_cut_2,corrected,success,10,0.0,0.0
+Star,random_cut_2,corrected,within,10,8.89071025917178e-16,1.3843090349928354e-16
+Star,random_cut_2,corrected,prediction,10,0.01996662158314777,0.008593462310456068
+Star,random_cut_2,corrected,error,10,0.4968880155361949,0.2523693826500703
+Star,random_cut_3,corrected,edges,10,3.0,0.0
+Star,random_cut_3,corrected,fraction,10,0.33333333333333337,5.851389114294502e-17
+Star,random_cut_3,corrected,nodes,10,0.0,0.0
+Star,random_cut_3,corrected,norm,10,4.0,3.3100455376630307e-16
+Star,random_cut_3,corrected,gap,10,0.0,0.0
+Star,random_cut_3,corrected,largest,10,7.0,5.921189464667501e-16
+Star,random_cut_3,corrected,components,10,4.0,0.0
+Star,random_cut_3,corrected,rho,10,1.0,0.0
+Star,random_cut_3,corrected,disconnected,10,1.0,0.0
+Star,random_cut_3,corrected,unstable,10,0.0,0.0
+Star,random_cut_3,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_3,corrected,final_d,10,0.6165683551893153,0.21288140492056304
+Star,random_cut_3,corrected,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_3,corrected,drift,10,0.00025824193214906387,0.00016997108954731356
+Star,random_cut_3,corrected,target,10,0.6165684327053989,0.21288139735796782
+Star,random_cut_3,corrected,trajectory,10,0.6136559609976738,0.21181336795399244
+Star,random_cut_3,corrected,normalized,10,0.6120704265376082,0.17963123152957408
+Star,random_cut_3,corrected,drastic,10,1.0,0.0
+Star,random_cut_3,corrected,hit,0,,
+Star,random_cut_3,corrected,success,10,0.0,0.0
+Star,random_cut_3,corrected,within,10,8.652821608627432e-16,2.292075034834475e-16
+Star,random_cut_3,corrected,prediction,10,0.025939124947288995,0.007388031277805568
+Star,random_cut_3,corrected,error,10,0.6112520976664275,0.21102994362538344
+Star,random_cut_5,corrected,edges,10,5.0,0.0
+Star,random_cut_5,corrected,fraction,10,0.5555555555555556,0.0
+Star,random_cut_5,corrected,nodes,10,0.0,0.0
+Star,random_cut_5,corrected,norm,10,5.999999999999998,0.0
+Star,random_cut_5,corrected,gap,10,0.0,0.0
+Star,random_cut_5,corrected,largest,10,5.0,0.0
+Star,random_cut_5,corrected,components,10,6.0,0.0
+Star,random_cut_5,corrected,rho,10,1.0,0.0
+Star,random_cut_5,corrected,disconnected,10,1.0,0.0
+Star,random_cut_5,corrected,unstable,10,0.0,0.0
+Star,random_cut_5,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_cut_5,corrected,final_d,10,0.7575212257137114,0.2712493458159181
+Star,random_cut_5,corrected,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_cut_5,corrected,drift,10,0.00024813979402708435,0.00015844251293775627
+Star,random_cut_5,corrected,target,10,0.757521285055799,0.27124933406207224
+Star,random_cut_5,corrected,trajectory,10,0.7539459963055364,0.26991618537510675
+Star,random_cut_5,corrected,normalized,10,0.7414527517518152,0.15884438162953401
+Star,random_cut_5,corrected,drastic,10,1.0,0.0
+Star,random_cut_5,corrected,hit,0,,
+Star,random_cut_5,corrected,success,10,0.0,0.0
+Star,random_cut_5,corrected,within,10,9.143118666202607e-16,3.1343884228913776e-16
+Star,random_cut_5,corrected,prediction,10,0.03282260399416206,0.010388989152707483
+Star,random_cut_5,corrected,error,10,0.7510197313953971,0.2688156596138009
+Star,random_add,corrected,edges,10,1.0,0.0
+Star,random_add,corrected,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,random_add,corrected,nodes,10,0.0,0.0
+Star,random_add,corrected,norm,10,2.0,0.0
+Star,random_add,corrected,gap,10,0.9999999999999989,2.454795470863432e-16
+Star,random_add,corrected,largest,10,10.0,0.0
+Star,random_add,corrected,components,10,1.0,0.0
+Star,random_add,corrected,rho,10,0.8500000000000002,8.275113844157577e-17
+Star,random_add,corrected,disconnected,10,0.0,0.0
+Star,random_add,corrected,unstable,10,0.0,0.0
+Star,random_add,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,random_add,corrected,final_d,10,8.643803991116582e-16,1.9436964952023307e-16
+Star,random_add,corrected,max_d,10,0.9991925972555057,0.21805118164652418
+Star,random_add,corrected,drift,10,0.00038361806552704035,0.00022557892887219928
+Star,random_add,corrected,target,10,0.0003836180655270359,0.00022557892887220502
+Star,random_add,corrected,trajectory,10,0.01058625775784828,0.010802766680615085
+Star,random_add,corrected,normalized,10,0.00944481155688631,0.008384599643194834
+Star,random_add,corrected,drastic,10,0.0,0.0
+Star,random_add,corrected,hit,10,84.5,1.1785113019775793
+Star,random_add,corrected,success,10,1.0,0.0
+Star,random_add,corrected,within,10,8.643803991116582e-16,1.9436964952023307e-16
+Star,random_add,corrected,prediction,10,0.02518973544548651,0.025704292836447967
+Star,random_add,corrected,error,10,0.016405552679271886,0.016740644846814173
+Star,random_node,corrected,edges,10,1.8,2.5298221281347035
+Star,random_node,corrected,fraction,10,0.2,0.2810913475705227
+Star,random_node,corrected,nodes,10,1.0,0.0
+Star,random_node,corrected,norm,0,,
+Star,random_node,corrected,gap,10,0.8999999999999986,0.3162277660168374
+Star,random_node,corrected,largest,10,8.1,2.8460498941515415
+Star,random_node,corrected,components,10,1.8,2.5298221281347035
+Star,random_node,corrected,rho,10,0.8650000000000002,0.04743416490252559
+Star,random_node,corrected,disconnected,10,0.1,0.31622776601683794
+Star,random_node,corrected,unstable,10,0.0,0.0
+Star,random_node,corrected,initial_mean,10,0.008983294045572961,0.3199588199095395
+Star,random_node,corrected,final_d,10,0.1416676759198072,0.447992526729177
+Star,random_node,corrected,max_d,10,0.9465060897549268,0.2730112284822198
+Star,random_node,corrected,drift,10,0.00030626632798818194,0.00018477255693199739
+Star,random_node,corrected,target,10,0.14197394224779447,0.4478849408965112
+Star,random_node,corrected,trajectory,10,0.25012842860107887,0.41547799943586033
+Star,random_node,corrected,normalized,10,0.2356387314854847,0.2916584587671951
+Star,random_node,corrected,drastic,10,0.6,0.5163977794943222
+Star,random_node,corrected,hit,9,84.33333333333333,1.4142135623730951
+Star,random_node,corrected,success,10,0.9,0.31622776601683794
+Star,random_node,corrected,within,10,9.115740970351037e-16,3.450837913500337e-16
+Star,random_node,corrected,prediction,0,,
+Star,random_node,corrected,error,0,,
+Star,new_leaf,corrected,edges,10,1.0,0.0
+Star,new_leaf,corrected,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,new_leaf,corrected,nodes,10,1.0,0.0
+Star,new_leaf,corrected,norm,0,,
+Star,new_leaf,corrected,gap,10,0.4297150363404293,2.9893669801409083e-16
+Star,new_leaf,corrected,largest,10,10.014037288185955,2.580986650204334e-15
+Star,new_leaf,corrected,components,10,1.0,0.0
+Star,new_leaf,corrected,rho,10,0.9355427445489358,2.0604867304337682e-16
+Star,new_leaf,corrected,disconnected,10,0.0,0.0
+Star,new_leaf,corrected,unstable,10,0.0,0.0
+Star,new_leaf,corrected,initial_mean,10,0.2536396468716229,0.27447645706747276
+Star,new_leaf,corrected,final_d,10,1.2068106546978482e-15,1.1696017472737933e-16
+Star,new_leaf,corrected,max_d,10,1.1059131317413586,0.19787476996477762
+Star,new_leaf,corrected,drift,10,0.0004054621111386263,0.000146217998526613
+Star,new_leaf,corrected,target,10,0.00040546211113861664,0.0001462179985266136
+Star,new_leaf,corrected,trajectory,10,0.17422066624994312,0.02720754551937579
+Star,new_leaf,corrected,normalized,10,0.18021337564846318,0.040482072967636965
+Star,new_leaf,corrected,drastic,10,1.0,0.0
+Star,new_leaf,corrected,hit,10,194.3,9.47569991551489
+Star,new_leaf,corrected,success,10,1.0,0.0
+Star,new_leaf,corrected,within,10,1.2068106546978482e-15,1.1696017472737933e-16
+Star,new_leaf,corrected,prediction,0,,
+Star,new_leaf,corrected,error,0,,
+Star,hub,corrected,edges,10,9.0,0.0
+Star,hub,corrected,fraction,10,1.0,0.0
+Star,hub,corrected,nodes,10,1.0,0.0
+Star,hub,corrected,norm,0,,
+Star,hub,corrected,gap,10,0.0,0.0
+Star,hub,corrected,largest,10,0.0,0.0
+Star,hub,corrected,components,10,9.0,0.0
+Star,hub,corrected,rho,10,1.0,0.0
+Star,hub,corrected,disconnected,10,1.0,0.0
+Star,hub,corrected,unstable,10,0.0,0.0
+Star,hub,corrected,initial_mean,10,0.09439797511431211,0.3004370821321025
+Star,hub,corrected,final_d,10,1.024884476384378,0.23672105709476007
+Star,hub,corrected,max_d,10,1.024884476384378,0.23672105709476007
+Star,hub,corrected,drift,10,0.0,0.0
+Star,hub,corrected,target,10,1.024884476384378,0.23672105709476007
+Star,hub,corrected,trajectory,10,1.0228658058799858,0.23460681209176493
+Star,hub,corrected,normalized,10,0.9983526221959286,0.004320810240478357
+Star,hub,corrected,drastic,10,1.0,0.0
+Star,hub,corrected,hit,0,,
+Star,hub,corrected,success,10,0.0,0.0
+Star,hub,corrected,within,10,0.0,0.0
+Star,hub,corrected,prediction,0,,
+Star,hub,corrected,error,0,,
+Star,leaf,corrected,edges,10,1.0,0.0
+Star,leaf,corrected,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,leaf,corrected,nodes,10,1.0,0.0
+Star,leaf,corrected,norm,0,,
+Star,leaf,corrected,gap,10,0.9999999999999984,1.1702778228589004e-16
+Star,leaf,corrected,largest,10,9.0,0.0
+Star,leaf,corrected,components,10,1.0,0.0
+Star,leaf,corrected,rho,10,0.8500000000000003,0.0
+Star,leaf,corrected,disconnected,10,0.0,0.0
+Star,leaf,corrected,unstable,10,0.0,0.0
+Star,leaf,corrected,initial_mean,10,0.15080179150212134,0.30240881545025966
+Star,leaf,corrected,final_d,10,9.492596776084627e-16,1.7712364196504792e-16
+Star,leaf,corrected,max_d,10,0.9973931324542941,0.19200896059338446
+Star,leaf,corrected,drift,10,0.0004690999352140254,0.00020475520444037344
+Star,leaf,corrected,target,10,0.0004690999352140253,0.0002047552044403692
+Star,leaf,corrected,trajectory,10,0.08398575621253669,0.0797948859765188
+Star,leaf,corrected,normalized,10,0.0808566791909306,0.07280418556467469
+Star,leaf,corrected,drastic,10,0.3,0.4830458915396479
+Star,leaf,corrected,hit,10,85.0,1.247219128924647
+Star,leaf,corrected,success,10,1.0,0.0
+Star,leaf,corrected,within,10,9.492596776084627e-16,1.7712364196504792e-16
+Star,leaf,corrected,prediction,0,,
+Star,leaf,corrected,error,0,,
+Two clusters,equal_cut,classical,edges,10,1.0,0.0
+Two clusters,equal_cut,classical,fraction,10,0.047619047619047616,0.0
+Two clusters,equal_cut,classical,nodes,10,0.0,0.0
+Two clusters,equal_cut,classical,norm,10,2.0,0.0
+Two clusters,equal_cut,classical,gap,10,0.0,0.0
+Two clusters,equal_cut,classical,largest,10,5.000000000000001,0.0
+Two clusters,equal_cut,classical,components,10,2.0,0.0
+Two clusters,equal_cut,classical,rho,10,1.0,0.0
+Two clusters,equal_cut,classical,disconnected,10,1.0,0.0
+Two clusters,equal_cut,classical,unstable,10,0.0,0.0
+Two clusters,equal_cut,classical,initial_mean,10,-1.3322676295501881e-17,2.3869077820329657e-17
+Two clusters,equal_cut,classical,final_d,10,4.5344479201862566e-17,2.8392400855297134e-17
+Two clusters,equal_cut,classical,max_d,10,0.9472277417525437,0.25909549353818595
+Two clusters,equal_cut,classical,drift,10,1.898986445042149e-17,9.979120161351415e-18
+Two clusters,equal_cut,classical,target,10,5.067479912320732e-17,2.7160870930366504e-17
+Two clusters,equal_cut,classical,trajectory,10,0.004047789373986029,0.0039835857633584056
+Two clusters,equal_cut,classical,normalized,10,0.0037940882288213336,0.0030205895899095754
+Two clusters,equal_cut,classical,drastic,10,0.0,0.0
+Two clusters,equal_cut,classical,hit,10,10.3,0.4830458915396479
+Two clusters,equal_cut,classical,success,10,1.0,0.0
+Two clusters,equal_cut,classical,within,10,6.2238471233306354e-34,1.0976997517267433e-33
+Two clusters,equal_cut,classical,prediction,10,0.004047789373986031,0.0039835857633584056
+Two clusters,equal_cut,classical,error,10,1.564651018831911e-17,1.2447868814254008e-17
+Two clusters,equal_cut,raw,edges,10,1.0,0.0
+Two clusters,equal_cut,raw,fraction,10,0.047619047619047616,0.0
+Two clusters,equal_cut,raw,nodes,10,0.0,0.0
+Two clusters,equal_cut,raw,norm,10,2.0,0.0
+Two clusters,equal_cut,raw,gap,10,0.0,0.0
+Two clusters,equal_cut,raw,largest,10,5.000000000000001,0.0
+Two clusters,equal_cut,raw,components,10,2.0,0.0
+Two clusters,equal_cut,raw,rho,10,1.0,0.0
+Two clusters,equal_cut,raw,disconnected,10,1.0,0.0
+Two clusters,equal_cut,raw,unstable,10,0.0,0.0
+Two clusters,equal_cut,raw,initial_mean,10,-1.3322676295501881e-17,2.3869077820329657e-17
+Two clusters,equal_cut,raw,final_d,10,0.13023275541272689,0.00033459153044907385
+Two clusters,equal_cut,raw,max_d,10,0.9472277417525437,0.25909549353818595
+Two clusters,equal_cut,raw,drift,10,0.018420171626266045,0.0004009326386971159
+Two clusters,equal_cut,raw,target,10,0.13152958767572634,0.0003096586137868671
+Two clusters,equal_cut,raw,trajectory,10,0.07269740805337313,0.00041803239546899364
+Two clusters,equal_cut,raw,normalized,10,0.08288765940647,0.026098152088400883
+Two clusters,equal_cut,raw,drastic,10,0.2,0.42163702135578396
+Two clusters,equal_cut,raw,hit,0,,
+Two clusters,equal_cut,raw,success,10,0.0,0.0
+Two clusters,equal_cut,raw,within,10,0.00029385402382140727,3.5774450538094245e-17
+Two clusters,equal_cut,raw,prediction,10,0.0038334124239487893,0.0022828539669869368
+Two clusters,equal_cut,raw,error,10,0.0707369481296691,0.00029990288780505484
+Two clusters,equal_cut,corrected,edges,10,1.0,0.0
+Two clusters,equal_cut,corrected,fraction,10,0.047619047619047616,0.0
+Two clusters,equal_cut,corrected,nodes,10,0.0,0.0
+Two clusters,equal_cut,corrected,norm,10,2.0,0.0
+Two clusters,equal_cut,corrected,gap,10,0.0,0.0
+Two clusters,equal_cut,corrected,largest,10,5.000000000000001,0.0
+Two clusters,equal_cut,corrected,components,10,2.0,0.0
+Two clusters,equal_cut,corrected,rho,10,1.0,0.0
+Two clusters,equal_cut,corrected,disconnected,10,1.0,0.0
+Two clusters,equal_cut,corrected,unstable,10,0.0,0.0
+Two clusters,equal_cut,corrected,initial_mean,10,-1.3322676295501881e-17,2.3869077820329657e-17
+Two clusters,equal_cut,corrected,final_d,10,0.0002681461550645307,0.0002716423381021067
+Two clusters,equal_cut,corrected,max_d,10,0.9472277417525437,0.25909549353818595
+Two clusters,equal_cut,corrected,drift,10,0.0002722734842120854,0.0002801443012393135
+Two clusters,equal_cut,corrected,target,10,0.0004413851359091587,0.0003131519384670994
+Two clusters,equal_cut,corrected,trajectory,10,0.004093323549097269,0.0039377336534223515
+Two clusters,equal_cut,corrected,normalized,10,0.0038489987043594624,0.0029590663548179808
+Two clusters,equal_cut,corrected,drastic,10,0.0,0.0
+Two clusters,equal_cut,corrected,hit,0,,
+Two clusters,equal_cut,corrected,success,10,0.0,0.0
+Two clusters,equal_cut,corrected,within,10,1.1393163597718644e-16,4.3537401160562895e-17
+Two clusters,equal_cut,corrected,prediction,10,0.00286312671409529,0.0028176928098644066
+Two clusters,equal_cut,corrected,error,10,0.0026758967432049053,0.00251789923691318
+Star,heavy_edge,classical,edges,10,1.0,0.0
+Star,heavy_edge,classical,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,heavy_edge,classical,nodes,10,0.0,0.0
+Star,heavy_edge,classical,norm,10,14.000000000000004,1.8724445165742407e-15
+Star,heavy_edge,classical,gap,10,0.9999999999999994,1.1702778228589004e-16
+Star,heavy_edge,classical,largest,10,15.000000000000005,1.8724445165742407e-15
+Star,heavy_edge,classical,components,10,1.0,0.0
+Star,heavy_edge,classical,rho,10,1.2500000000000007,2.340555645717801e-16
+Star,heavy_edge,classical,disconnected,10,0.0,0.0
+Star,heavy_edge,classical,unstable,10,1.0,0.0
+Star,heavy_edge,classical,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,heavy_edge,classical,final_d,10,2710.1871824664718,1894.949930559759
+Star,heavy_edge,classical,max_d,10,2710.1871824664718,1894.949930559759
+Star,heavy_edge,classical,drift,10,1.4664866543334653e-13,1.4885051982004785e-13
+Star,heavy_edge,classical,target,10,2710.1871824664718,1894.949930559759
+Star,heavy_edge,classical,trajectory,10,705.4335219760668,493.235748486948
+Star,heavy_edge,classical,normalized,10,650.7354246428918,367.1934306789009
+Star,heavy_edge,classical,drastic,10,1.0,0.0
+Star,heavy_edge,classical,hit,0,,
+Star,heavy_edge,classical,success,10,0.0,0.0
+Star,heavy_edge,classical,within,10,2710.1871824664718,1894.949930559759
+Star,heavy_edge,classical,prediction,10,705.4335219760662,493.23574848694705
+Star,heavy_edge,classical,error,10,1.0252337300763743e-12,1.1619636681781588e-12
+Star,heavy_edge,raw,edges,10,1.0,0.0
+Star,heavy_edge,raw,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,heavy_edge,raw,nodes,10,0.0,0.0
+Star,heavy_edge,raw,norm,10,14.000000000000004,1.8724445165742407e-15
+Star,heavy_edge,raw,gap,10,0.9999999999999994,1.1702778228589004e-16
+Star,heavy_edge,raw,largest,10,15.000000000000005,1.8724445165742407e-15
+Star,heavy_edge,raw,components,10,1.0,0.0
+Star,heavy_edge,raw,rho,10,1.2500000000000007,2.340555645717801e-16
+Star,heavy_edge,raw,disconnected,10,0.0,0.0
+Star,heavy_edge,raw,unstable,10,1.0,0.0
+Star,heavy_edge,raw,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,heavy_edge,raw,final_d,10,1.551401627351785,0.060882940661061126
+Star,heavy_edge,raw,max_d,10,1.6115771984497596,0.026890093298113506
+Star,heavy_edge,raw,drift,10,0.686577538527129,0.10761147643775854
+Star,heavy_edge,raw,target,10,1.6989699809001935,0.07813802497234522
+Star,heavy_edge,raw,trajectory,10,1.451868367479704,0.09567610585347128
+Star,heavy_edge,raw,normalized,10,1.5027633582877478,0.26237102427635434
+Star,heavy_edge,raw,drastic,10,1.0,0.0
+Star,heavy_edge,raw,hit,0,,
+Star,heavy_edge,raw,success,10,0.0,0.0
+Star,heavy_edge,raw,within,10,1.551401627351785,0.060882940661061126
+Star,heavy_edge,raw,prediction,10,1.0590091995409672,0.7392106573758337
+Star,heavy_edge,raw,error,10,1.8357656393560806,0.47755491264824473
+Star,heavy_edge,corrected,edges,10,1.0,0.0
+Star,heavy_edge,corrected,fraction,10,0.11111111111111112,1.4628472785736255e-17
+Star,heavy_edge,corrected,nodes,10,0.0,0.0
+Star,heavy_edge,corrected,norm,10,14.000000000000004,1.8724445165742407e-15
+Star,heavy_edge,corrected,gap,10,0.9999999999999994,1.1702778228589004e-16
+Star,heavy_edge,corrected,largest,10,15.000000000000005,1.8724445165742407e-15
+Star,heavy_edge,corrected,components,10,1.0,0.0
+Star,heavy_edge,corrected,rho,10,1.2500000000000007,2.340555645717801e-16
+Star,heavy_edge,corrected,disconnected,10,0.0,0.0
+Star,heavy_edge,corrected,unstable,10,1.0,0.0
+Star,heavy_edge,corrected,initial_mean,10,0.07900361155878516,0.30192410277422
+Star,heavy_edge,corrected,final_d,10,1.551351379840914,0.06098043187856563
+Star,heavy_edge,corrected,max_d,10,1.6116379999980244,0.026943687793859042
+Star,heavy_edge,corrected,drift,10,0.6873129688868963,0.10761898471141523
+Star,heavy_edge,corrected,target,10,1.699221213695504,0.07822972516730231
+Star,heavy_edge,corrected,trajectory,10,1.4518543171079608,0.09567860316294186
+Star,heavy_edge,corrected,normalized,10,1.502746695957136,0.26235389808067583
+Star,heavy_edge,corrected,drastic,10,1.0,0.0
+Star,heavy_edge,corrected,hit,0,,
+Star,heavy_edge,corrected,success,10,0.0,0.0
+Star,heavy_edge,corrected,within,10,1.551351379840914,0.06098043187856563
+Star,heavy_edge,corrected,prediction,10,1.0594941381996343,0.7408588801194055
+Star,heavy_edge,corrected,error,10,1.8364710427961637,0.47855464165673933
