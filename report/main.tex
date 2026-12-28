@@ -27,7 +27,7 @@
 \thispagestyle{plain}
 {\color{ink}\LARGE\bfseries\raggedright Perturbation Analysis of Neural\\Multi-Agent Consensus: Parameter Sensitivity\\and Communication Topology\par}
 \medskip
-\textit{[Author name]}\par
+\textit{[MY FULL NAME]}\par
 \smallskip\hrule
 \section*{Abstract}
 A team of agents can agree closely while moving away from the value it was
@@ -50,17 +50,18 @@ how each agent reacts to information, and a graph determines what information
 arrives. Classical consensus provides a reference whose behavior can be
 derived directly from the graph spectrum \cite{consensus}. This makes it
 possible to ask two questions about a learned replacement.
-\begin{enumerate}
+\begin{enumerate}\setlength{\itemsep}{1pt}
 \item How do fixed changes in an individual agent's weights and biases
 propagate through the team, and how does the effect change when all agents
 are perturbed?
 \item Which changes to communication produce a large collective response,
 and when can edits of the same size have different consequences?
 \end{enumerate}
-I use scalar average consensus as a representative multi-agent problem.
-The conclusions concern this task and these learned policies. In particular,
-the distinction between agreement and accuracy depends on there being a
-specified common target.
+Scalar average consensus provides a representative task with a known
+target. The findings concern this task and the policies in Figure~\ref{method}.
+
+\plot{1}{method}{Each edit is compared with a matched, unmodified trajectory.
+Graph edits also use the classical controller.}{method}
 
 \section{Problem formulation and assumptions}
 Let $G=(V,E)$ be a simple undirected graph on $n$ agents. The symmetric
@@ -70,6 +71,8 @@ $x_t\in\R^n$. Coordinates are dimensionless. Graphs are fixed during each
 run except for one scheduled edit. There are no delays or observation noise.
 
 \newpage
+\plot{1}{graphs}{The five ten-agent graphs. The orange edge $(4,5)$ is the
+only link between the cliques. Edge crossings are not agents.}{graphs}
 \topic{Local signals and the agreement objective}
 Let $W=(w_{ij})$, $d_i=\sum_jw_{ij}$ and $L=\operatorname{diag}(d_i)-W$.
 With $\one$ the all-ones vector, $L\one=0$. Agent $i$ observes only
@@ -124,7 +127,7 @@ An isolated agent has zero within-component disagreement at any state.
 
 \newpage
 \topic{Classical reference and evaluation protocol}
-The five ten-agent graphs are a ring, a path, a star with hub 0, a complete
+The five graphs in Figure~\ref{graphs} are a ring, a path, a star with hub 0, a complete
 graph and two five-node cliques linked by edge $(4,5)$. Node labels run from
 0 to 9. The largest $\lambda_n$ across these graphs is 10, so $\alpha=0.15$
 satisfies \eqref{stable} for all five. With one common standard normal draw
@@ -178,7 +181,7 @@ mean and creates disagreement because the actions differ. Subtracting
 $g_i(0)$ fixes every constant state. Away from agreement, $\one^\top s=0$
 does not imply $\sum_i h_i(s_i)=0$ for distinct or nonlinear policies.
 
-\plot{.795}{comparison}{Classical and raw neural trajectories averaged over
+\plot{.835}{comparison}{Classical and raw neural trajectories averaged over
 ten matched initial states per graph, training seed 17. Columns show $d_t$,
 $E_t$ and $m_t$ on log scales with a display floor of $10^{-16}$. Dotted
 lines indicate $E_t=10^{-6}$. The neural mean continues to move after the
@@ -572,12 +575,37 @@ incomplete measure of performance.
 \renewcommand\section{\@startsection{section}{1}{0pt}{-8pt}{3pt}{\normalfont\Large\bfseries}}
 \makeatother
 \section{Discussion}
-The correction cancels the output bias, changing the effect of a fixed
-parameter norm. Table~\ref{seeds} measures sensitivity to this change,
-not target accuracy.
-Table~\ref{individual} shows a larger response to perturbing the selected
-leaf than the hub, whereas Table~\ref{nodesres} shows the reverse ordering
-for node deletion. A perturbed hub can still relay information. A deleted hub cannot.
+The small imitation loss obscures an error that matters over many updates.
+When neighboring states nearly agree, the classical action approaches
+zero. A residual neural action can persist, and its mean accumulates by
+\eqref{balance}. This helps explain why the raw trajectories in
+Figure~\ref{behavior} look similar across graphs until their mean motion
+is removed. The 18.34\% exception shows why a controller evaluation should
+also measure relative motion.
+
+For controller design, the first check is whether every agent stops at
+agreement. Subtracting the current zero-input action enforces this condition
+and cancels the output bias. Consequently, equal parameter changes can
+produce different action changes in the two controllers. The ratios in
+Table~\ref{seeds} measure trajectory sensitivity relative to each controller's
+own reference. Accuracy requires a separate check on the sum of actions
+away from agreement. Even agents that eventually stop can have shifted the
+average during the transient.
+
+The star illustrates why policy sensitivity and structural importance
+require separate tests. Perturbing the selected leaf policy produced a
+larger mean response than perturbing the hub (Table~\ref{individual}).
+Deleting the hub instead isolated every leaf (Table~\ref{nodesres}).
+A change to the hub's policy preserves the routes through it, whereas
+deletion removes those routes. The bridge experiment adds a further
+condition: the effect of losing a route depends on how much information
+the groups still need to exchange when the cut occurs.
+
+In formation control, a related study could separate errors in relative
+positions from motion of the group's centroid. In distributed estimation,
+it could distinguish agreement among estimates from their error against
+an external reference. Each extension would require its own dynamics,
+performance criterion and validation.
 
 \section{Limitations}
 The baseline has ten agents. Edits cover two graph families. Trials vary both initial conditions and directions
@@ -592,12 +620,32 @@ and 411. The chosen 0.1 threshold depends on the initial spread and time
 horizon. Neither local Jacobians nor these finite runs establish global
 neural stability, worst-case sensitivity or a universal threshold.
 
+\newpage
 \section{Conclusion}
-Parameter changes often moved the mean more than the agents' relative
-positions. Zero-input correction reduced sensitivity across three fits
-without enforcing average preservation. Equal-norm edge cuts had different
-effects because only one removed the last route between groups. The
-consequences depended on their means at separation.
+\textbf{How do changes to weights and biases affect the team?}
+A fixed change to one agent's policy alters its actions and hence the
+signals its neighbors receive. The single-agent trials showed changes in
+both mean motion and disagreement. When all agents were perturbed by 1\%
+on the path, accumulated mean motion accounted for most of the raw
+trajectory-change energy on average. Correcting the action at agreement
+reduced mean trajectory deviation in all three fits. This correction alone
+does not preserve the initial average.
+
+\textbf{When can a small graph change have a large effect?}
+One edge was sufficient when it carried all communication between groups
+with distinct means. Removing a redundant edge of the same weight produced
+a much smaller response. With equal component means the disconnected
+classical system still reached agreement. Weakening the bridge also delayed
+agreement while the graph remained connected. Thus the consequences of
+an edit depend on the available routes, the state at the time of the edit
+and the observation horizon.
+
+\section*{Reproducibility}
+The \href{https://github.com/shriya5752/mas-perturbation-analysis}{\textcolor{ink}{GitHub repository}}
+contains the implementation, saved checkpoints, trial records and
+reproduction instructions. The README separates replay of the saved
+policies from training in a fresh checkout.\\
+{\small\urlstyle{same}\url{https://github.com/shriya5752/mas-perturbation-analysis}}
 
 \begingroup\small
 \let\originalbib\thebibliography
