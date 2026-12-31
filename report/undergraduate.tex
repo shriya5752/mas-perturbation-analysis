@@ -1,0 +1,207 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,booktabs,xcolor,tikz,hyperref}
+\definecolor{ink}{RGB}{23,64,90}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\raggedbottom
+\newcommand{\head}[1]{\section*{\color{ink}#1}}
+\newcommand{\note}[1]{\par\smallskip{\small\itshape #1}\par}
+\begin{document}
+{\LARGE\bfseries\color{ink} Perturbation Analysis of Neural\\Multi-Agent Consensus\par}
+\medskip
+{\large Parameter changes and communication topology}\par
+Shriyadita Mohanty\par
+\smallskip\hrule
+\head{Abstract}
+This study investigates how changes in neural controller parameters and communication links affect a team of agents. I chose distributed average consensus because it has a known classical solution. Ten independent neural controllers are trained to imitate that solution and tested across five communication graphs. The experiments show that small action errors can accumulate into collective drift, even when agents nearly agree. Subtracting the neural action at zero input reduces this sensitivity in the tested cases. Graph experiments show that removing a critical bridge has a much larger effect than removing a redundant edge. The results are based on matched simulations and are not universal robustness guarantees.
+\head{1. Introduction and research questions}
+Imagine several sensors measuring the same environment. Each has its own reading and can exchange information only with nearby sensors. Their goal is to estimate the average of all initial readings without a central server. This is distributed average consensus [1]. It is useful here because success can be measured directly and a classical controller provides a reference for the neural system.
+
+I focus on two questions: (i) how do changes to the weights and biases of one or more neural controllers affect collective behavior? (ii) how do additions, removals or weakening of communication links and agents affect that behavior?
+
+\begin{samepage}
+\begin{center}
+\begin{tikzpicture}[every node/.style={draw=ink,rounded corners,align=center,inner sep=7pt,font=\small},>=stealth]
+\node (a) at (0,0) {Classical consensus\\reference};
+\node (b) at (6,0) {Train neural\\controllers};
+\node (c) at (0,-1.7) {Change weights\\and biases};
+\node (d) at (6,-1.7) {Change graph\\links or nodes};
+\node (e) at (3,-3.4) {Compare matched trajectories\\and interpret results};
+\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (b)--(d);\draw[->] (c)--(e);\draw[->] (d)--(e);
+\end{tikzpicture}
+\end{center}
+\note{Figure 1. Experimental workflow. The classical controller is also used in graph-edit comparisons.}
+\end{samepage}
+\head{2. System design and mathematical foundations}
+Each agent has a scalar state $x_i$. An undirected graph specifies which agents can communicate. All agents update simultaneously, without delays or observation noise. The five baseline graphs each have ten agents.
+\begin{samepage}
+\begin{center}
+\begin{tikzpicture}[scale=.72,every node/.style={circle,fill=ink,inner sep=2.4pt}]
+\foreach \k in {0,...,9}{\node (r\k) at ({90+36*\k}:1.1) {};\node (p\k) at ({3.0+.36*\k},0) {};}
+\foreach \k in {0,...,9}{\pgfmathtruncatemacro{\j}{mod(\k+1,10)}\draw[gray] (r\k)--(r\j);}
+\foreach \k in {0,...,8}{\pgfmathtruncatemacro{\j}{\k+1}\draw[gray] (p\k)--(p\j);}
+\node[draw=none,fill=none,rectangle] at (0,-1.6){Ring};\node[fill=none,rectangle] at (4.65,-1.6){Path};
+\node (s0) at (9,0) {};\foreach \k in {1,...,9}{\node (s\k) at ({9+1.1*cos(40*\k)},{1.1*sin(40*\k)}) {};\draw[gray] (s0)--(s\k);}
+\node[fill=none,rectangle] at (9,-1.6){Star};
+\foreach \k in {0,...,9}{\node (q\k) at ({2+1.1*cos(36*\k)},{-4+1.1*sin(36*\k)}) {};}
+\foreach \i in {0,...,9}{\foreach \j in {0,...,9}{\ifnum\i<\j\draw[gray,thin] (q\i)--(q\j);\fi}}
+\foreach \k in {0,...,4}{\node (a\k) at ({6+.8*cos(72*\k)},{-4+.8*sin(72*\k)}) {};\node (b\k) at ({9+.8*cos(180+72*\k)},{-4+.8*sin(180+72*\k)}) {};}
+\foreach \i in {0,...,4}{\foreach \j in {0,...,4}{\ifnum\i<\j\draw[gray] (a\i)--(a\j);\draw[gray] (b\i)--(b\j);\fi}}
+\draw[orange,very thick] (a0)--(b0);
+\node[fill=none,rectangle] at (2,-5.6){Complete};\node[fill=none,rectangle] at (7.5,-5.6){Two cliques};
+\end{tikzpicture}
+\end{center}
+\note{Figure 2. Schematic communication graphs. The orange link is the only bridge between the cliques.}
+\end{samepage}
+Let $W$ be the adjacency matrix of edge weights and $D$ the diagonal matrix of weighted degrees. The graph Laplacian is $L=D-W$. Each agent computes a local signal from its neighbors and updates its state:
+\begin{equation}s_i=\sum_j w_{ij}(x_j-x_i),\qquad x_i(t+1)=x_i(t)+\alpha s_i(t).\end{equation}
+The classical step size is $\alpha=0.15$. This rule is gradient descent on the disagreement objective [2]:
+\begin{equation} f(x)=\tfrac12 x^TLx=\tfrac12\sum_{\{i,j\}\in E}w_{ij}(x_i-x_j)^2.\end{equation}
+Its gradient is $Lx$, so the update reduces disagreement for a suitable step size. Because each edge contributes opposite actions to its two endpoints, the average is preserved. For connected graphs, classical convergence is guaranteed when $0<\alpha<2/\lambda_{\max}(L)$; the chosen step satisfies this for all five baseline graphs. The second-smallest Laplacian eigenvalue, $\lambda_2$, is called algebraic connectivity [3]. It is positive for connected graphs and zero when the graph disconnects.
+\head{3. Neural controller implementation}
+I trained each agent to imitate the classical controller. Each agent has its own multilayer perceptron with widths $1,32,32,1$, tanh hidden activations and a linear output. There are 1,153 trainable weights and biases per agent. The input is scaled by 20 to reduce activation saturation.
+\begin{samepage}
+\begin{center}
+\begin{tikzpicture}[every node/.style={draw=ink,rounded corners,align=center,inner sep=7pt,font=\small},>=stealth]
+\node (a) at (0,0){Local signal\\$s_i/20$};\node (b) at (3,0){32 units\\tanh};\node (c) at (6,0){32 units\\tanh};\node (d) at (9,0){Linear\\action};\draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(d);
+\end{tikzpicture}
+\end{center}
+\note{Figure 3. Architecture of one agent's controller. Each agent is trained independently.}
+\end{samepage}
+The network action $g_i(s)$ is trained to approximate $0.15s$. For $N$ training samples the per-agent loss is
+\begin{equation}\mathcal L_i=\frac1N\sum_{k=1}^N[g_i(s_i^{(k)})-0.15s_i^{(k)}]^2.\end{equation}
+Training signals are obtained from Gaussian state samples across all five graphs and four state scales. Each agent receives 10,240 training, 2,560 validation and 2,560 test signals. Adam [4] is used with batch size 128 and a schedule of 3,000 updates. For training seed 17, the selected checkpoint is at update 2,850 and the test action RMSE is 0.00655.
+
+\head{4. Experimental methodology and results}
+\textbf{Evaluation protocol.} The main experiments use 1,000 synchronous updates and ten matched trials per condition. A modified trajectory is compared with an unmodified trajectory using the same controller and initial state. For node edits only common agent labels are compared. The trajectory root mean square error is
+\begin{equation} R=\sqrt{\frac{\sum_{t=0}^{T}\sum_{i\in S}(\hat x_i(t)-x_i(t))^2}{(T+1)|S|}}.\end{equation}
+Here $S$ is the set of common agents and $T$ is the horizon. For graph edits, $R$ is also divided by the initial population standard deviation of the common agents to obtain a normalized deviation. Disagreement (spread around the current mean) and error relative to the original target are measured separately. A large trajectory deviation need not mean worse performance.
+\head{4.1 Classical baseline and neural behavior}
+\textbf{Purpose.} Establish a reliable reference and determine whether topology affects the time needed to reach the initial average.
+
+\begin{samepage}
+\begin{center}
+\begin{tikzpicture}[x=.0105cm,y=.65cm]
+\foreach \n/\v/\y in {Complete/20/4,Star/85/3,Ring/210/2,Two cliques/263/1,Path/818/0}{\fill[ink!80] (0,\y) rectangle (\v,\y+.5);\node[anchor=east,font=\small] at (0,\y+.25){\n};\node[anchor=west,font=\small] at (\v,\y+.25){\v};}
+\end{tikzpicture}
+\end{center}
+\note{Figure 4. Classical updates to reach target RMSE at most $10^{-6}$, using one shared initial state (seed 42).}
+\end{samepage}
+The complete graph reaches the target fastest. The path is slowest because information travels through a chain. The two-clique graph has more edges than the ring but takes longer, illustrating the importance of the bottleneck.
+
+\textbf{Neural comparison.} Across five graphs and ten initial states per graph, the classical controller reaches the target tolerance in 50/50 runs, while the raw neural controller reaches it in 0/50. On the complete graph, the raw controller's final mean disagreement is only 0.000152, but its mean target error is 0.01813.
+
+The neural controllers do not exactly reproduce the classical action. At agreement the local signal is zero, but all ten raw controllers in seed 17 have nonzero actions at zero input. Their mean zero-input action is $1.8331\times10^{-5}$. Small net actions can accumulate over many updates, shifting the team's average.
+
+\begin{samepage}
+\textbf{Correction.} To make agents stop at exact agreement, subtract the action at zero input:
+\begin{equation}h_i(s)=g_i(s)-g_i(0).\end{equation}
+This guarantees $h_i(0)=0$ even after a parameter change, provided the current parameters are used for both evaluations. It does not guarantee that the average is preserved during the approach to agreement.
+\end{samepage}
+
+\textbf{Interpretation.} Low supervised action error is not sufficient to guarantee good long-term behavior. Agreement and accuracy are distinct properties, and both should be measured.
+\head{4.2 Parameter perturbation}
+\textbf{Purpose.} Test how sensitive collective behavior is to changes in the neural weights and biases, without changing the graph or retraining the networks.
+
+For each affected agent, a fixed random Gaussian direction is normalized and scaled relative to the original parameter norm:
+\begin{equation}\hat\theta_i=\theta_i+\epsilon_i,\qquad \|\epsilon_i\|_2=r\|\theta_i\|_2.\end{equation}
+The tested relative sizes are 0, 0.01\%, 0.1\%, 1\%, 5\%, 10\% and 20\%. The same initial states and directions are reused across magnitudes and controller variants. Both single-agent and all-agent perturbations are evaluated.
+
+\textbf{All-agent result.} The following comparison uses a path graph, 1\% perturbation and ten paired trials for each training seed. Values are mean trajectory RMSE with sample standard deviations.
+\begin{samepage}
+\begin{center}\small
+\begin{tabular}{rccc}\toprule
+Seed & Raw & Corrected ($\times10^{-3}$) & Ratio of means\\\midrule
+17 & $1.921\pm1.306$ & $0.521\pm0.420$ & 3684.81\\
+18 & $1.393\pm1.083$ & $0.689\pm0.510$ & 2019.83\\
+19 & $1.272\pm0.637$ & $0.473\pm0.270$ & 2689.62\\\bottomrule
+\end{tabular}\end{center}
+\note{Table 1. Ratios use unrounded sample means. Each variant is compared with its own unmodified reference.}
+\end{samepage}
+For seed 17, additional final mean drift is $3.297\pm2.279$ in the raw system. Across the three seeds, mean motion accounts for 96.55\%, 88.05\% and 91.47\% of trajectory-change energy on average. One trial has only 18.34\% mean-motion energy, so disagreement can also dominate.
+
+\textbf{Single-agent result.} At 1\% perturbation, the raw star hub gives mean $R=0.345$, whereas the selected leaf gives $R=0.750$. This comparison does not isolate centrality because the policies and perturbation directions differ.
+
+\textbf{Interpretation.} Parameter changes alter actions, which alter future neighbor signals. Errors can therefore accumulate over time. The zero-input correction reduces observed sensitivity in this setting, but is not a general guarantee of robustness. The first-order prediction agrees well for small changes but becomes less accurate for larger ones (Appendix A).
+\newpage
+\head{4.3 Graph perturbation}
+\textbf{Purpose.} Keep controller parameters fixed and change the communication graph. Compare removal of a redundant edge with removal of the only bridge between two five-agent cliques. The initial group means are set to $-1$ and $+1$ to create a need for intergroup communication.
+
+Both edits remove one of 21 edges (4.76\%) and have the same Laplacian perturbation norm of 2. The internal cut leaves the graph connected; the bridge cut makes $\lambda_2=0$.
+\begin{samepage}
+\begin{center}\small
+\begin{tabular}{rccc}\toprule
+Seed & Internal cut & Bridge cut & Ratio of means\\\midrule
+17 & $0.001862\pm0.001786$ & $0.76468\pm0.09623$ & 410.60\\
+18 & $0.001861\pm0.001787$ & $0.72073\pm0.09061$ & 387.21\\
+19 & $0.001860\pm0.001789$ & $0.70136\pm0.08830$ & 377.15\\\bottomrule
+\end{tabular}\end{center}
+\note{Table 2. Raw neural normalized trajectory RMSE, ten paired trials per seed. Ratios use unrounded means.}
+\end{samepage}
+\textbf{Weakening the bridge.} A link need not disappear completely to slow agreement. The table shows selected bridge weights.
+\begin{samepage}
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+Bridge weight & $\lambda_2$ & Classical final spread & Raw final spread\\\midrule
+1 & .29844 & $<10^{-12}$ & .00315\\
+.5 & .17157 & $4.68\times10^{-12}$ & .00531\\
+.2 & .07512 & $1.19\times10^{-5}$ & .01181\\
+.1 & .03875 & .00293 & .02546\\
+.01 & .00399 & .5496 & .6470\\
+0 & 0 & 1.0000 & 1.1302\\\bottomrule
+\end{tabular}\end{center}
+\note{Table 3. Mean disagreement at update 1,000, seed 17.}
+\end{samepage}
+At full and half weight, classical first hits of disagreement tolerance $10^{-6}$ take 301.5 and 529.7 updates on average. At weight 0.2 none hit within 1,000 updates, despite remaining connected. Adding a second bridge reduces the mean first-hit time to 139.7 updates.
+
+A normalized deviation of at least 0.1 is used as a descriptive large-change threshold, not a failure guarantee. At weight 0.2, seven of ten raw trials cross it; at 0.1, all ten do. Cutting after update 25 instead of immediately reduces classical final spread from 1 to 0.307 on average. With equal initial group means, even disconnected classical groups can agree. Thus both topology and initial conditions matter.
+\head{4.4 Node changes and additional checks}
+Removing an agent changes both the communication structure and the population whose average is being computed. The surviving policies are retained and comparisons use only common agent labels.
+\begin{samepage}
+\begin{center}\small
+\begin{tabular}{llrc}\toprule
+Graph & Removed node & Components & Normalized RMSE\\\midrule
+Star & Hub & 9 & $0.990\pm0.044$\\
+Star & Leaf & 1 & $0.078\pm0.070$\\
+Two cliques & Bridge endpoint & 2 & $0.785\pm0.11$\\
+Two cliques & Interior & 1 & $0.134\pm0.086$\\\bottomrule
+\end{tabular}\end{center}
+\note{Table 4. Raw neural node deletion at initialization; ten trials per condition.}
+\end{samepage}
+Adding a connector with initial state 2 and a separately stored copy of an existing policy changes the classical target from zero to $2/11$. All ten classical trials reach agreement, but all exceed the deviation threshold. This illustrates why a changed trajectory does not automatically indicate failure. In a separate weighted-edge test, adding a strong link violates the classical step-size condition.
+\head{5. Discussion and limitations}
+I found that low prediction error alone is not enough to judge a neural controller. Testing it over repeated updates and checking whether it stops at agreement are equally important. The graph experiments also show why changing a hub policy is different from removing the hub itself: only the latter removes communication paths.
+
+The main system has ten scalar agents, synchronous updates and imitation-trained controllers. The additional training seeds share training data and repeat selected headline comparisons only. Reported standard deviations describe variation across paired trials, not uncertainty across all possible networks. Large ratios depend on small denominators. The finite horizon and chosen deviation threshold do not establish global neural stability, worst-case sensitivity or universal failure thresholds. Future work could test larger networks, communication delays and formation control.
+\head{6. Conclusion}
+Changes to neural parameters can propagate through repeated interactions and produce substantial collective drift. Enforcing zero action at agreement reduced measured sensitivity in all three tested policy sets, without guaranteeing average preservation. Graph edits of equal size can have very different effects: deleting a critical bridge disrupted intergroup communication much more than deleting an internal edge. These results answer the two research questions within the chosen consensus setting.
+\head{Reproducibility and references}
+Code, trained models, experimental results and reproduction instructions:\par
+\url{https://github.com/shriya5752/mas-perturbation-analysis}.
+
+\small
+[1] R. Olfati-Saber, J. A. Fax and R. M. Murray. Consensus and Cooperation in Networked Multi-Agent Systems. \textit{Proceedings of the IEEE}, 95(1), 215--233, 2007. doi:10.1109/JPROC.2006.887293.
+
+[2] A. Nedi\'c and A. Ozdaglar. Distributed Subgradient Methods for Multi-Agent Optimization. \textit{IEEE Transactions on Automatic Control}, 54(1), 48--61, 2009. doi:10.1109/TAC.2008.2009515.
+
+[3] M. Fiedler. Algebraic connectivity of graphs. \textit{Czechoslovak Mathematical Journal}, 23(2), 298--305, 1973. doi:10.21136/CMJ.1973.101168.
+
+[4] D. P. Kingma and J. Ba. Adam: A Method for Stochastic Optimization. \textit{ICLR}, 2015. arXiv:1412.6980.
+
+[5] R. Bhatia. \textit{Matrix Analysis}. Springer, 1997. doi:10.1007/978-1-4612-0653-8.
+\normalsize
+\newpage
+\head{Appendix A. Optional mathematical details}
+Let $F(x,\Theta,L)=x+\Pi_\Theta(-Lx)$ be the neural update, where $\Pi$ stacks the individual actions. For a small parameter change, the first-order predicted trajectory difference satisfies
+\[y_{t+1}=A_ty_t+B_t\epsilon,\qquad y_0=0,\]
+where $A_t=I-D_tL$, $D_t$ contains the policy derivatives with respect to their inputs, and $B_t$ contains the derivatives with respect to parameters. The corrected policy includes the derivative of the subtracted zero-input action. Taylor residual slopes for trajectory predictions were 1.99974--2.00099 across the tested small perturbations, consistent with quadratic residual scaling at fixed horizon.
+
+The mean direction is neutral because $L\mathbf1=0$. Decomposing the prediction into a mean component and a perpendicular disagreement component explains why small mean-action differences can accumulate. If the state and parameter Jacobian norms are uniformly bounded by $M$ and $K$ along the paired segments, respectively, then the actual deviation obeys
+\[\|\Delta x_T\|\le K\|\epsilon\|\sum_{j=0}^{T-1}M^j.\]
+These assumptions were not certified globally. 
+
+For a fixed-size graph edit of weight increment $b$ on edge $(i,j)$, $\Delta L=b(e_i-e_j)(e_i-e_j)^T$ and $\|\Delta L\|_2=2|b|$. Weyl's inequality [5] bounds each ordered eigenvalue change by this norm, but does not identify whether connectivity is lost. The classical response is exact:
+\[\Delta x_{t+1}=(I-\alpha\hat L)\Delta x_t-\alpha\Delta Lx_t.\]
+The neural first-order graph response is $y^G_{t+1}=A_ty^G_t-D_t\Delta Lx_t$. Small bridge reductions give residual scaling close to quadratic (slope 2.00187). Complete deletion gives raw predicted RMSE 0.0574 versus measured 1.0474, illustrating the limits of a local approximation. 
+\end{document}
