@@ -1,9 +1,9 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=25mm]{geometry}
+\usepackage[margin=23mm]{geometry}
 \usepackage{amsmath,booktabs,xcolor,tikz,hyperref}
 \definecolor{ink}{RGB}{23,64,90}
 \hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
-\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
 \raggedbottom
 \newcommand{\head}[1]{\section*{\color{ink}#1}}
 \newcommand{\note}[1]{\par\smallskip{\small\itshape #1}\par}
@@ -123,12 +123,16 @@ For seed 17, additional final mean drift is $3.297\pm2.279$ in the raw system. A
 
 \textbf{Single-agent result.} At 1\% perturbation, the raw star hub gives mean $R=0.345$, whereas the selected leaf gives $R=0.750$. This comparison does not isolate centrality because the policies and perturbation directions differ.
 
-\textbf{Interpretation.} Parameter changes alter actions, which alter future neighbor signals. Errors can therefore accumulate over time. The zero-input correction reduces observed sensitivity in this setting, but is not a general guarantee of robustness. The first-order prediction agrees well for small changes but becomes less accurate for larger ones (Appendix A).
+\textbf{Sensitivity prediction.} Parameter changes alter actions and future neighbor signals. The zero-input correction reduces observed sensitivity, but does not guarantee robustness. To predict the effect, let $F(x,\Theta,L)=x+\Pi_\Theta(-Lx)$ be one neural update, with $\Pi$ stacking the agents' actions. A first-order Taylor expansion in state and parameters gives the predicted trajectory difference
+\begin{equation}
+y_{t+1}=A_ty_t+B_t\epsilon,\qquad y_0=0.
+\end{equation}
+Here $A_t$ and $B_t$ are the Jacobians of $F$ with respect to state and parameters, evaluated on the unmodified trajectory. The first term propagates existing error; the second adds the effect of the fixed parameter change. I computed these derivatives using automatic differentiation. The corrected policy also differentiates the subtracted zero-input action. The measured Taylor residual slopes (1.99974--2.00099) were close to the expected quadratic scaling for small changes at this fixed horizon.
 \newpage
 \head{4.3 Graph perturbation}
 \textbf{Purpose.} Keep controller parameters fixed and change the communication graph. Compare removal of a redundant edge with removal of the only bridge between two five-agent cliques. The initial group means are set to $-1$ and $+1$ to create a need for intergroup communication.
 
-Both edits remove one of 21 edges (4.76\%) and have the same Laplacian perturbation norm of 2. The internal cut leaves the graph connected; the bridge cut makes $\lambda_2=0$.
+For a single edge weight change $b$, the Laplacian changes by $\Delta L=b(e_i-e_j)(e_i-e_j)^T$, where $e_i,e_j$ are coordinate unit vectors. Its spectral norm is $2|b|$. Both cuts remove one of 21 edges (4.76\%) and have norm 2. Only the bridge cut makes $\lambda_2=0$.
 \begin{samepage}
 \begin{center}\small
 \begin{tabular}{rccc}\toprule
@@ -156,6 +160,12 @@ Bridge weight & $\lambda_2$ & Classical final spread & Raw final spread\\\midrul
 At full and half weight, classical first hits of disagreement tolerance $10^{-6}$ take 301.5 and 529.7 updates on average. At weight 0.2 none hit within 1,000 updates, despite remaining connected. Adding a second bridge reduces the mean first-hit time to 139.7 updates.
 
 A normalized deviation of at least 0.1 is used as a descriptive large-change threshold, not a failure guarantee. At weight 0.2, seven of ten raw trials cross it; at 0.1, all ten do. Cutting after update 25 instead of immediately reduces classical final spread from 1 to 0.307 on average. With equal initial group means, even disconnected classical groups can agree. Thus both topology and initial conditions matter.
+
+\textbf{Predicting the response.} Let $\hat L=L+\Delta L$ and $\Delta x_t=\hat x_t-x_t$. Subtracting the two classical updates gives the exact result
+\begin{equation}
+\Delta x_{t+1}=(I-\alpha\hat L)\Delta x_t-\alpha\Delta L x_t.
+\end{equation}
+The first term carries earlier state differences forward; the second is caused by the graph edit. For neural policies, the first-order prediction is $y^G_{t+1}=A_ty^G_t-D_t\Delta Lx_t$, where $D_t$ is the diagonal matrix of policy input derivatives and $A_t=I-D_tL$. The residual slope for small bridge reductions was 2.00187. For complete deletion, predicted raw RMSE was 0.0574 versus measured 1.0474, showing the limits of a local approximation.
 \head{4.4 Node changes and additional checks}
 Removing an agent changes both the communication structure and the population whose average is being computed. The surviving policies are retained and comparisons use only common agent labels.
 \begin{samepage}
@@ -171,37 +181,25 @@ Two cliques & Interior & 1 & $0.134\pm0.086$\\\bottomrule
 \end{samepage}
 Adding a connector with initial state 2 and a separately stored copy of an existing policy changes the classical target from zero to $2/11$. All ten classical trials reach agreement, but all exceed the deviation threshold. This illustrates why a changed trajectory does not automatically indicate failure. In a separate weighted-edge test, adding a strong link violates the classical step-size condition.
 \head{5. Discussion and limitations}
-I found that low prediction error alone is not enough to judge a neural controller. Testing it over repeated updates and checking whether it stops at agreement are equally important. The graph experiments also show why changing a hub policy is different from removing the hub itself: only the latter removes communication paths.
+Low prediction error alone is not enough: a learned controller should also be tested over repeated updates and at agreement. Changing a hub policy differs from removing the hub itself; only the latter removes communication paths.
 
-The main system has ten scalar agents, synchronous updates and imitation-trained controllers. The additional training seeds share training data and repeat selected headline comparisons only. Reported standard deviations describe variation across paired trials, not uncertainty across all possible networks. Large ratios depend on small denominators. The finite horizon and chosen deviation threshold do not establish global neural stability, worst-case sensitivity or universal failure thresholds. Future work could test larger networks, communication delays and formation control.
+The study uses ten scalar agents, synchronous updates and imitation-trained controllers. Additional seeds share training data and repeat selected comparisons only. Standard deviations describe variation across paired trials; large ratios are sensitive to small denominators. Finite runs do not establish global neural stability, worst-case sensitivity or universal failure thresholds. Future work could test larger networks, delays and formation control.
 \head{6. Conclusion}
-Changes to neural parameters can propagate through repeated interactions and produce substantial collective drift. Enforcing zero action at agreement reduced measured sensitivity in all three tested policy sets, without guaranteeing average preservation. Graph edits of equal size can have very different effects: deleting a critical bridge disrupted intergroup communication much more than deleting an internal edge. These results answer the two research questions within the chosen consensus setting.
+Parameter changes can accumulate into collective drift. Enforcing zero action at agreement reduced measured sensitivity in all three policy sets, without guaranteeing average preservation. Equal-sized graph edits can have different effects: deleting a critical bridge disrupted communication far more than deleting an internal edge. These findings apply to the tested consensus setting.
 \head{Reproducibility and references}
 Code, trained models, experimental results and reproduction instructions:\par
 \url{https://github.com/shriya5752/mas-perturbation-analysis}.
 
-\small
+\footnotesize
+\raggedright
+\setlength{\parskip}{2pt}
 [1] R. Olfati-Saber, J. A. Fax and R. M. Murray. Consensus and Cooperation in Networked Multi-Agent Systems. \textit{Proceedings of the IEEE}, 95(1), 215--233, 2007. doi:10.1109/JPROC.2006.887293.
 
 [2] A. Nedi\'c and A. Ozdaglar. Distributed Subgradient Methods for Multi-Agent Optimization. \textit{IEEE Transactions on Automatic Control}, 54(1), 48--61, 2009. doi:10.1109/TAC.2008.2009515.
 
-[3] M. Fiedler. Algebraic connectivity of graphs. \textit{Czechoslovak Mathematical Journal}, 23(2), 298--305, 1973. doi:10.21136/CMJ.1973.101168.
+[3] M. Fiedler. Algebraic connectivity of graphs. \textit{Czechoslovak Mathematical Journal}, 23(2), 298--305, 1973. doi:\nolinkurl{10.21136/CMJ.1973.101168}.
 
 [4] D. P. Kingma and J. Ba. Adam: A Method for Stochastic Optimization. \textit{ICLR}, 2015. arXiv:1412.6980.
 
-[5] R. Bhatia. \textit{Matrix Analysis}. Springer, 1997. doi:10.1007/978-1-4612-0653-8.
 \normalsize
-\newpage
-\head{Appendix A. Optional mathematical details}
-Let $F(x,\Theta,L)=x+\Pi_\Theta(-Lx)$ be the neural update, where $\Pi$ stacks the individual actions. For a small parameter change, the first-order predicted trajectory difference satisfies
-\[y_{t+1}=A_ty_t+B_t\epsilon,\qquad y_0=0,\]
-where $A_t=I-D_tL$, $D_t$ contains the policy derivatives with respect to their inputs, and $B_t$ contains the derivatives with respect to parameters. The corrected policy includes the derivative of the subtracted zero-input action. Taylor residual slopes for trajectory predictions were 1.99974--2.00099 across the tested small perturbations, consistent with quadratic residual scaling at fixed horizon.
-
-The mean direction is neutral because $L\mathbf1=0$. Decomposing the prediction into a mean component and a perpendicular disagreement component explains why small mean-action differences can accumulate. If the state and parameter Jacobian norms are uniformly bounded by $M$ and $K$ along the paired segments, respectively, then the actual deviation obeys
-\[\|\Delta x_T\|\le K\|\epsilon\|\sum_{j=0}^{T-1}M^j.\]
-These assumptions were not certified globally. 
-
-For a fixed-size graph edit of weight increment $b$ on edge $(i,j)$, $\Delta L=b(e_i-e_j)(e_i-e_j)^T$ and $\|\Delta L\|_2=2|b|$. Weyl's inequality [5] bounds each ordered eigenvalue change by this norm, but does not identify whether connectivity is lost. The classical response is exact:
-\[\Delta x_{t+1}=(I-\alpha\hat L)\Delta x_t-\alpha\Delta Lx_t.\]
-The neural first-order graph response is $y^G_{t+1}=A_ty^G_t-D_t\Delta Lx_t$. Small bridge reductions give residual scaling close to quadratic (slope 2.00187). Complete deletion gives raw predicted RMSE 0.0574 versus measured 1.0474, illustrating the limits of a local approximation. 
 \end{document}
